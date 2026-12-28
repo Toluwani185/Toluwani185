@@ -1,6 +1,6 @@
 # Toluwani Ogundiji’s creative portfolio
 
-A single-page portfolio for MangaVeyl, Llysabel and the approved Temi Belle Hair motion project. It includes a case study and workflow diagram for the MangaVeyl Studio Android app in development. The site uses static HTML, CSS and a small carousel script. It has no NPM dependencies or required credentials.
+A single-page creative portfolio with six case studies: MangaVeyl, Llysabel, Temi Belle Hair, My Clevora Bags, Snizzer Toys and Snizzer Wellness. The MangaVeyl and Llysabel studies contain their video work and supporting design, including MangaVeyl’s Android editor concept.
 
 ## Preview and build
 
@@ -30,4 +30,4 @@ See [Vercel’s build settings documentation](https://vercel.com/docs/builds/con
 - `public/favicon.svg` is the vector icon. The alternate favicon and Apple icon are included.
 - `build.mjs` renders the page and metadata.
 
-The non-photographic artwork is labeled as a portfolio illustration in each case study. The Doomsday video and thumbnail stay out of the source package. The three approved motion assets are full 30-second web encodes with playback controls. Review the copy, project artwork and contact preferences before publishing.
+Concept covers and representative product imagery are labeled in their case studies. The Doomsday video and thumbnail stay out of the source package. The three approved motion assets are full 30-second web encodes with playback controls. Review the copy, project artwork and contact preferences before publishing.

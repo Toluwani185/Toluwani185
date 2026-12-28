@@ -113,6 +113,7 @@ for (const button of filters) {
     activeCards = cards.filter(card => {
       const matches = category === 'all' ||
         category === card.dataset.brand ||
+        category === card.dataset.category ||
         (category === 'motion' && card.dataset.motion === 'true')
       card.hidden = !matches
       return matches
@@ -126,12 +127,13 @@ for (const button of filters) {
 function openHash(focus = false) {
   let id
   try { id = decodeURIComponent(location.hash.slice(1)) } catch { return }
-  const study = document.getElementById(id)
+  const anchor = document.getElementById(id)
+  const study = anchor?.closest('.case-study')
   if (!(study instanceof HTMLDetailsElement)) return
   study.open = true
   requestAnimationFrame(() => {
     if (focus) study.querySelector('summary').focus({ preventScroll: true })
-    study.scrollIntoView({ block: 'start' })
+    anchor.scrollIntoView({ block: 'start' })
   })
 }
 
@@ -148,7 +150,7 @@ for (const link of carousel.querySelectorAll('.card-link')) {
 window.addEventListener('hashchange', () => openHash())
 openHash()
 
-const videos = [...document.querySelectorAll('.case-inside video')]
+const videos = [...document.querySelectorAll('.case-body video')]
 for (const video of videos) {
   video.closest('details').addEventListener('toggle', event => {
     if (!event.currentTarget.open) video.pause()
@@ -162,3 +164,42 @@ controls.hidden = false
 meter.hidden = false
 new ResizeObserver(() => update()).observe(carousel)
 update()
+
+const navLinks = [...document.querySelectorAll('.site-header nav a')]
+const navSections = [...document.querySelectorAll('main > section')]
+const navNames = { work: '#work', 'case-studies': '#work', about: '#about', youtube: '#youtube' }
+const currentSections = new Set()
+
+const navigationObserver = new IntersectionObserver(entries => {
+  for (const entry of entries) {
+    if (entry.isIntersecting) currentSections.add(entry.target)
+    else currentSections.delete(entry.target)
+  }
+  const section = navSections.findLast(candidate => currentSections.has(candidate))
+  const current = navNames[section?.id]
+  for (const link of navLinks) {
+    if (link.hash === current) link.setAttribute('aria-current', 'location')
+    else link.removeAttribute('aria-current')
+  }
+}, { rootMargin: '-16% 0px -70% 0px' })
+for (const section of navSections) navigationObserver.observe(section)
+
+function revealOnEntry(targets, root = null) {
+  const observer = new IntersectionObserver(entries => {
+    const entering = entries.filter(entry => entry.isIntersecting)
+    entering.forEach((entry, index) => {
+      const target = root ? entry.target.querySelector('.card-link') : entry.target
+      target.style.setProperty('--reveal-delay', Math.min(index, 3) * 48 + 'ms')
+      target.classList.add('entering')
+      observer.unobserve(entry.target)
+    })
+  }, { root, threshold: root ? .22 : .14 })
+  for (const target of targets) observer.observe(target)
+}
+
+if (!reducedMotion.matches) {
+  revealOnEntry(document.querySelectorAll(
+    '.work-heading, .work-controls, .case-studies h2, .case-study, .about h2, .about-copy p, .youtube-layout > div, .channel-art, .footer-inner'
+  ))
+  revealOnEntry(cards, carousel)
+}

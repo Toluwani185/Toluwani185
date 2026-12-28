@@ -1,237 +1,230 @@
 export const profile = {
-  name: 'Toluwani Ogundiji',
-  title: 'Content creator',
-  description: 'Video essays, motion graphics, campaign design and video editing by Lagos-based content creator Toluwani Ogundiji.',
-  youtube: 'https://www.youtube.com/@mangaveyl',
-  about: [
-    'I’m Toluwani Ogundiji, a content creator based in Lagos, Nigeria. I run MangaVeyl, a YouTube channel about comics and manga, and create content for Llysabel Signature, a hair and makeup brand in Egbeda.',
-    'My work ranges from writing a narrated comic recap to editing a salon transformation or designing a flyer. I’ve also worked freelance as a graphic designer and photo and video editor since 2018.',
-    'I studied Banking and Finance at Adekunle Ajasin University. In my creative work, I use Photoshop and Lightroom for image work, Canva for layouts, CapCut for editing, and tools including Picsart, ChatGPT and Google Flow during production.'
+  "name": "Toluwani Ogundiji",
+  "title": "Content creator",
+  "description": "Video essays, motion graphics, campaign design and Shopify storefronts by Lagos-based content creator Toluwani Ogundiji.",
+  "youtube": "https://www.youtube.com/@mangaveyl",
+  "about": [
+    "I’m Toluwani Ogundiji, a content creator based in Lagos, Nigeria. I run MangaVeyl, a YouTube channel about comics and manga, and create content for Llysabel Signature, a hair and makeup brand in Egbeda.",
+    "My work ranges from writing a narrated comic recap to editing a salon transformation or designing a flyer. I’ve worked freelance as a graphic designer and photo and video editor since 2018. I also design Shopify storefronts and prepare the product photography and banners they use.",
+    "I studied Banking and Finance at Adekunle Ajasin University. In my creative work, I use Photoshop and Lightroom for image work, Canva for layouts, CapCut for editing, and tools including Picsart, ChatGPT and Google Flow during production."
   ],
-  contact: []
+  "contact": []
 }
 
 export const projects = [
   {
-    id: 'doomsday',
-    title: 'Doomsday, Part 1',
-    brand: 'MangaVeyl',
-    format: 'Widescreen video essay',
-    image: 'doomsday.svg',
-    alt: 'Illustration of two orbital paths converging at a point labeled Incursion',
-    note: 'Portfolio diagram illustrating an incursion.',
-    summary: 'Explaining how two universes collide in a narrated comic-book video essay.',
-    brief: 'Make the first installment of a Doomsday series work for someone who may have heard of Secret Wars but has never followed the multiverse storyline. The episode needed to explain incursions and the Beyonders before asking the viewer to follow what happens next.',
-    approach: 'I introduced the collision of two Earths as a spatial problem. Original diagrams gave the viewer a reference for where the worlds sit and where they meet. I explained the Beyonders once that model was in place. The widescreen compositions left room to compare information within one shot. Camera motion followed the point in the narration where the viewer needed to shift attention or see more of the scene.',
-    constraints: 'The episode had to carry a lot of background in one sitting. Comic art, diagrams and captions needed to share a 16:9 frame without crowding the information.',
-    result: 'The revised first episode brought together the narrated edit, original diagrams, captions and thumbnail design. The artwork shown here is a portfolio illustration of the collision explained in the video.'
+    "id": "mangaveyl",
+    "title": "MangaVeyl",
+    "brand": "MangaVeyl",
+    "format": "Channel and video production",
+    "motion": true,
+    "image": "superior-iron-man.webp",
+    "alt": "Detail from MangaVeyl’s thumbnail for the first Superior Iron Man episode",
+    "summary": "I develop and edit narrated comic and manga stories for YouTube and TikTok.",
+    "brief": "Build a video channel around stories with a lot of context. A new viewer should be able to start with a Short or a longer essay and follow the conflict before learning the full history.",
+    "approach": "I research the source material, choose which story beats the audience needs, then write a narration that gives the edit its structure. I time the cuts, camera moves and captions to the voiceover. I prepare the thumbnail, caption and release copy once the edit has a clear premise.",
+    "constraints": "Vertical Shorts need to establish context quickly and leave space for subtitles. Longer videos need to explain unfamiliar ideas without holding up the story. Each format has its own pacing and framing.",
+    "result": "The body of work includes 15 Black Clover chapter recaps edited across November and December 2026, a serialized Superior Iron Man adaptation, the widescreen Doomsday essay and a seasonal motion graphic for the channel.",
+    "sections": [
+      {
+        "title": "Video work",
+        "text": [
+          "I opened episodes of Superior Iron Man with a character decision or its consequence, then brought in earlier plot information when it became necessary. For Black Clover, I timed the cuts to chapter narration and held dense panels long enough for a viewer to read the action.",
+          "Doomsday, Part 1 needed to explain incursions and the Beyonders to viewers coming in without the multiverse backstory. I used original diagrams to show where two Earths meet, then used widescreen compositions and camera movement to lead viewers through the explanation."
+        ],
+        "gallery": [
+          {
+            "id": "superior-iron-man",
+            "title": "Superior Iron Man",
+            "image": "superior-iron-man-thumb.webp",
+            "alt": "MangaVeyl’s finished thumbnail for the first Superior Iron Man episode",
+            "note": "Thumbnail designed for the first episode of the series."
+          },
+          {
+            "id": "black-clover",
+            "title": "Black Clover chapters",
+            "image": "black-clover.webp",
+            "alt": "The finished MangaVeyl thumbnail for Black Clover Chapter 347",
+            "note": "MangaVeyl’s Chapter 347 thumbnail."
+          },
+          {
+            "id": "doomsday",
+            "title": "Doomsday, Part 1",
+            "image": "doomsday.webp",
+            "alt": "Two planets nearly touch, with bright atmospheric light along the point of contact",
+            "note": "Original cover art interpreting the incursion in the essay."
+          },
+          {
+            "id": "mangaveyl-holiday",
+            "title": "Christmas and New Year",
+            "image": "manga-motion.webp",
+            "alt": "A Christmas title and holiday artwork from MangaVeyl’s seasonal animation",
+            "note": "Frames from MangaVeyl’s finished holiday greeting.",
+            "clip": "mangaveyl-holiday.mp4",
+            "poster": "mangaveyl-holiday-poster.webp",
+            "clipLabel": "MangaVeyl’s Christmas and New Year greeting motion graphic."
+          }
+        ]
+      },
+      {
+        "title": "Channel identity and publishing",
+        "text": [
+          "I designed the thumbnails and prepared timed captions and release copy alongside the videos. I also adjusted the channel banner so its wordmark stays inside YouTube’s safe area on small screens. The Christmas and New Year piece applies the same identity to a greeting for the channel’s viewers."
+        ],
+        "gallery": [
+          {
+            "id": "mangaveyl-banner",
+            "title": "Channel artwork",
+            "image": "mangaveyl-banner.webp",
+            "alt": "MangaVeyl’s red and black channel banner with its centered wordmark",
+            "note": "The safe-fit export for YouTube."
+          }
+        ]
+      },
+      {
+        "title": "MangaVeyl Studio",
+        "text": [
+          "I started designing an Android tool to keep chapter artwork, a separately recorded voiceover and the scene edit together on a phone. A series has its own project and music setting. Each chapter holds its images and narration, with controls for scene timing and camera movement before manual export.",
+          "The app is in development. The workflow is documented, and installation and video export still await verification."
+        ],
+        "gallery": [
+          {
+            "id": "mangaveyl-app",
+            "title": "Android editor concept",
+            "image": "mangaveyl-app.webp",
+            "alt": "An Android phone mockup showing a concept for MangaVeyl Studio’s scene editor",
+            "note": "Concept mockup of the planned editor."
+          }
+        ]
+      }
+    ]
   },
   {
-    id: 'llysabel-greetings',
-    title: 'Season’s Greetings',
-    brand: 'Llysabel',
-    format: 'Motion graphics',
-    motion: true,
-    image: 'llysabel-motion.webp',
-    alt: 'A frame from Llysabel’s seasonal greeting animation',
-    note: 'Llysabel’s finished seasonal greeting.',
-    clip: 'llysabel-greetings.mp4',
-    poster: 'llysabel-greetings-poster.webp',
-    clipLabel: 'Llysabel’s seasonal greeting motion graphic.',
-    summary: 'A motion greeting that gives the seasonal message time to land.',
-    brief: 'Create a festive greeting for Llysabel to share with its audience. The message was a seasonal note from the brand, separate from the shop-opening and booking pieces.',
-    approach: 'A moving gold light traces a tree around the opening Christmas title. The next card shifts to a light background for the longer thank-you message. I gave that text a separate hold so the viewer can read it in a feed.',
-    constraints: 'The message needed to read on a phone and make sense while the video was muted.',
-    result: 'The project produced a seasonal greeting motion graphic exported as an MP4.'
+    "id": "llysabel",
+    "title": "Llysabel",
+    "brand": "Llysabel",
+    "format": "Beauty campaigns and video",
+    "motion": true,
+    "image": "llysabel-editorial.webp",
+    "alt": "Llysabel campaign artwork featuring beauty-led visual concepts",
+    "summary": "Video and campaign work for a hair and makeup brand in Egbeda, Lagos.",
+    "brief": "Give new and existing clients a way to see the salon’s work, understand its services and find the information they need to book. The content had to cover both hair and makeup under one brand.",
+    "approach": "I worked across scripted stories, social video and campaign design. Hair transformations and makeup finishes called for close details. The team reel needed a recognizable transition, and the seasonal pieces needed room for practical information or a longer greeting.",
+    "constraints": "The videos were made for phone screens and needed to hold up with sound off. For static pieces, the branding and festive visual details had to leave enough room for prices, classes or the booking message.",
+    "result": "The work includes a captioned video edit, a salon tour, a team introduction reel, a seasonal motion graphic, a short-film development package and campaign graphics for awareness, bookings, prices and makeup classes.",
+    "sections": [
+      {
+        "title": "Salon videos and campaign stories",
+        "text": [
+          "The Braids I Saved follows Madison from Chicago to a salon appointment in Nigeria. I developed a two-minute screenplay and storyboard. The saved TikTok in the opening and the final chestnut-and-honey braids give the story a visual detail that has to stay consistent.",
+          "I cut the team introduction on the spin of a salon chair. Each turn reveals the next stylist and gives their role time to read. In the salon tour I ordered the shots so a visitor could see how the space connects. For hair and makeup edits, I put the emphasis on before-and-after comparisons, close-ups of the finish and captions that do not cover those details."
+        ],
+        "gallery": [
+          {
+            "id": "llysabel-greetings",
+            "title": "Season’s Greetings",
+            "image": "llysabel-motion.webp",
+            "alt": "The Christmas tree and thank-you message from Llysabel’s holiday animation",
+            "note": "Frames from Llysabel’s finished seasonal greeting.",
+            "clip": "llysabel-greetings.mp4",
+            "poster": "llysabel-greetings-poster.webp",
+            "clipLabel": "Llysabel’s seasonal greeting motion graphic."
+          },
+          {
+            "id": "braids",
+            "title": "The Braids I Saved",
+            "image": "braids.webp",
+            "alt": "A cinematic study of chestnut-and-honey knotless braids beside a travel bag",
+            "note": "Original cover art based on the screenplay’s travel and salon story."
+          }
+        ]
+      },
+      {
+        "title": "Art direction, bookings and service graphics",
+        "text": [
+          "I studied 12 portrait ads and turned their visual decisions into a guide for future hair and makeup campaigns. One image makes a braid the rope outside an event. Another uses hair as the material inside an hourglass.",
+          "The festive flyer tells people the shop was still open and shows how to book. I also designed the salon price list, makeup class flyers and separate Christmas portrait flyers around the information people needed to find quickly."
+        ],
+        "gallery": [
+          {
+            "id": "llysabel-editorial",
+            "title": "Beauty campaign artwork",
+            "image": "llysabel-editorial.webp",
+            "alt": "Llysabel campaign artwork featuring beauty-led visual concepts",
+            "note": "Campaign artwork from the Llysabel creative ad reference set."
+          },
+          {
+            "id": "llysabel-booking",
+            "title": "Festive bookings",
+            "image": "llysabel-bookings.webp",
+            "alt": "Llysabel’s festive flyer announcing that the shop is open and taking bookings",
+            "note": "The finished Llysabel shop and booking flyer."
+          }
+        ]
+      }
+    ]
   },
   {
-    id: 'mangaveyl-app',
-    title: 'MangaVeyl Studio',
-    brand: 'MangaVeyl',
-    format: 'Android app in development',
-    image: 'mangaveyl-app.svg',
-    alt: 'Four stages of the Android production workflow: project, chapter, scene editing, and manual export',
-    note: 'An original diagram of the planned production workflow.',
-    summary: 'An Android tool for assembling narrated manga recaps on a phone.',
-    brief: 'MangaVeyl recaps bring together chapter artwork, a separately recorded voiceover and an edit that follows the story beat by beat. I started designing a phone-based production tool that keeps those pieces together across chapters of the same series.',
-    approach: 'The design gives each series a project with its own music setting. Each chapter has its own imported artwork and narration. The scene editor puts timing and camera movement in one pass. The creator sets when an image appears, then chooses how the camera moves while the narrator speaks. The workflow ends with a manual export.',
-    constraints: 'The app is intended to install on Android and handle work on a phone through import, scene editing and export. Narration is recorded externally. The black, white and red palette is intended to distinguish the active scene and controls.',
-    result: 'The project is in development. The brief and workflow are documented. Android installation and video export are still awaiting verification.'
+    "id": "temi-belle",
+    "title": "Temi Belle Hair Christmas",
+    "brand": "Temi Belle Hair",
+    "format": "Motion graphics",
+    "motion": true,
+    "image": "temi-belle.webp",
+    "alt": "The pink Christmas scene and thank-you card from Temi Belle Hair’s animation",
+    "note": "Frames from the finished Temi Belle Hair Christmas greeting.",
+    "clip": "temi-belle.mp4",
+    "poster": "temi-belle-poster.webp",
+    "clipLabel": "Temi Belle Hair’s Christmas greeting motion graphic.",
+    "summary": "A Christmas motion greeting made for a hair brand.",
+    "brief": "Make a short Christmas greeting for Temi Belle Hair. It needed to identify the brand and carry the holiday message within a single social video.",
+    "approach": "I opened on a pink snow-globe scene and moved to a cream message card with a direct thank-you to customers. The consistent palette ties the decorative opening to the quieter reading frame.",
+    "constraints": "The motion needed to leave the words legible at feed size. The visible greeting carries the message for viewers who play the video without sound.",
+    "result": "The project produced the finished Temi Belle Hair Christmas motion graphic, shown here as a playable video."
   },
   {
-    id: 'llysabel-editorial',
-    title: 'Beauty campaign studies',
-    brand: 'Llysabel',
-    format: 'Art direction and campaign design',
-    image: 'llysabel-editorial.svg',
-    alt: 'An abstract sculptural curl against a burgundy field',
-    note: 'Portfolio illustration of the campaign’s object-led art direction.',
-    summary: 'A visual direction for a hair and makeup brand’s awareness campaign.',
-    brief: 'Develop an awareness campaign for Llysabel that gives both hair and makeup a place in the same visual identity. The first job of the ads was to make the brand identifiable in a feed.',
-    approach: 'I reviewed 12 ads and documented how each paired a beauty tool or technique with an idea about time. A braid becomes the rope outside an event. An hourglass uses hair as the material inside it. Each image has one visual idea, with enough space for a short headline and the Llysabel mark.',
-    constraints: 'The same direction had to work with different beauty looks and social placements. Each creative needed to read at phone size.',
-    result: 'The reference campaign contains 12 portrait designs. I turned those visual decisions into a style guide for future batches, covering concept, framing, typography and how to balance hair and makeup across a campaign.'
+    "id": "my-clevora-bags",
+    "title": "My Clevora Bags",
+    "brand": "My Clevora Bags",
+    "format": "Shopify storefront build",
+    "category": "shopify",
+    "image": "my-clevora-bags.webp",
+    "alt": "An espresso leather shoulder bag and an ivory crossbody in directional studio light",
+    "note": "Original product study representing the storefront’s category.",
+    "summary": "A Shopify storefront built around bag collections and product comparisons.",
+    "brief": "Build a Shopify store for My Clevora Bags. Customers needed to find a style, see the product clearly and compare available options before deciding what to add to their cart.",
+    "approach": "I organized the homepage and menus around collections. On product pages, I placed the main images and option information close to the purchase controls so visitors could compare choices in context. I also prepared storefront banners and imagery.",
+    "constraints": "On a phone, the photography needed enough room to show details without pushing the purchasing information too far down the page.",
+    "result": "I built the Shopify storefront and set up its homepage, collection navigation and product pages. This portfolio documents the historical Shopify project."
   },
   {
-    id: 'braids',
-    title: 'The Braids I Saved',
-    brand: 'Llysabel',
-    format: 'Short film development',
-    image: 'braids.svg',
-    alt: 'Three storyboard frames representing a departure, an arrival and a braiding appointment',
-    note: 'Three story beats from the screenplay, drawn for the portfolio.',
-    summary: 'A scripted salon story that follows Madison from Chicago to Nigeria.',
-    brief: 'Develop a short salon story around Madison’s trip from Chicago to Nigeria. The appointment had to matter to the character so that it made sense as the focus of the film.',
-    approach: 'A saved TikTok gives the story its first shot and a practical continuity cue. The chestnut-and-honey colour needs to match across the reference clip, the extensions and the finished knotless braids. I carried that detail through the screenplay and visual prompts, alongside wardrobe, location and dialogue notes.',
-    constraints: 'The story had to fit two minutes. The visual plan needed to preserve Madison’s appearance and the geography of each scene as shots moved between locations.',
-    result: 'The development package includes a screenplay, dialogue, a storyboard and timed image and video prompts with continuity notes. It gives an editor a scene order and a basis for checking whether adjacent shots cut together.'
+    "id": "snizzer-toys",
+    "title": "Snizzer Toys",
+    "brand": "Snizzer Toys",
+    "format": "Shopify storefront build",
+    "category": "shopify",
+    "image": "snizzer-toys.webp",
+    "alt": "Colorful wooden toys and blocks photographed on a cobalt studio set",
+    "note": "Original product study representing the storefront’s category.",
+    "summary": "A Shopify build that takes shoppers from toy collections to individual products.",
+    "brief": "Build the Snizzer Toys storefront so customers could browse the assortment and find the details they needed on each product page.",
+    "approach": "I used the menu and collection links to group related products. On product pages I set the product image, available options and purchase controls in a consistent order. I designed the store’s product imagery and banners to fit that structure.",
+    "constraints": "The storefront needed to handle products with different images and options while keeping the steps from browsing to the cart familiar on mobile.",
+    "result": "I built the Shopify storefront, organized its collections and designed product pages around option comparison and checkout. This portfolio documents the historical Shopify project."
   },
   {
-    id: 'superior-iron-man',
-    title: 'Superior Iron Man',
-    brand: 'MangaVeyl',
-    format: 'Short-form series',
-    image: 'superior.svg',
-    alt: 'Three vertical frames arranged as a short-form video sequence',
-    note: 'Portfolio illustration of the series format.',
-    summary: 'A serial adaptation with a clear character decision at the center of each Short.',
-    brief: 'Adapt the Superior Iron Man storyline into vertical episodes. Each Short needed enough context for someone entering midway through the series and a reason to follow the next part.',
-    approach: 'I opened the episodes with a decision or consequence, then brought in the earlier plot information where it became necessary. In the second episode, Matt Murdock’s temporary sight carries the story from Tony’s offer to Matt finally seeing Foggy’s face. I timed the captions to the narration so the beats could survive sound-off viewing.',
-    constraints: 'A scrolling audience had only a few seconds to understand the setup. The vertical frame had to accommodate captions without hiding the action.',
-    result: 'The series produced numbered vertical edits and timed captions. The opening episode’s captions were revised as a separate pass.'
-  },
-  {
-    id: 'llysabel-booking',
-    title: 'Festive bookings',
-    brand: 'Llysabel',
-    format: 'Flyer and social graphics',
-    image: 'llysabel-bookings.svg',
-    alt: 'Illustrated seasonal flyer with separate places for opening hours and online bookings',
-    note: 'Portfolio illustration of the flyer’s reading order.',
-    summary: 'A seasonal announcement that puts opening and online bookings in the reading order.',
-    brief: 'Tell clients that the Llysabel shop was open for the festive period and that they could book hair and makeup services online. Both updates had to fit into one graphic.',
-    approach: 'I treated the opening message as the headline and the booking prompt as the action that follows it. The festive styling frames those messages so the flyer can be recognised as a seasonal post while keeping the practical details easy to scan.',
-    constraints: 'The artwork needed to remain legible when viewed in a feed. Holiday imagery and brand typography had to leave enough space for the information people came to find.',
-    result: 'The project produced a finished shop-open and online-booking flyer, along with festive booking variants for social use.'
-  },
-  {
-    id: 'black-clover',
-    title: 'Black Clover chapters',
-    brand: 'MangaVeyl',
-    format: 'Narrated manga chapters',
-    image: 'black-clover.svg',
-    alt: 'An abstract sequence of manga page frames, speech bubbles and an audio waveform',
-    note: 'Portfolio illustration of the narration workflow.',
-    summary: 'A chapter format built around narration, scene order and the rhythm of the page.',
-    brief: 'Make a narrated chapter that viewers can follow without stopping to read every panel. Characters and scene changes still needed to be easy to track.',
-    approach: 'I wrote narration around the sequence of events and used scene changes as editing points. Dialogue and narration share the work of explaining why a character acts. Short visual holds give the viewer time to catch an expression or a change in location.',
-    constraints: 'A video fixes the reading pace. The edit had to give dense panels time to register and keep simpler exchanges moving.',
-    result: 'I edited 15 Black Clover chapter recaps for YouTube and TikTok across November and December 2026. The work included narration-aligned cuts, subtitles, thumbnails and platform captions.'
-  },
-  {
-    id: 'mangaveyl-holiday',
-    title: 'Christmas and New Year',
-    brand: 'MangaVeyl',
-    format: 'Motion graphics',
-    motion: true,
-    image: 'manga-motion.webp',
-    alt: 'Artwork for MangaVeyl’s Christmas and New Year greeting',
-    note: 'The finished MangaVeyl holiday greeting.',
-    clip: 'mangaveyl-holiday.mp4',
-    poster: 'mangaveyl-holiday-poster.webp',
-    clipLabel: 'MangaVeyl’s Christmas and New Year greeting motion graphic.',
-    summary: 'A Christmas and New Year greeting for the MangaVeyl community.',
-    brief: 'Make a seasonal video for the channel’s community, using a greeting that could be understood even by someone who had never seen an episode.',
-    approach: 'The MangaVeyl mark and Christmas title establish the channel before the animation turns to its audience. A later card makes room for the New Year message. I developed a companion thumbnail so the upload could carry the same seasonal idea in a single frame.',
-    constraints: 'The graphic had to fit both greetings into the same sequence and keep the typography easy to read across devices.',
-    result: 'The project produced a Christmas and New Year motion graphic, a clean export and companion thumbnail artwork.'
-  },
-  {
-    id: 'temi-belle',
-    title: 'Temi Belle Hair Christmas',
-    brand: 'Temi Belle Hair',
-    format: 'Motion graphics',
-    motion: true,
-    image: 'temi-belle.webp',
-    alt: 'A frame from the Temi Belle Hair Christmas greeting',
-    note: 'The finished Temi Belle Hair Christmas greeting.',
-    clip: 'temi-belle.mp4',
-    poster: 'temi-belle-poster.webp',
-    clipLabel: 'Temi Belle Hair’s Christmas greeting motion graphic.',
-    summary: 'A Christmas motion greeting made for a hair brand.',
-    brief: 'Make a short Christmas greeting for Temi Belle Hair. It needed to identify the brand and carry the holiday message within a single social video.',
-    approach: 'I opened on a pink snow-globe scene and moved to a cream message card with a direct thank-you to customers. The consistent palette ties the decorative opening to the quieter reading frame.',
-    constraints: 'The motion needed to leave the words legible at feed size. The visible greeting carries the message for viewers who play the video without sound.',
-    result: 'The project produced the finished Temi Belle Hair Christmas motion graphic, shown here as a playable video.'
-  },
-  {
-    id: 'llysabel-team',
-    title: 'Meet the Llysabel team',
-    brand: 'Llysabel',
-    format: 'Social reel',
-    image: 'llysabel-team.svg',
-    alt: 'An illustrated rotating salon chair between two frames',
-    note: 'Portfolio illustration of the chair transition.',
-    summary: 'A team introduction built around one repeated chair transition.',
-    brief: 'Introduce the stylists and their roles in a short salon reel. Each person needed an identifiable moment within one shared format.',
-    approach: 'I cut on the spin of a salon chair. The chair starts moving with one stylist in it and completes the turn with the next person in frame. Each reveal has time for the viewer to read the person’s role.',
-    constraints: 'The transition depends on matching framing, where the chair sits and the direction it moves. The reveal needs enough time for the role to register before the next turn.',
-    result: 'The result was a team introduction reel that used the salon chair as the transition between stylists.'
-  },
-  {
-    id: 'llysabel-tour',
-    title: 'Llysabel salon tour',
-    brand: 'Llysabel',
-    format: 'Social video',
-    image: 'llysabel-tour.svg',
-    alt: 'Illustrated floor plan with a path through a salon',
-    note: 'A portfolio illustration of the tour format.',
-    summary: 'A walkthrough introducing clients to the salon space.',
-    brief: 'Show people what the Llysabel salon looks like before they visit. The space itself needed to be the focus of the edit.',
-    approach: 'I arranged the footage as a tour so one view sets up the next. The sequence gives a visitor time to look at the space as they move through it.',
-    constraints: 'The walkthrough needed to fit a short social video while giving viewers enough time to orient themselves between shots.',
-    result: 'The work produced an edited salon-tour video for Llysabel’s social content.'
-  },
-  {
-    id: 'llysabel-service-design',
-    title: 'Price list and makeup class flyers',
-    brand: 'Llysabel',
-    format: 'Graphic design',
-    image: 'llysabel-print.svg',
-    alt: 'Illustrations of a service list and a makeup class flyer',
-    note: 'Portfolio illustration of the two layouts.',
-    summary: 'Service and class information laid out for a quick read on a phone.',
-    brief: 'Give clients a clear reference for salon prices and prepare separate announcements for makeup classes. One piece had to support comparison; the other had to tell people what the class offered.',
-    approach: 'I used a repeated row structure for the price list. For the class flyers, I gave the event title and practical details a reading order so someone could find the information without opening the caption first.',
-    constraints: 'The layouts needed to work at small sizes where service names, prices and event details can easily compete for attention.',
-    result: 'The work produced a Llysabel price list and makeup class flyers. I also designed separate Christmas portrait flyers for the brand’s seasonal content.'
-  },
-  {
-    id: 'llysabel-edits',
-    title: 'Hair and makeup edits',
-    brand: 'Llysabel',
-    format: 'Video editing and captions',
-    image: 'llysabel-edit.svg',
-    alt: 'An editing timeline showing cuts and subtitle blocks beneath two beauty detail frames',
-    note: 'Portfolio illustration of the editing workflow.',
-    summary: 'Salon footage shaped around the details clients want to see.',
-    brief: 'Prepare social video for Llysabel’s hair and makeup work. The edit needed to let viewers see the finish and follow the spoken information while browsing on a phone.',
-    approach: 'For hair transformations, I planned the before and after as shots the viewer could compare. For makeup, the edit gives the finish enough screen time to see the detail. I prepared a captioned version so speech remained available when viewers watched with the sound off.',
-    constraints: 'Captions needed space in the frame and enough time to read without covering the most useful detail in the footage.',
-    result: 'The project produced edited video exports, including a captioned version and a separate 4K H.264 export.'
-  },
-  {
-    id: 'mangaveyl-banner',
-    title: 'MangaVeyl channel banner',
-    brand: 'MangaVeyl',
-    format: 'YouTube channel artwork',
-    image: 'mangaveyl-banner.svg',
-    alt: 'A MangaVeyl wordmark centered within guides for different banner crops',
-    note: 'Portfolio illustration of the channel banner’s device-safe area.',
-    summary: 'A banner revision designed around YouTube’s changing crop.',
-    brief: 'Refresh the channel header while keeping the wordmark visible on phones, desktop browsers and TVs.',
-    approach: 'I repositioned essential elements within YouTube’s central safe area. The surrounding artwork adds context in wider views and gives the smaller crops room without losing the title.',
-    constraints: 'YouTube changes the visible dimensions of a single upload by device. Type and important artwork had to survive the narrowest crop.',
-    result: 'The work produced a revised banner and a separate safe-fit export for YouTube.'
+    "id": "snizzer-wellness",
+    "title": "Snizzer Wellness",
+    "brand": "Snizzer Wellness",
+    "format": "Shopify storefront design",
+    "category": "shopify",
+    "image": "snizzer-wellness.webp",
+    "alt": "A folded linen towel, ceramic tray and amber bottle in an olive-toned wellness still life",
+    "note": "Original product study representing the storefront’s category.",
+    "summary": "Storefront catalog and image work for an existing Shopify shop.",
+    "brief": "Work on Snizzer Wellness’s existing shop, with attention to how people browse the catalog and how consistently products are presented.",
+    "approach": "I worked on the storefront’s collection and product presentation. On the image side, I retouched product photos, removed distracting backgrounds and matched colours across assets so neighboring listings could be read as part of the same catalog.",
+    "constraints": "The creative work had to fit the existing storefront and its product range. Image cleanup had to preserve how the items actually look.",
+    "result": "I contributed Shopify storefront and product-image work to the existing Snizzer Wellness shop. This portfolio documents the historical Shopify project."
   }
 ]

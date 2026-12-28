@@ -20,21 +20,52 @@ const imageUrl = site ? new URL('/assets/og.png', site).href : './assets/og.png'
 
 function projectImage(project, className, loading = 'lazy') {
   return '<img class="' + className + '" src="./assets/' + escape(project.image) + '" alt="' +
-    escape(project.alt) + '" width="800" height="536" loading="' + loading + '" decoding="async">'
+    escape(project.alt) + '" width="900" height="600" loading="' + loading + '" decoding="async">'
+}
+
+function projectMeta(project) {
+  const brand = project.brand === project.title ? '' : escape(project.brand) + ' <span aria-hidden="true">/</span> '
+  return brand + escape(project.format)
 }
 
 function card(project, index) {
   return [
-    '<li class="project-card" data-brand="' + escape(project.brand) + '" data-motion="' + Boolean(project.motion) + '">',
+    '<li class="project-card" data-brand="' + escape(project.brand) + '" data-category="' + escape(project.category ?? '') + '" data-motion="' + Boolean(project.motion) + '">',
     '<a href="#' + escape(project.id) + '" class="card-link">',
     '<div class="card-art">' + projectImage(project, 'card-image', index < 3 ? 'eager' : 'lazy') + '</div>',
     '<div class="card-text">',
-    '<p class="card-brand">' + escape(project.brand) + ' <span aria-hidden="true">/</span> ' + escape(project.format) + '</p>',
+    '<p class="card-brand">' + projectMeta(project) + '</p>',
     '<h3>' + escape(project.title) + '</h3>',
     '<p class="card-summary">' + escape(project.summary) + '</p>',
     '</div>',
     '</a>',
     '</li>'
+  ].join('\n')
+}
+
+function caseMedia(item, showTitle = false) {
+  const video = item.clip
+    ? '<video controls playsinline preload="none" poster="./assets/' + escape(item.poster ?? item.image) +
+      '" aria-label="' + escape(item.clipLabel) + '"><source src="./assets/' + escape(item.clip) +
+      '" type="video/mp4">' + projectImage(item, 'case-image') + '</video>'
+    : projectImage(item, 'case-image')
+  const anchor = showTitle && item.id ? ' id="' + escape(item.id) + '"' : ''
+  const label = showTitle ? '<strong>' + escape(item.title) + '</strong>' : ''
+  return '<figure class="case-media"' + anchor + '>' + video + '<figcaption>' +
+    label + (item.note ? '<span>' + escape(item.note) + '</span>' : '') + '</figcaption></figure>'
+}
+
+function caseChapter(chapter) {
+  return [
+    '<section class="case-chapter">',
+    '<h4>' + escape(chapter.title) + '</h4>',
+    '<div class="chapter-copy">',
+    ...chapter.text.map(paragraph => '<p>' + escape(paragraph) + '</p>'),
+    '</div>',
+    '<div class="case-gallery">',
+    ...chapter.gallery.map(item => caseMedia(item, true)),
+    '</div>',
+    '</section>'
   ].join('\n')
 }
 
@@ -45,23 +76,21 @@ function caseStudy(project) {
     ['Constraints', project.constraints],
     ['Deliverables', project.result]
   ]
-  const visual = project.clip
-    ? '<video controls playsinline preload="none" poster="./assets/' + escape(project.poster ?? project.image) + '" aria-label="' +
-      escape(project.clipLabel) + '"><source src="./assets/' + escape(project.clip) +
-      '" type="video/mp4">' + projectImage(project, 'case-image') + '</video>'
-    : projectImage(project, 'case-image')
+  const chapters = project.sections ?? []
   return [
     '<details class="case-study" id="' + escape(project.id) + '">',
     '<summary>',
-    '<h3>' + escape(project.title) + '<span class="case-meta">' +
-      escape(project.brand) + ' <span aria-hidden="true">/</span> ' + escape(project.format) + '</span></h3>',
+    '<h3>' + escape(project.title) + '<span class="case-meta">' + projectMeta(project) + '</span></h3>',
     '<span class="case-toggle" aria-hidden="true"></span>',
     '</summary>',
-    '<div class="case-inside">',
+    '<div class="case-body">',
+    '<div class="case-inside' + (chapters.length ? ' case-overview' : '') + '">',
     '<dl class="case-copy">',
     ...entries.map(([label, body]) => '<div><dt>' + label + '</dt><dd>' + escape(body) + '</dd></div>'),
     '</dl>',
-    '<figure>' + visual + '<figcaption>' + escape(project.note) + '</figcaption></figure>',
+    ...(chapters.length ? [] : [caseMedia(project)]),
+    '</div>',
+    ...chapters.map(caseChapter),
     '</div>',
     '</details>'
   ].join('\n')
@@ -119,18 +148,19 @@ const home = '<!doctype html>\n' + [
   '<div class="hero-title-row"><h1 id="hero-title">' + profile.name.split(' ').map(name => '<span>' + escape(name) + '</span>').join(' ') + '</h1></div>',
   '<div class="hero-bottom">',
   '<div><p class="job-title">' + escape(profile.title) + '</p>',
-  '<p class="hero-description">Video essays, motion graphics and campaign design.</p></div>',
+  '<p class="hero-description">Video essays, motion graphics, campaigns and Shopify storefronts.</p></div>',
   '<div class="hero-portrait" aria-hidden="true"><img src="./favicon.svg" width="136" height="136" alt=""></div>',
   '</div></div></section>',
   '<section id="work" class="work" aria-labelledby="work-title">',
   '<div class="wrap">',
-  '<div class="work-heading"><h2 id="work-title">Work</h2><a href="#case-studies" class="index-link">Case study index</a></div>',
+  '<div class="work-heading"><h2 id="work-title">Work</h2></div>',
   '<div class="work-controls" hidden>',
   '<div class="project-filters" role="group" aria-label="Filter projects">',
   '<button type="button" data-filter="all" aria-pressed="true">All work</button>',
   '<button type="button" data-filter="MangaVeyl" aria-pressed="false">MangaVeyl</button>',
   '<button type="button" data-filter="Llysabel" aria-pressed="false">Llysabel</button>',
   '<button type="button" data-filter="motion" aria-pressed="false">Motion</button>',
+  '<button type="button" data-filter="shopify" aria-pressed="false">Shopify</button>',
   '</div>',
   '<div class="carousel-controls" role="group" aria-label="Project carousel controls">',
   '<span class="carousel-count" aria-hidden="true"></span>',
@@ -159,7 +189,7 @@ const home = '<!doctype html>\n' + [
   '<div><h2 id="youtube-title">MangaVeyl<br>on YouTube</h2>',
   '<p>Comics and manga, told through narrated chapters, Shorts and longer video essays.</p>',
   '<a class="youtube-link" href="' + escape(profile.youtube) + '"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 4.5a1 1 0 0 0-1.5.87v13.26a1 1 0 0 0 1.5.87l11.5-6.63a1 1 0 0 0 0-1.74z"/></svg>Visit the channel</a></div>',
-  '<a class="channel-art" href="' + escape(profile.youtube) + '" aria-label="Visit MangaVeyl on YouTube"><img src="./assets/manga-motion.webp" alt="" width="800" height="536" loading="lazy" decoding="async"></a>',
+  '<a class="channel-art" href="' + escape(profile.youtube) + '" aria-label="Visit MangaVeyl on YouTube"><img src="./assets/mangaveyl-banner.webp" alt="" width="900" height="600" loading="lazy" decoding="async"></a>',
   '</div></section>',
   '</main>',
   '<footer class="site-footer"><div class="wrap footer-inner"><span>' + escape(profile.name) + '</span><a href="#top">Back to top</a></div></footer>',
@@ -167,7 +197,11 @@ const home = '<!doctype html>\n' + [
   '</html>'
 ].join('\n')
 
-const media = new Set(projects.flatMap(project => [project.image, project.poster, project.clip]).filter(Boolean))
+const showcased = projects.flatMap(project => [
+  project,
+  ...(project.sections ?? []).flatMap(chapter => chapter.gallery)
+])
+const media = new Set(showcased.flatMap(item => [item.image, item.poster, item.clip]).filter(Boolean))
 await Promise.all([...media, 'og.png', 'apple-touch-icon.png'].map(name => access('public/assets/' + name)))
 await rm('dist', { recursive: true, force: true })
 await mkdir('dist')
