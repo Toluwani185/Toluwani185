@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 536">
+  <defs><linearGradient id="a" x2="1" y2="1"><stop stop-color="#b37480"/><stop offset="1" stop-color="#512631"/></linearGradient></defs>
+  <path fill="#34252a" d="M0 0h800v536H0z"/>
+  <g fill="url(#a)" stroke="#e1b8ae" stroke-width="2"><rect x="66" y="68" width="320" height="223"/><rect x="414" y="68" width="320" height="223"/></g>
+  <g fill="none" stroke="#f2cabc" stroke-width="4"><path d="M107 264c23-99 100-126 156-154m-127 156c18-62 78-108 169-142m-138 148c34-55 117-110 166-122M452 209c43-50 126-78 232-13m-232 13c85 43 141 46 232-13"/><path d="M551 214a32 32 0 0 0 61-7m-57 37c13 10 33 12 52 4"/></g>
+  <path d="M65 345h670m-670 117h670" stroke="#a58586" stroke-width="2"/>
+  <g fill="#cf8f94"><path d="M66 368h175v41H66zm184 0h105v41H250zm114 0h160v41H364zm169 0h201v41H533z"/></g>
+  <g fill="#edc2b2"><path d="M71 422h84v12H71zm110 0h111v12H181zm121 0h122v12H302zm146 0h109v12H448zm130 0h140v12H578z"/></g>
+  <path d="M402 333v149" stroke="#fef2df" stroke-width="2"/>
+</svg>

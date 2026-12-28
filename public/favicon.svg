@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Cartoon portrait with a buzz cut">
+  <defs>
+    <pattern id="buzz" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#25241f"/>
+      <circle cx="1.8" cy="1.8" r="1" fill="#5e5144"/>
+      <circle cx="5.5" cy="5.5" r=".8" fill="#5e5144"/>
+    </pattern>
+  </defs>
+  <rect width="128" height="128" rx="26" fill="#deff63"/>
+  <path d="M16 112c4-15 16-25 32-29h33c17 4 26 14 31 29l2 16H14z" fill="#22241d"/>
+  <path d="M47 82v13c6 13 28 14 36 0V81z" fill="#cc8968" stroke="#1d2018" stroke-width="3.5"/>
+  <path d="M37 51c-15-7-17 15-4 20l6 1m49-21c15-7 17 15 4 20l-6 1" fill="#e7a987" stroke="#201f19" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M34 46c0-22 12-34 30-34 18 0 30 12 30 34l-4 25c-2 14-13 25-26 25S40 85 38 71z" fill="#f2b895" stroke="#201f19" stroke-width="4"/>
+  <path d="M34 47v-5c0-19 12-30 30-30s30 11 30 30v5l-6 2-5-10c-13 4-27 4-38 0l-5 10z" fill="url(#buzz)" stroke="#201f19" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M45 55c3-2 8-2 11-1m17 0c3-1 8-1 11 1" fill="none" stroke="#24231d" stroke-width="2.6" stroke-linecap="round"/>
+  <ellipse cx="51" cy="61" rx="2.6" ry="3.4" fill="#24231d"/>
+  <ellipse cx="77" cy="61" rx="2.6" ry="3.4" fill="#24231d"/>
+  <path d="m64 62-3 9 5 1m-10 7c4 4 11 4 16-1" fill="none" stroke="#6a3a31" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M23 115c5-8 10-13 17-16m65 16c-5-8-10-13-17-16" stroke="#4a4c3f" stroke-width="2" fill="none" stroke-linecap="round"/>
+</svg>

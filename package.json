@@ -1,0 +1,12 @@
+{
+  "name": "mordecaii-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs && node preview.mjs",
+    "preview": "node preview.mjs"
+  }
+}

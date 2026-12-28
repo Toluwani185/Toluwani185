@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 536">
+  <defs><pattern id="paper" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 1h6" stroke="#b67159" stroke-opacity=".15"/></pattern></defs>
+  <path d="M0 0h800v536H0z" fill="#ead2b8"/><path d="M0 0h800v536H0z" fill="url(#paper)"/>
+  <path d="M46 410h708M46 124h708" stroke="#9b503d" stroke-width="1.3"/>
+  <g fill="#f4e3ce" stroke="#713b34" stroke-width="2"><rect x="46" y="147" width="222" height="236"/><rect x="289" y="147" width="222" height="236"/><rect x="532" y="147" width="222" height="236"/></g>
+  <g fill="none" stroke="#713b34" stroke-width="3">
+    <rect x="90" y="194" width="133" height="140" rx="5"/><path d="M90 288h133M157 194v140M97 287v-42h25v42m6 0v-65h24v65m10 0v-32h27v32m6 0v-56h19v56"/>
+    <path d="M330 297c33-15 58-36 74-69 13 39 30 55 62 64l-3 10c-22-3-42-11-56-25l4 40 16 12-2 8-25-5-25 5-2-8 16-12 5-40c-14 14-34 24-61 29z"/>
+    <path d="M600 333v-65a48 48 0 0 1 96 0v65m-92-54h87m-84-21c13-43 61-44 82 0m-64 55v-41m21 60v-47m22 28v-41"/><path d="M612 330l69-97m-56 103 67-83m-54 87 56-68"/>
+  </g>
+  <g fill="#713b34" font-family="monospace" font-size="17" letter-spacing="2"><text x="48" y="105">STORY BEATS</text><text x="48" y="446">CHICAGO</text><text x="289" y="446">TRAVEL</text><text x="532" y="446">SALON</text></g>
+</svg>

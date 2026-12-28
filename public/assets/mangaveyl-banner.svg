@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 536">
+  <defs><pattern id="paper" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.1" fill="#845b57"/></pattern></defs>
+  <path fill="#251e21" d="M0 0h800v536H0z"/>
+  <path fill="url(#paper)" opacity=".42" d="M0 0h800v536H0z"/>
+  <path fill="#372829" d="M63 127h674v282H63z"/>
+  <path fill="#9d494f" d="m64 342 218-214h170L176 409H64zM616 127h121v70L507 409H315z"/>
+  <path fill="none" stroke="#b8837d" stroke-width="2" d="M62 126h676v284H62zM137 166h526v204H137z" stroke-dasharray="8 6"/>
+  <rect x="231" y="201" width="338" height="134" fill="#2d2225" stroke="#ffe3c8" stroke-width="2"/>
+  <text x="400" y="282" text-anchor="middle" fill="#ffe3c8" font-family="serif" font-size="48">MangaVeyl</text>
+  <text x="400" y="473" text-anchor="middle" fill="#e7bbae" font-family="monospace" font-size="17" letter-spacing="2">CHANNEL BANNER SAFE AREA</text>
+</svg>
