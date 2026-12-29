@@ -79,15 +79,17 @@ export const projects = [
     "id": "mangaveyl-app",
     "title": "MangaVeyl Studio",
     "brand": "MangaVeyl Studio",
-    "format": "Android app in development",
+    "format": "Offline Android app in development",
     "image": "mangaveyl-app.webp",
     "alt": "An Android phone mockup showing a concept for MangaVeyl Studio’s scene editor",
     "note": "Concept mockup of the planned editor.",
-    "summary": "An Android editor designed around MangaVeyl’s narrated chapter recaps.",
-    "brief": "I wanted to assemble a recap on a phone without managing chapter artwork, narration and scene notes as separate jobs. The editor had to keep the work organized as a series grew.",
-    "approach": "I designed each series as a project with its own music setting. Within each chapter, the editor would bring imported artwork and an externally recorded voiceover together. The planned scene controls put timing and camera movement in the same pass before manual export.",
-    "constraints": "A phone screen has limited room for the current shot, the narration timeline and editing controls. The first version is scoped to Android and uses media already prepared by the creator.",
-    "result": "I documented the workflow and designed the interface concept. The app is in development. Android installation and video export still await verification."
+    "summary": "A planned offline workflow for turning artwork and narration into comic, manga and anime story videos.",
+    "caseDetails": [
+      ["Design goal", "I’m designing MangaVeyl Studio to bring my MangaVeyl production workflow into an offline Android app. Creators can focus on telling the story while the app handles the repeatable parts of the edit."],
+      ["What creators bring", "Creators import their own source pages or images and recorded narration. They can set up a background music track once and reuse it across videos."],
+      ["Planned workflow", "The app is designed to assemble the sequence around the narration, use camera movement to direct attention to details in the artwork, generate subtitles and mix in the saved background track."],
+      ["Intended output", "The goal is a finished video exported directly from the device. Creators can repeat the workflow for new videos without a per-video service limit. Capacity depends on the device and available storage."]
+    ]
   },
   {
     "id": "llysabel",

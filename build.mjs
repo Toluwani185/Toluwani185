@@ -86,13 +86,13 @@ function caseChapter(chapter) {
 }
 
 function caseStudy(project) {
-  const entries = [
+  const entries = (project.caseDetails ?? [
     ['Role', project.role],
     ['Brief', project.brief],
     ['Approach', project.approach],
     ['Constraints', project.constraints],
     ['Deliverables', project.result]
-  ].filter(([, value]) => value)
+  ]).filter(([, value]) => value)
   const chapters = project.sections ?? []
   return [
     '<details class="case-study" id="' + escape(project.id) + '">',
