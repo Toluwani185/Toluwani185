@@ -194,7 +194,8 @@ const home = page([
   '<div class="hero-title-row"><h1 id="hero-title">' + profile.name.split(' ').map(name => '<span>' + escape(name) + '</span>').join(' ') + '</h1></div>',
   '<div class="hero-bottom">',
   '<div><p class="job-title">' + escape(profile.title) + '</p>',
-  '<p class="hero-description">' + escape(profile.intro) + '</p></div>',
+  '<p class="hero-description">' + escape(profile.intro) + '</p>',
+  '<a class="cv-link" href="' + homeBase + escape(profile.resume) + '" download>Download CV (PDF)</a></div>',
   '<div class="hero-portrait" aria-hidden="true"><img src="./favicon.svg" width="136" height="136" alt=""></div>',
   '</div></div></section>',
   '<section id="work" class="work" aria-labelledby="work-title">',
@@ -264,7 +265,7 @@ const showcased = projects.flatMap(project => [
   ...(project.sections ?? []).flatMap(chapter => chapter.gallery)
 ])
 const media = new Set(showcased.flatMap(item => [item.image, item.poster, item.clip, item.brandMark]).filter(Boolean))
-await Promise.all([...media, 'og.png', 'apple-touch-icon.png'].map(name => access('public/assets/' + name)))
+await Promise.all([...media, profile.resume.replace('assets/', ''), 'og.png', 'apple-touch-icon.png'].map(name => access('public/assets/' + name)))
 await rm('dist', { recursive: true, force: true })
 await mkdir('dist')
 await cp('public', 'dist', { recursive: true })

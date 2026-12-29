@@ -5,6 +5,7 @@ export const profile = {
   "intro": "I create ads, videos and visual content for brands.",
   "youtube": "https://www.youtube.com/@mangaveyl",
   "tiktok": "https://www.tiktok.com/@mangaveyl",
+  "resume": "assets/Toluwani-Ogundiji-CV.pdf",
   "about": [
     "I’m Toluwani Ogundiji, a 24-year-old content creator and Shopify developer based in Lagos, Nigeria. I’ve worked in design and editing since 2018.",
     "I create ads and original content for brands and run my own content channels. I’ve built brands, created content for businesses in Lagos and collaborated remotely with clients abroad.",
