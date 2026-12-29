@@ -26,7 +26,7 @@ export const projects = [
     "brief": "Build a video channel around stories with a lot of context. A new viewer should be able to start with a Short or a longer essay and follow the conflict before learning the full history.",
     "approach": "I research the source material, choose which story beats the audience needs, then write a narration that gives the edit its structure. I time the cuts, camera moves and captions to the voiceover. I prepare the thumbnail, caption and release copy once the edit has a clear premise.",
     "constraints": "Vertical Shorts need to establish context quickly and leave space for subtitles. Longer videos need to explain unfamiliar ideas without holding up the story. Each format has its own pacing and framing.",
-    "result": "The work includes 15 Black Clover chapter recaps edited across November and December 2026, a serialized Superior Iron Man adaptation and the widescreen Doomsday essay.",
+    "result": "Selected work includes 15 Black Clover chapter recaps edited across November and December 2026, a serialized Superior Iron Man adaptation and the widescreen Doomsday essay.",
     "sections": [
       {
         "title": "Video work",
@@ -97,10 +97,10 @@ export const projects = [
     "brand": "Llysabel",
     "format": "Creative design and AI video",
     "image": "braids.webp",
-    "alt": "Madison and a stylist beneath the Llysabel salon logo in the AI promotional video",
+    "alt": "Madison showing her finished braids in a salon scene from the Llysabel AI video",
     "summary": "Daily social content promoting Llysabel’s hairdressing and makeup services.",
     "approach": "I use creative designs and fictional client stories to show people what the salon does. In The Braids I Saved, Madison goes from saving a braid style in Chicago to getting her hair done in Lagos. The appointment and finished look give Llysabel’s hairdressing work a place in the story.",
-    "result": "My work includes the finished captioned AI promo and ongoing graphics for the brand’s social channels.",
+    "result": "The video and graphics below are selected examples from my ongoing work. I’ve also edited hair transformations and salon team introductions.",
     "sections": [
       {
         "title": "AI video",
@@ -110,7 +110,7 @@ export const projects = [
             "id": "braids",
             "title": "The Braids I Saved",
             "image": "braids.webp",
-            "alt": "Madison and a stylist beneath the Llysabel salon logo in the AI promotional video",
+            "alt": "Madison showing her finished braids in a salon scene from the Llysabel AI video",
             "note": "Finished two-minute AI promo. Captioned fictional client story.",
             "clip": "llysabel-the-braids-i-saved.mp4",
             "poster": "llysabel-promo-poster.webp",
@@ -142,7 +142,7 @@ export const projects = [
         ]
       }
     ],
-    "role": "I create daily designs and AI videos to help more people discover Llysabel and its salon services."
+    "role": "I make daily social content to promote Llysabel’s hairdressing and makeup services. The work includes creative designs, captioned salon edits and original AI videos."
   },
   {
     "id": "speedway",
@@ -150,11 +150,11 @@ export const projects = [
     "brand": "Speedway Global Logistics",
     "format": "Brand promotion",
     "image": "speedway-cover.webp",
-    "alt": "Speedway Global Logistics’ blue freight forwarding poster with the company logo and an aircraft",
+    "alt": "A container ship from Speedway Global Logistics’ freight services artwork",
     "summary": "Freight service and seasonal promotions for a logistics company.",
-    "role": "I spent seven months with Speedway Global Logistics Ltd. I started in operations, then moved into marketing and created content to promote the company and its services.",
+    "role": "I spent seven months at Speedway Global Logistics Ltd, starting in operations and moving into marketing. I created content to promote its freight services and build awareness of the company.",
     "approach": "The freight flyer pairs an aircraft and a cargo ship with the service list to make Speedway’s air and sea freight work clear at a glance. The Christmas design reuses those transport motifs in a ribbon tree to give the seasonal greeting a connection to the business.",
-    "result": "I made the freight services flyer, designed greetings for Christmas and Eid El Kabir, and created a short Christmas motion video.",
+    "result": "The pieces shown here are a selection of my marketing work at Speedway. They include a freight services design, brand greetings for Christmas and Eid El Kabir, and a seasonal motion video.",
     "sections": [
       {
         "title": "Campaign artwork",
@@ -210,11 +210,11 @@ export const projects = [
     "brand": "Motion Graphics",
     "format": "Creative video content",
     "image": "motion-graphics.webp",
-    "alt": "Four stills from the MangaVeyl, Llysabel, Temi Belle Hair and Speedway holiday videos",
+    "alt": "A pink snow globe around an illustrated shop from the Temi Belle Hair motion video",
     "summary": "Motion content for brand messages, visual storytelling and promotion.",
     "brief": "Give businesses a creative way to share a message with the people who follow them.",
     "approach": "I use type, imagery and pacing to fit each brand. In these seasonal pieces, the opening sets the tone, and the animation gives the greeting and sign-off room to read.",
-    "result": "Four original motion pieces for MangaVeyl, Llysabel, Temi Belle Hair and Speedway.",
+    "result": "The four videos shown here are seasonal examples for MangaVeyl, Llysabel, Temi Belle Hair and Speedway.",
     "sections": [
       {
         "title": "Videos",
@@ -269,13 +269,13 @@ export const projects = [
     "title": "Shopify Store Design",
     "brand": "Shopify Store Design",
     "format": "E-commerce storefronts",
-    "image": "my-clevora-bags.webp",
-    "alt": "My Clevora Bags’ reel stills showing compact pouches, one attached to a keyring",
+    "image": "shopify-cover.webp",
+    "alt": "A folded Clevora bag with a brass-colored keyring in a Clevora Instagram reel still",
     "summary": "Storefront design, product pages and imagery across three Shopify shops.",
     "brief": "These Shopify stores retailed supplier products under their own brands and targeted international customers. I built two stores and worked on an existing one.",
     "approach": "I used the homepage, menus and collections to help shoppers find products. I grouped photography with options and purchase information on product pages, retouched product photos and designed banners for storefront marketing.",
     "constraints": "On a phone, product detail and purchasing information had to fit close together. Image cleanup also had to preserve the appearance of the product.",
-    "result": "I built the My Clevora Bags and Snizzer Toys storefronts and worked on Snizzer Wellness’s existing shop. These are historical projects. The Clevora gallery uses product stills from the brand’s reels. The Snizzer examples use representative imagery.",
+    "result": "I built the My Clevora Bags and Snizzer Toys storefronts and worked on Snizzer Wellness’s existing shop. The examples below focus on product presentation across three historical stores. Clevora’s gallery uses the brand’s reel stills. The Snizzer examples use representative imagery.",
     "sections": [
       {
         "title": "Storefront builds",
