@@ -35,7 +35,7 @@ export const projects = [
     "brief": "Build a video channel around stories with a lot of context. A new viewer should be able to start with a Short or a longer essay and follow the conflict before learning the full history.",
     "approach": "I research the source material, choose which story beats the audience needs, then write a narration that gives the edit its structure. I time the cuts, camera moves and captions to the voiceover. I prepare the thumbnail, caption and release copy once the edit has a clear premise.",
     "constraints": "Vertical Shorts need to establish context quickly and leave space for subtitles. Longer videos need to explain unfamiliar ideas without holding up the story. Each format has its own pacing and framing.",
-    "result": "Selected work includes 15 Black Clover chapter recaps edited across November and December 2026, a serialized Superior Iron Man adaptation and the widescreen Doomsday essay.",
+    "result": "MangaVeyl has developed from manga chapter recaps into a multi-format comic storytelling channel, with serialized Shorts and widescreen narratives. Between 12 and 25 December 2026, MangaVeyl recorded 19,892 views on YouTube and 16,126 on TikTok, based on Metricool analytics.",
     "sections": [
       {
         "title": "Video work",
@@ -70,7 +70,7 @@ export const projects = [
       {
         "title": "Channel identity and publishing",
         "text": [
-          "I designed thumbnails and prepared timed captions and release copy alongside the videos. I also adjusted the channel banner so its wordmark stays inside YouTube’s safe area on small screens."
+          "I manage the channel’s visual identity, thumbnails, captions, search-friendly titles and publishing schedules across YouTube and TikTok. I use channel analytics to understand how audiences respond to each format and inform future production. I also adjusted the channel banner so its wordmark stays inside YouTube’s safe area on small screens."
         ],
         "gallery": [
           {
