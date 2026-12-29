@@ -70,24 +70,22 @@ export const projects = [
             "note": "The safe-fit export for YouTube."
           }
         ]
-      },
-      {
-        "title": "MangaVeyl Studio",
-        "text": [
-          "I started designing an Android tool to keep chapter artwork, a separately recorded voiceover and the scene edit together on a phone. A series has its own project and music setting. Each chapter holds its images and narration, with controls for scene timing and camera movement before manual export.",
-          "The app is in development. The workflow is documented, and installation and video export still await verification."
-        ],
-        "gallery": [
-          {
-            "id": "mangaveyl-app",
-            "title": "Android editor concept",
-            "image": "mangaveyl-app.webp",
-            "alt": "An Android phone mockup showing a concept for MangaVeyl Studio’s scene editor",
-            "note": "Concept mockup of the planned editor."
-          }
-        ]
       }
     ]
+  },
+  {
+    "id": "mangaveyl-app",
+    "title": "MangaVeyl Studio",
+    "brand": "MangaVeyl Studio",
+    "format": "Android app in development",
+    "image": "mangaveyl-app.webp",
+    "alt": "An Android phone mockup showing a concept for MangaVeyl Studio’s scene editor",
+    "note": "Concept mockup of the planned editor.",
+    "summary": "An Android editor designed around MangaVeyl’s narrated chapter recaps.",
+    "brief": "I wanted to assemble a recap on a phone without managing chapter artwork, narration and scene notes as separate jobs. The editor had to keep the work organized as a series grew.",
+    "approach": "I designed each series as a project with its own music setting. Within each chapter, the editor would bring imported artwork and an externally recorded voiceover together. The planned scene controls put timing and camera movement in the same pass before manual export.",
+    "constraints": "A phone screen has limited room for the current shot, the narration timeline and editing controls. The first version is scoped to Android and uses media already prepared by the creator.",
+    "result": "I documented the workflow and designed the interface concept. The app is in development. Android installation and video export still await verification."
   },
   {
     "id": "llysabel",
