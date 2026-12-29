@@ -225,6 +225,19 @@ progress::-moz-progress-bar { background: #546300; }
 .about-layout { display: grid; grid-template-columns: 1fr minmax(0, 1.15fr); gap: 1.4rem 3rem; align-items: start; }
 .about-copy { max-width: 43rem; font-size: clamp(1.06rem, 1.6vw, 1.32rem); line-height: 1.58; }
 .about-copy p + p { margin-top: .85em; }
+.about-expertise {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: .8rem 1.5rem;
+  margin: 1.4rem 0 0;
+  padding-top: .85rem;
+  border-top: 1px solid #454c28;
+  font-size: .93rem;
+  line-height: 1.5;
+}
+.about-expertise dt { font-weight: 700; }
+.about-expertise dd { margin: .2rem 0 0; }
+
 .contact { margin-top: 1.5rem; }
 .contact h2 { font-size: 1.25rem; letter-spacing: -.035em; }
 .contact ul { padding: 0; list-style: none; }

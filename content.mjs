@@ -1,15 +1,19 @@
 export const profile = {
   "name": "Toluwani Ogundiji",
-  "title": "Creative content specialist",
+  "title": "Creative content and Shopify specialist",
   "description": "Brand videos, motion graphics, campaign design, comic storytelling and Shopify storefronts by Lagos-based content creator Toluwani Ogundiji.",
-  "intro": "Videos, motion graphics and designs that help businesses reach more people.",
+  "intro": "I create ads, videos and visual content for brands.",
   "youtube": "https://www.youtube.com/@mangaveyl",
   "tiktok": "https://www.tiktok.com/@mangaveyl",
   "about": [
-    "I’m Toluwani Ogundiji, a creative content and brand promotion specialist based in Lagos, Nigeria. I’ve worked freelance in graphic design and photo and video editing since 2018. I use video production, AI video, motion graphics and visual design to help businesses show people what they do.",
-    "At Llysabel Signature, I create daily social content for its hairdressing and makeup services. Some pieces show a style or promote a booking. Others tell a story, like The Braids I Saved, an original AI video that follows a fictional client from Chicago to a braid appointment in Lagos.",
-    "I spent seven months at Speedway Global Logistics Ltd. I started in operations and moved into marketing, where I made freight service graphics and seasonal content. I’ve also worked on Shopify stores that presented supplier products to international shoppers. My work included organizing collections and product pages and creating or editing product imagery.",
-    "I run MangaVeyl on YouTube and TikTok. I write and edit narrated comic and manga videos, time the visuals and subtitles to the voiceover, and design the thumbnails. I’m developing MangaVeyl Studio, an Android editor built around that workflow, with chapter organization and planned controls for timing scenes to narration."
+    "I’m Toluwani Ogundiji, a 24-year-old content creator and Shopify developer based in Lagos, Nigeria. I’ve worked in design and editing since 2018.",
+    "I create ads and original content for brands and run my own content channels. I’ve built brands, created content for businesses in Lagos and collaborated remotely with clients abroad.",
+    "I’ve built and run five Shopify stores of my own. Three are featured here.",
+    "I currently create content for Llysabel. I previously worked in operations and then marketing at Speedway Global Logistics."
+  ],
+  "expertise": [
+    ["Skills", "Creative advertising, video production and editing, AI video, motion graphics, visual design and Shopify store development."],
+    ["Tools", "Photoshop, Lightroom, Canva, CapCut, Picsart, ChatGPT and Google Flow."]
   ],
   "contact": []
 }
@@ -96,8 +100,8 @@ export const projects = [
     "title": "Llysabel",
     "brand": "Llysabel",
     "format": "Creative design and AI video",
-    "image": "braids.webp",
-    "alt": "Madison showing her finished braids in a salon scene from the Llysabel AI video",
+    "image": "llysabel-cover.webp",
+    "alt": "Llysabel’s gold LB monogram and wordmark on black",
     "summary": "Daily social content promoting Llysabel’s hairdressing and makeup services.",
     "approach": "I use creative designs and fictional client stories to show people what the salon does. In The Braids I Saved, Madison goes from saving a braid style in Chicago to getting her hair done in Lagos. The appointment and finished look give Llysabel’s hairdressing work a place in the story.",
     "result": "The video and graphics below are selected examples from my ongoing work. I’ve also edited hair transformations and salon team introductions.",
@@ -270,7 +274,7 @@ export const projects = [
     "brand": "Shopify Store Design",
     "format": "E-commerce storefronts",
     "image": "shopify-cover.webp",
-    "alt": "A folded Clevora bag with a brass-colored keyring in a Clevora Instagram reel still",
+    "alt": "Representative Clevora storefront concept with the brand’s wordmark and a product still from its Instagram reel.",
     "summary": "Storefront design, product pages and imagery across three Shopify shops.",
     "brief": "These Shopify stores retailed supplier products under their own brands and targeted international customers. I built two stores and worked on an existing one.",
     "approach": "I used the homepage, menus and collections to help shoppers find products. I grouped photography with options and purchase information on product pages, retouched product photos and designed banners for storefront marketing.",
