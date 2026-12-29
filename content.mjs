@@ -3,6 +3,7 @@ export const profile = {
   "title": "Content creator",
   "description": "Video essays, motion graphics, campaign design and Shopify storefronts by Lagos-based content creator Toluwani Ogundiji.",
   "youtube": "https://www.youtube.com/@mangaveyl",
+  "tiktok": "https://www.tiktok.com/@mangaveyl",
   "about": [
     "I’m Toluwani Ogundiji, a content creator based in Lagos, Nigeria. I run MangaVeyl, a YouTube channel about comics and manga, and create content for Llysabel Signature, a hair and makeup brand in Egbeda.",
     "My work ranges from writing a narrated comic recap to editing a salon transformation or designing a flyer. I’ve worked freelance as a graphic designer and photo and video editor since 2018. I also design Shopify storefronts and prepare the product photography and banners they use.",

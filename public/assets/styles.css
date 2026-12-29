@@ -232,20 +232,26 @@ progress::-moz-progress-bar { background: #546300; }
 .youtube-layout { display: grid; grid-template-columns: 1fr 1.06fr; align-items: center; gap: 2.3rem clamp(1rem, 5vw, 5rem); }
 .youtube h2 { font-size: clamp(2.6rem, 6.2vw, 6rem); font-weight: 900; }
 .youtube p { max-width: 27rem; margin-top: 1.15rem; line-height: 1.55; color: #d2d3c9; }
-.youtube-link {
+.channel-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem;
+  margin-top: 1.35rem;
+}
+.channel-link {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
+  min-width: 6.4rem;
   min-height: 2.85rem;
-  gap: .5rem;
   background: var(--lime);
   color: var(--ink);
-  margin-top: 1.35rem;
   padding: .65rem .9rem;
   text-decoration: none;
   font-weight: 800;
   border: 1px solid transparent;
 }
-.youtube-link:hover { background: transparent; color: var(--lime); border-color: var(--lime); }
+.channel-link:is(:hover, :focus-visible) { background: transparent; color: var(--lime); border-color: var(--lime); }
 .channel-art { border: 1px solid #4f5445; background: #20231d; }
 .channel-art img { width: 100%; height: auto; }
 .site-footer { border-top: 1px solid #484d40; color: var(--paper); }
@@ -267,7 +273,6 @@ progress::-moz-progress-bar { background: #546300; }
   .project-card { flex-basis: 85%; }
   .case-inside, .youtube-layout { grid-template-columns: minmax(0, 1fr); }
   .case-inside figure { grid-row: 1; }
-  .youtube h2 br { display: none; }
 }
 @media (max-width: 350px) {
   .site-header .wordmark { max-width: 8rem; }
@@ -313,11 +318,11 @@ progress::-moz-progress-bar { background: #546300; }
   }
   .site-header nav a:is(:hover, :focus-visible, [aria-current])::after { transform: scaleX(1); }
 
-  .work-controls button, .youtube-link {
+  .work-controls button, .channel-link {
     transition: background-color .24s ease, color .24s ease, border-color .24s ease;
   }
   .card-image, .channel-art img { transition: scale .6s var(--ease-out); }
-  .card-link:focus-visible .card-image, .channel-art:focus-visible img { scale: 1.035; }
+  .card-link:focus-visible .card-image { scale: 1.035; }
   @media (hover: hover) {
     .card-link:hover .card-image, .channel-art:hover img { scale: 1.045; }
   }
