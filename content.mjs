@@ -35,7 +35,7 @@ export const projects = [
     "brief": "Build a video channel around stories with a lot of context. A new viewer should be able to start with a Short or a longer essay and follow the conflict before learning the full history.",
     "approach": "I research the source material, choose which story beats the audience needs, then write a narration that gives the edit its structure. I time the cuts, camera moves and captions to the voiceover. I prepare the thumbnail, caption and release copy once the edit has a clear premise.",
     "constraints": "Vertical Shorts need to establish context quickly and leave space for subtitles. Longer videos need to explain unfamiliar ideas without holding up the story. Each format has its own pacing and framing.",
-    "result": "MangaVeyl has developed from manga chapter recaps into a multi-format comic storytelling channel, with serialized Shorts and widescreen narratives. Between 12 and 25 December 2026, MangaVeyl recorded 19,892 views on YouTube and 16,126 on TikTok, based on Metricool analytics.",
+    "result": "MangaVeyl has developed from manga chapter recaps into a multi-format comic storytelling channel, with serialized Shorts and widescreen narratives. The channel has surpassed 1 million combined views across both platforms. YouTube recorded 547.8K lifetime views, 13.3K likes and 457 subscribers as of 29 December 2026. TikTok recorded 456.3K post views, 15.6K likes, 10.8K profile views and 308 shares in the 365 days ending 27 December 2026. These figures come from the native platform analytics.",
     "sections": [
       {
         "title": "Video work",
