@@ -103,41 +103,17 @@ carousel.addEventListener('keydown', event => {
   move(shortcuts.get(event.key))
 })
 
-function openHash(focus = false) {
+const legacyLinks = new Map(JSON.parse(document.querySelector('#legacy-project-links').textContent))
+
+function resolveLegacyHash() {
   let id
   try { id = decodeURIComponent(location.hash.slice(1)) } catch { return }
-  const anchor = document.getElementById(id)
-  const study = anchor?.closest('.case-study')
-  if (!(study instanceof HTMLDetailsElement)) return
-  study.open = true
-  requestAnimationFrame(() => {
-    if (focus) study.querySelector('summary').focus({ preventScroll: true })
-    anchor.scrollIntoView({ block: 'start' })
-  })
+  const destination = legacyLinks.get(id)
+  if (destination) location.replace(destination)
 }
 
-for (const link of carousel.querySelectorAll('.card-link')) {
-  link.addEventListener('click', event => {
-    if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
-    const study = document.getElementById(link.hash.slice(1))
-    if (study) study.open = true
-    requestAnimationFrame(() => {
-      if (location.hash === link.hash) openHash(true)
-    })
-  })
-}
-window.addEventListener('hashchange', () => openHash())
-openHash()
-
-const videos = [...document.querySelectorAll('.case-body video')]
-for (const video of videos) {
-  video.closest('details').addEventListener('toggle', event => {
-    if (!event.currentTarget.open) video.pause()
-  })
-  video.addEventListener('play', () => {
-    for (const other of videos) if (other !== video) other.pause()
-  })
-}
+window.addEventListener('hashchange', resolveLegacyHash)
+resolveLegacyHash()
 
 controls.hidden = false
 meter.hidden = false
@@ -146,7 +122,7 @@ update()
 
 const navLinks = [...document.querySelectorAll('.site-header nav a')]
 const navSections = [...document.querySelectorAll('main > section')]
-const navNames = { work: '#work', 'case-studies': '#work', about: '#about', youtube: '#youtube' }
+const navNames = { work: '#work', about: '#about', youtube: '#youtube' }
 const currentSections = new Set()
 
 const navigationObserver = new IntersectionObserver(entries => {
@@ -178,7 +154,7 @@ function revealOnEntry(targets, root = null) {
 
 if (!reducedMotion.matches) {
   revealOnEntry(document.querySelectorAll(
-    '.work-heading, .case-studies h2, .case-study, .about h2, .about-copy p, .youtube-layout > div, .channel-art, .footer-inner'
+    '.work-heading, .about h2, .about-copy p, .youtube-layout > div, .channel-art, .footer-inner'
   ))
   revealOnEntry(cards, carousel)
 }

@@ -1,7 +1,7 @@
 import { createReadStream } from 'node:fs'
 import { stat } from 'node:fs/promises'
 import { createServer } from 'node:http'
-import { extname, resolve, sep } from 'node:path'
+import { extname, relative, resolve, sep } from 'node:path'
 import { parseArgs } from 'node:util'
 
 const root = resolve('dist')
@@ -25,13 +25,23 @@ const mediaTypes = {
 
 createServer(async (request, response) => {
   try {
-    const pathname = decodeURIComponent(new URL(request.url, 'http://localhost').pathname)
-    const filename = resolve(root, pathname === '/' ? 'index.html' : '.' + pathname)
-    if (!filename.startsWith(root + sep) || !['GET', 'HEAD'].includes(request.method)) {
+    const url = new URL(request.url, 'http://localhost')
+    const pathname = decodeURIComponent(url.pathname)
+    let filename = resolve(root, '.' + pathname)
+    if ((filename !== root && !filename.startsWith(root + sep)) || !['GET', 'HEAD'].includes(request.method)) {
       response.writeHead(404).end()
       return
     }
-    const file = await stat(filename)
+    let file = await stat(filename)
+    if (file.isDirectory()) {
+      if (!url.pathname.endsWith('/')) {
+        const directory = relative(root, filename).split(sep).map(encodeURIComponent).join('/')
+        response.writeHead(308, { Location: '/' + directory + '/' + url.search }).end()
+        return
+      }
+      filename = resolve(filename, 'index.html')
+      file = await stat(filename)
+    }
     if (!file.isFile()) {
       response.writeHead(404).end()
       return

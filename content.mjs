@@ -85,6 +85,7 @@ export const projects = [
   },
   {
     "id": "mangaveyl-app",
+    "slug": "mangaveyl-studio",
     "title": "MangaVeyl Studio",
     "brand": "MangaVeyl Studio",
     "format": "Offline Android app in development",
@@ -146,6 +147,56 @@ export const projects = [
             "image": "llysabel-bookings.webp",
             "alt": "Llysabel’s festive flyer announcing that the shop is open and taking bookings",
             "note": "The finished Llysabel shop and booking flyer."
+          }
+        ]
+      },
+      {
+        "id": "llysabel-bridal",
+        "title": "Bridal makeup campaign",
+        "layout": "campaign",
+        "text": [
+          "Five concept ads for Llysabel’s bridal makeup services. Each piece pairs a wedding detail with makeup, from lipstick in a ring box to a brush sweeping powder across a veil."
+        ],
+        "gallery": [
+          {
+            "id": "llysabel-bridal-say-yes",
+            "title": "Say Yes to the Shade",
+            "image": "llysabel-bridal-say-yes.webp",
+            "width": 1080,
+            "height": 1350,
+            "alt": "Red lipstick in an open burgundy ring box"
+          },
+          {
+            "id": "llysabel-bridal-first-look",
+            "title": "The First Look",
+            "image": "llysabel-bridal-first-look.webp",
+            "width": 1080,
+            "height": 1350,
+            "alt": "Bridal portrait in a gold headwrap framed in a compact mirror"
+          },
+          {
+            "id": "llysabel-bridal-something-blue",
+            "title": "Something Blue",
+            "image": "llysabel-bridal-something-blue.webp",
+            "width": 1080,
+            "height": 1350,
+            "alt": "Close-up of a bridal eye look with blue eyeliner, a pearl and a sheer veil"
+          },
+          {
+            "id": "llysabel-bridal-sealed-with-a-kiss",
+            "title": "Sealed With a Kiss",
+            "image": "llysabel-bridal-sealed-with-a-kiss.webp",
+            "width": 1080,
+            "height": 1350,
+            "alt": "Lipstick kiss on a cream envelope beside a red lipstick and burgundy satin"
+          },
+          {
+            "id": "llysabel-bridal-the-aisle",
+            "title": "The Aisle Starts Here",
+            "image": "llysabel-bridal-the-aisle.webp",
+            "width": 1080,
+            "height": 1350,
+            "alt": "Makeup brush sweeping powder across sheer bridal tulle"
           }
         ]
       }

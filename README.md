@@ -1,6 +1,6 @@
 # Toluwani Ogundiji’s creative portfolio
 
-A single-page creative portfolio with six case studies covering MangaVeyl, MangaVeyl Studio, Llysabel, Speedway Global Logistics, Motion Graphics and Shopify Store Design. The Llysabel case includes the captioned AI promo The Braids I Saved as a playable and downloadable MP4. The Speedway case includes three original campaign designs and a Christmas video excerpt. The Motion Graphics gallery contains all four approved videos. The Shopify case study covers My Clevora Bags, Snizzer Toys and Snizzer Wellness.
+A creative portfolio homepage with dedicated case studies for MangaVeyl, MangaVeyl Studio, Llysabel, Speedway Global Logistics, Motion Graphics and Shopify Store Design. The Llysabel case includes the captioned AI promo The Braids I Saved as a playable and downloadable MP4. The Speedway case includes three original campaign designs and a Christmas video excerpt. The Motion Graphics gallery contains all four approved videos. The Shopify case study covers My Clevora Bags, Snizzer Toys and Snizzer Wellness.
 
 ## Preview and build
 
@@ -10,7 +10,7 @@ Use Node.js 20 or later. From the project folder, run:
 npm run dev
 ```
 
-Open http://localhost:4173. The script builds the page and starts a local preview server. Run `npm run build` after editing the source. Use `npm run preview` if you already have a build. The deployable files are in `dist/`.
+Open http://localhost:4173. The script builds the homepage and all six case study pages, then starts a local preview server. Run `npm run build` after editing the source. Use `npm run preview` if you already have a build. The deployable files are in `dist/`.
 
 ## Deploy on Vercel
 
@@ -28,6 +28,6 @@ See [Vercel’s build settings documentation](https://vercel.com/docs/builds/con
 - Add confirmed public contact links to `profile.contact` as objects with `label` and `url`. The contact section appears when there is at least one link.
 - `public/assets/` contains the portfolio artwork, approved motion exports, video posters, social banner and shared styles.
 - `public/favicon.svg` is the vector icon. The alternate favicon and Apple icon are included.
-- `build.mjs` renders the page and metadata.
+- `build.mjs` renders the homepage, the project pages under `/projects/` and their metadata. Each case study has a direct URL. Older homepage links to a case or gallery item lead to the corresponding project page.
 
 Concept covers and representative product imagery are labeled in their case studies. The Motion Graphics gallery includes player controls for each video. Review the copy, project artwork and contact preferences before publishing.
