@@ -12,8 +12,8 @@ export const profile = {
     "I currently create content for Llysabel. I previously worked in operations and then marketing at Speedway Global Logistics."
   ],
   "expertise": [
-    ["Skills", "Creative advertising, video production and editing, AI video, motion graphics, visual design and Shopify store development."],
-    ["Tools", "Photoshop, Lightroom, Canva, CapCut, Picsart, ChatGPT and Google Flow."]
+    ["Skills", "Creative advertising, video production and editing, AI video, motion graphics, visual design, photo retouching and color correction, and Shopify store development and domain setup."],
+    ["Tools", "Adobe Premiere Pro, Photoshop, Lightroom, Canva, CapCut, Picsart, ChatGPT and Google Flow."]
   ],
   "contact": []
 }
