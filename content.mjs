@@ -99,7 +99,7 @@ export const projects = [
     "id": "llysabel",
     "title": "Llysabel",
     "brand": "Llysabel",
-    "format": "Creative design and AI video",
+    "format": "Brand Promotion & Content Creation",
     "image": "llysabel-cover.webp",
     "alt": "Llysabel’s gold LB monogram and wordmark on black",
     "summary": "Daily social content promoting Llysabel’s hairdressing and makeup services.",
