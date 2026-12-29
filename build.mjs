@@ -30,7 +30,7 @@ function projectMeta(project) {
 
 function card(project, index) {
   return [
-    '<li class="project-card" data-brand="' + escape(project.brand) + '" data-category="' + escape(project.category ?? '') + '" data-motion="' + Boolean(project.motion) + '">',
+    '<li class="project-card">',
     '<a href="#' + escape(project.id) + '" class="card-link">',
     '<div class="card-art">' + projectImage(project, 'card-image', index < 3 ? 'eager' : 'lazy') + '</div>',
     '<div class="card-text">',
@@ -59,9 +59,11 @@ function caseChapter(chapter) {
   return [
     '<section class="case-chapter">',
     '<h4>' + escape(chapter.title) + '</h4>',
-    '<div class="chapter-copy">',
-    ...chapter.text.map(paragraph => '<p>' + escape(paragraph) + '</p>'),
-    '</div>',
+    ...(chapter.text.length ? [
+      '<div class="chapter-copy">',
+      ...chapter.text.map(paragraph => '<p>' + escape(paragraph) + '</p>'),
+      '</div>'
+    ] : []),
     '<div class="case-gallery">',
     ...chapter.gallery.map(item => caseMedia(item, true)),
     '</div>',
@@ -153,16 +155,9 @@ const home = '<!doctype html>\n' + [
   '</div></div></section>',
   '<section id="work" class="work" aria-labelledby="work-title">',
   '<div class="wrap">',
-  '<div class="work-heading"><h2 id="work-title">Work</h2></div>',
-  '<div class="work-controls" hidden>',
-  '<div class="project-filters" role="group" aria-label="Filter projects">',
-  '<button type="button" data-filter="all" aria-pressed="true">All work</button>',
-  '<button type="button" data-filter="MangaVeyl" aria-pressed="false">MangaVeyl</button>',
-  '<button type="button" data-filter="Llysabel" aria-pressed="false">Llysabel</button>',
-  '<button type="button" data-filter="motion" aria-pressed="false">Motion</button>',
-  '<button type="button" data-filter="shopify" aria-pressed="false">Shopify</button>',
-  '</div>',
-  '<div class="carousel-controls" role="group" aria-label="Project carousel controls">',
+  '<div class="work-heading">',
+  '<h2 id="work-title">Work</h2>',
+  '<div class="work-controls carousel-controls" role="group" aria-label="Project carousel controls" hidden>',
   '<span class="carousel-count" aria-hidden="true"></span>',
   '<button class="carousel-prev" type="button" aria-controls="projects" aria-label="Previous project">Prev</button>',
   '<button class="carousel-next" type="button" aria-controls="projects" aria-label="Next project">Next</button>',

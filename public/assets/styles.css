@@ -130,16 +130,15 @@ button { font: inherit; cursor: pointer; color: inherit; }
 .hero-portrait img { width: 100%; height: auto; }
 .work { overflow: clip; padding: clamp(2.3rem, 4.2vw, 4.4rem) 0 clamp(2.5rem, 5vw, 4.8rem); background: var(--paper); }
 h2 { font-size: clamp(2.5rem, 7vw, 6.9rem); font-weight: 900; line-height: .91; letter-spacing: -.085em; }
-.work-heading { margin-bottom: 1.35rem; }
-.work-controls {
+.work-heading {
   display: flex;
   flex-wrap: wrap;
+  align-items: end;
   justify-content: space-between;
-  align-items: center;
-  gap: .85rem 1.25rem;
-  margin-bottom: .85rem;
+  gap: .85rem 1rem;
+  margin-bottom: 1.35rem;
 }
-.project-filters, .carousel-controls { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; }
+.carousel-controls { display: flex; align-items: center; gap: .4rem; }
 .work-controls button {
   min-height: 2.75rem;
   padding: .45rem .85rem;
@@ -150,7 +149,6 @@ h2 { font-size: clamp(2.5rem, 7vw, 6.9rem); font-weight: 900; line-height: .91; 
   font-weight: 700;
 }
 .work-controls button:hover { border-color: var(--ink); background: #e3e5d8; }
-.work-controls button[aria-pressed="true"] { border-color: var(--ink); background: var(--ink); color: var(--paper); }
 .work-controls button[aria-disabled="true"] { color: #727469; border-color: var(--line); cursor: default; background: transparent; }
 .carousel-count { margin-inline: .25rem .45rem; color: var(--muted); font: .85rem ui-monospace, Consolas, monospace; font-variant-numeric: tabular-nums; }
 .carousel {

@@ -17,14 +17,13 @@ export const projects = [
     "title": "MangaVeyl",
     "brand": "MangaVeyl",
     "format": "Channel and video production",
-    "motion": true,
     "image": "superior-iron-man.webp",
     "alt": "Detail from MangaVeyl’s thumbnail for the first Superior Iron Man episode",
     "summary": "I develop and edit narrated comic and manga stories for YouTube and TikTok.",
     "brief": "Build a video channel around stories with a lot of context. A new viewer should be able to start with a Short or a longer essay and follow the conflict before learning the full history.",
     "approach": "I research the source material, choose which story beats the audience needs, then write a narration that gives the edit its structure. I time the cuts, camera moves and captions to the voiceover. I prepare the thumbnail, caption and release copy once the edit has a clear premise.",
     "constraints": "Vertical Shorts need to establish context quickly and leave space for subtitles. Longer videos need to explain unfamiliar ideas without holding up the story. Each format has its own pacing and framing.",
-    "result": "The body of work includes 15 Black Clover chapter recaps edited across November and December 2026, a serialized Superior Iron Man adaptation, the widescreen Doomsday essay and a seasonal motion graphic for the channel.",
+    "result": "The work includes 15 Black Clover chapter recaps edited across November and December 2026, a serialized Superior Iron Man adaptation and the widescreen Doomsday essay.",
     "sections": [
       {
         "title": "Video work",
@@ -53,23 +52,13 @@ export const projects = [
             "image": "doomsday.webp",
             "alt": "Two planets nearly touch, with bright atmospheric light along the point of contact",
             "note": "Original cover art interpreting the incursion in the essay."
-          },
-          {
-            "id": "mangaveyl-holiday",
-            "title": "Christmas and New Year",
-            "image": "manga-motion.webp",
-            "alt": "A Christmas title and holiday artwork from MangaVeyl’s seasonal animation",
-            "note": "Frames from MangaVeyl’s finished holiday greeting.",
-            "clip": "mangaveyl-holiday.mp4",
-            "poster": "mangaveyl-holiday-poster.webp",
-            "clipLabel": "MangaVeyl’s Christmas and New Year greeting motion graphic."
           }
         ]
       },
       {
         "title": "Channel identity and publishing",
         "text": [
-          "I designed the thumbnails and prepared timed captions and release copy alongside the videos. I also adjusted the channel banner so its wordmark stays inside YouTube’s safe area on small screens. The Christmas and New Year piece applies the same identity to a greeting for the channel’s viewers."
+          "I designed thumbnails and prepared timed captions and release copy alongside the videos. I also adjusted the channel banner so its wordmark stays inside YouTube’s safe area on small screens."
         ],
         "gallery": [
           {
@@ -104,14 +93,13 @@ export const projects = [
     "title": "Llysabel",
     "brand": "Llysabel",
     "format": "Beauty campaigns and video",
-    "motion": true,
     "image": "llysabel-editorial.webp",
     "alt": "Llysabel campaign artwork featuring beauty-led visual concepts",
     "summary": "Video and campaign work for a hair and makeup brand in Egbeda, Lagos.",
     "brief": "Give new and existing clients a way to see the salon’s work, understand its services and find the information they need to book. The content had to cover both hair and makeup under one brand.",
-    "approach": "I worked across scripted stories, social video and campaign design. Hair transformations and makeup finishes called for close details. The team reel needed a recognizable transition, and the seasonal pieces needed room for practical information or a longer greeting.",
+    "approach": "I worked across scripted stories, social video and campaign design. The hair transformations and makeup edits use close details to show the finish. The team reel used a repeated transition to introduce each stylist.",
     "constraints": "The videos were made for phone screens and needed to hold up with sound off. For static pieces, the branding and festive visual details had to leave enough room for prices, classes or the booking message.",
-    "result": "The work includes a captioned video edit, a salon tour, a team introduction reel, a seasonal motion graphic, a short-film development package and campaign graphics for awareness, bookings, prices and makeup classes.",
+    "result": "The work includes a captioned video edit, a salon tour, a team introduction reel, a short-film development package and campaign graphics for awareness, bookings, prices and makeup classes.",
     "sections": [
       {
         "title": "Salon videos and campaign stories",
@@ -120,16 +108,6 @@ export const projects = [
           "I cut the team introduction on the spin of a salon chair. Each turn reveals the next stylist and gives their role time to read. In the salon tour I ordered the shots so a visitor could see how the space connects. For hair and makeup edits, I put the emphasis on before-and-after comparisons, close-ups of the finish and captions that do not cover those details."
         ],
         "gallery": [
-          {
-            "id": "llysabel-greetings",
-            "title": "Season’s Greetings",
-            "image": "llysabel-motion.webp",
-            "alt": "The Christmas tree and thank-you message from Llysabel’s holiday animation",
-            "note": "Frames from Llysabel’s finished seasonal greeting.",
-            "clip": "llysabel-greetings.mp4",
-            "poster": "llysabel-greetings-poster.webp",
-            "clipLabel": "Llysabel’s seasonal greeting motion graphic."
-          },
           {
             "id": "braids",
             "title": "The Braids I Saved",
@@ -165,66 +143,114 @@ export const projects = [
     ]
   },
   {
-    "id": "temi-belle",
-    "title": "Temi Belle Hair Christmas",
-    "brand": "Temi Belle Hair",
-    "format": "Motion graphics",
-    "motion": true,
-    "image": "temi-belle.webp",
-    "alt": "The pink Christmas scene and thank-you card from Temi Belle Hair’s animation",
-    "note": "Frames from the finished Temi Belle Hair Christmas greeting.",
-    "clip": "temi-belle.mp4",
-    "poster": "temi-belle-poster.webp",
-    "clipLabel": "Temi Belle Hair’s Christmas greeting motion graphic.",
-    "summary": "A Christmas motion greeting made for a hair brand.",
-    "brief": "Make a short Christmas greeting for Temi Belle Hair. It needed to identify the brand and carry the holiday message within a single social video.",
-    "approach": "I opened on a pink snow-globe scene and moved to a cream message card with a direct thank-you to customers. The consistent palette ties the decorative opening to the quieter reading frame.",
-    "constraints": "The motion needed to leave the words legible at feed size. The visible greeting carries the message for viewers who play the video without sound.",
-    "result": "The project produced the finished Temi Belle Hair Christmas motion graphic, shown here as a playable video."
+    "id": "motion-graphics",
+    "title": "Motion Graphics",
+    "brand": "Motion Graphics",
+    "format": "Seasonal video",
+    "image": "motion-graphics.webp",
+    "alt": "Four stills from the MangaVeyl, Llysabel, Temi Belle Hair and Speedway holiday videos",
+    "summary": "Four holiday animations made for four different brands.",
+    "brief": "Create short seasonal greetings for four brands, each with a different audience and visual identity.",
+    "approach": "I set the pacing around the message. The opening establishes who the greeting is from, the motion leads into the type, and the longer lines get a hold so the viewer can finish reading.",
+    "constraints": "Each video needed to read on a phone and make sense on mute. The timing had to leave room for longer thank-you messages within the short format.",
+    "result": "I created and edited four seasonal greetings for MangaVeyl, Llysabel, Temi Belle Hair and Speedway.",
+    "sections": [
+      {
+        "title": "Videos",
+        "text": [],
+        "gallery": [
+          {
+            "id": "mangaveyl-holiday",
+            "title": "MangaVeyl Christmas and New Year",
+            "image": "manga-motion.webp",
+            "alt": "A Christmas title and holiday artwork from MangaVeyl’s seasonal animation",
+            "note": "The channel mark opens the greeting before the message turns to its audience.",
+            "clip": "mangaveyl-holiday.mp4",
+            "poster": "mangaveyl-holiday-poster.webp",
+            "clipLabel": "MangaVeyl’s Christmas and New Year greeting motion graphic."
+          },
+          {
+            "id": "llysabel-greetings",
+            "title": "Llysabel Season’s Greetings",
+            "image": "llysabel-motion.webp",
+            "alt": "The Christmas tree and thank-you message from Llysabel’s holiday animation",
+            "note": "Gold light traces a tree, then a lighter card holds the thank-you message.",
+            "clip": "llysabel-greetings.mp4",
+            "poster": "llysabel-greetings-poster.webp",
+            "clipLabel": "Llysabel’s seasonal greeting motion graphic."
+          },
+          {
+            "id": "temi-belle",
+            "title": "Temi Belle Hair Christmas",
+            "image": "temi-belle.webp",
+            "alt": "The pink Christmas scene and thank-you card from Temi Belle Hair’s animation",
+            "note": "A pink snow-globe opening gives way to a cream card thanking customers.",
+            "clip": "temi-belle.mp4",
+            "poster": "temi-belle-poster.webp",
+            "clipLabel": "Temi Belle Hair’s Christmas greeting motion graphic."
+          },
+          {
+            "id": "speedway-greeting",
+            "title": "Speedway Christmas Greeting",
+            "image": "speedway-motion.webp",
+            "alt": "A frame from the Speedway holiday animation",
+            "note": "An excerpt from the Christmas greeting.",
+            "clip": "speedway-greeting.mp4",
+            "poster": "speedway-poster.webp",
+            "clipLabel": "Speedway’s Christmas greeting motion graphic."
+          }
+        ]
+      }
+    ]
   },
   {
-    "id": "my-clevora-bags",
-    "title": "My Clevora Bags",
-    "brand": "My Clevora Bags",
-    "format": "Shopify storefront build",
-    "category": "shopify",
+    "id": "shopify-store-design",
+    "title": "Shopify Store Design",
+    "brand": "Shopify Store Design",
+    "format": "E-commerce storefronts",
     "image": "my-clevora-bags.webp",
-    "alt": "An espresso leather shoulder bag and an ivory crossbody in directional studio light",
-    "note": "Original product study representing the storefront’s category.",
-    "summary": "A Shopify storefront built around bag collections and product comparisons.",
-    "brief": "Build a Shopify store for My Clevora Bags. Customers needed to find a style, see the product clearly and compare available options before deciding what to add to their cart.",
-    "approach": "I organized the homepage and menus around collections. On product pages, I placed the main images and option information close to the purchase controls so visitors could compare choices in context. I also prepared storefront banners and imagery.",
-    "constraints": "On a phone, the photography needed enough room to show details without pushing the purchasing information too far down the page.",
-    "result": "I built the Shopify storefront and set up its homepage, collection navigation and product pages. This portfolio documents the historical Shopify project."
-  },
-  {
-    "id": "snizzer-toys",
-    "title": "Snizzer Toys",
-    "brand": "Snizzer Toys",
-    "format": "Shopify storefront build",
-    "category": "shopify",
-    "image": "snizzer-toys.webp",
-    "alt": "Colorful wooden toys and blocks photographed on a cobalt studio set",
-    "note": "Original product study representing the storefront’s category.",
-    "summary": "A Shopify build that takes shoppers from toy collections to individual products.",
-    "brief": "Build the Snizzer Toys storefront so customers could browse the assortment and find the details they needed on each product page.",
-    "approach": "I used the menu and collection links to group related products. On product pages I set the product image, available options and purchase controls in a consistent order. I designed the store’s product imagery and banners to fit that structure.",
-    "constraints": "The storefront needed to handle products with different images and options while keeping the steps from browsing to the cart familiar on mobile.",
-    "result": "I built the Shopify storefront, organized its collections and designed product pages around option comparison and checkout. This portfolio documents the historical Shopify project."
-  },
-  {
-    "id": "snizzer-wellness",
-    "title": "Snizzer Wellness",
-    "brand": "Snizzer Wellness",
-    "format": "Shopify storefront design",
-    "category": "shopify",
-    "image": "snizzer-wellness.webp",
-    "alt": "A folded linen towel, ceramic tray and amber bottle in an olive-toned wellness still life",
-    "note": "Original product study representing the storefront’s category.",
-    "summary": "Storefront catalog and image work for an existing Shopify shop.",
-    "brief": "Work on Snizzer Wellness’s existing shop, with attention to how people browse the catalog and how consistently products are presented.",
-    "approach": "I worked on the storefront’s collection and product presentation. On the image side, I retouched product photos, removed distracting backgrounds and matched colours across assets so neighboring listings could be read as part of the same catalog.",
-    "constraints": "The creative work had to fit the existing storefront and its product range. Image cleanup had to preserve how the items actually look.",
-    "result": "I contributed Shopify storefront and product-image work to the existing Snizzer Wellness shop. This portfolio documents the historical Shopify project."
+    "alt": "Representative product image of an espresso shoulder bag and an ivory crossbody",
+    "summary": "Storefront design, product pages and imagery across three Shopify shops.",
+    "brief": "Help customers find the products they were looking for, compare available options and reach the cart. The work covered two Shopify builds and one existing shop.",
+    "approach": "I used the homepage, menus and collections to organize browsing. I grouped product photography and purchase options on the product pages. I also retouched photographs and made banners in the same visual direction.",
+    "constraints": "On a phone, product detail and purchasing information had to fit close together. Image cleanup also had to preserve the appearance of the product.",
+    "result": "I built the My Clevora Bags and Snizzer Toys storefronts and worked on Snizzer Wellness’s existing shop. These are historical projects. The gallery uses representative product imagery.",
+    "sections": [
+      {
+        "title": "Storefront builds",
+        "text": [
+          "My Clevora Bags used collections to help shoppers find a style. I placed the main images and option information near the purchase controls so a customer could compare bags in context.",
+          "For Snizzer Toys, I grouped related products in the menu and kept the order of images, options and purchase controls consistent across product pages. I designed the banners and product imagery around that structure."
+        ],
+        "gallery": [
+          {
+            "id": "my-clevora-bags",
+            "title": "My Clevora Bags",
+            "image": "my-clevora-bags.webp",
+            "alt": "Representative product image. An espresso leather shoulder bag and an ivory crossbody in directional studio light"
+          },
+          {
+            "id": "snizzer-toys",
+            "title": "Snizzer Toys",
+            "image": "snizzer-toys.webp",
+            "alt": "Representative product image. Colorful wooden toys and blocks photographed on a cobalt studio set"
+          }
+        ]
+      },
+      {
+        "title": "Design for an existing store",
+        "text": [
+          "At Snizzer Wellness I worked on collection and product presentation. I removed distracting backgrounds and matched colors across photographs so adjacent listings looked like they belonged to the same catalog."
+        ],
+        "gallery": [
+          {
+            "id": "snizzer-wellness",
+            "title": "Snizzer Wellness",
+            "image": "snizzer-wellness.webp",
+            "alt": "Representative product image. A folded linen towel, ceramic tray and amber bottle in an olive-toned wellness still life"
+          }
+        ]
+      }
+    ]
   }
 ]

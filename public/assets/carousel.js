@@ -8,8 +8,6 @@ const meter = document.querySelector('.carousel-status')
 const progress = meter.querySelector('progress')
 const cards = [...carousel.querySelectorAll('.project-card')]
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)')
-const filters = [...document.querySelectorAll('[data-filter]')]
-let activeCards = cards
 let requestedPosition = null
 let settleTimer
 let animationFrame = null
@@ -21,13 +19,13 @@ function measure() {
   const maximum = Math.max(0, carousel.scrollWidth - carousel.clientWidth)
   const targets = [0]
 
-  for (const card of activeCards) {
+  for (const card of cards) {
     const position = Math.min(maximum, Math.max(0, left + card.getBoundingClientRect().left - viewport.left - inset))
     if (position - targets.at(-1) > 2) targets.push(position)
   }
   if (maximum - targets.at(-1) > 2) targets.push(maximum)
 
-  const visible = activeCards.reduce((indices, card, index) => {
+  const visible = cards.reduce((indices, card, index) => {
     const rect = card.getBoundingClientRect()
     const overlap = Math.min(rect.right, viewport.right) - Math.max(rect.left, viewport.left)
     if (overlap >= rect.width * .5) indices.push(index + 1)
@@ -42,12 +40,12 @@ function update(announce = false) {
   previous.setAttribute('aria-disabled', String(left <= 2))
   next.setAttribute('aria-disabled', String(left >= maximum - 2))
   const range = first === last ? String(first) : first + '–' + last
-  counter.textContent = range + ' / ' + activeCards.length
+  counter.textContent = range + ' / ' + cards.length
   progress.value = maximum ? Math.min(100, Math.max(0, 100 * left / maximum)) : 100
   if (announce) {
     status.textContent = first === last
-      ? 'Showing project ' + first + ' of ' + activeCards.length
-      : 'Showing projects ' + first + ' to ' + last + ' of ' + activeCards.length
+      ? 'Showing project ' + first + ' of ' + cards.length
+      : 'Showing projects ' + first + ' to ' + last + ' of ' + cards.length
   }
 }
 
@@ -104,25 +102,6 @@ carousel.addEventListener('keydown', event => {
   event.preventDefault()
   move(shortcuts.get(event.key))
 })
-
-for (const button of filters) {
-  button.addEventListener('click', () => {
-    if (button.getAttribute('aria-pressed') === 'true') return
-    for (const filter of filters) filter.setAttribute('aria-pressed', String(filter === button))
-    const category = button.dataset.filter
-    activeCards = cards.filter(card => {
-      const matches = category === 'all' ||
-        category === card.dataset.brand ||
-        category === card.dataset.category ||
-        (category === 'motion' && card.dataset.motion === 'true')
-      card.hidden = !matches
-      return matches
-    })
-    requestedPosition = null
-    carousel.scrollTo({ left: 0, behavior: 'instant' })
-    update(true)
-  })
-}
 
 function openHash(focus = false) {
   let id
@@ -199,7 +178,7 @@ function revealOnEntry(targets, root = null) {
 
 if (!reducedMotion.matches) {
   revealOnEntry(document.querySelectorAll(
-    '.work-heading, .work-controls, .case-studies h2, .case-study, .about h2, .about-copy p, .youtube-layout > div, .channel-art, .footer-inner'
+    '.work-heading, .case-studies h2, .case-study, .about h2, .about-copy p, .youtube-layout > div, .channel-art, .footer-inner'
   ))
   revealOnEntry(cards, carousel)
 }

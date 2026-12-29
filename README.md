@@ -1,6 +1,6 @@
 # Toluwani Ogundiji’s creative portfolio
 
-A single-page creative portfolio with six case studies: MangaVeyl, Llysabel, Temi Belle Hair, My Clevora Bags, Snizzer Toys and Snizzer Wellness. The MangaVeyl and Llysabel studies contain their video work and supporting design, including MangaVeyl’s Android editor concept.
+A single-page creative portfolio with four case studies covering MangaVeyl, Llysabel, Motion Graphics and Shopify Store Design. The Motion Graphics gallery contains all four approved videos. The Shopify case study covers My Clevora Bags, Snizzer Toys and Snizzer Wellness.
 
 ## Preview and build
 
@@ -30,4 +30,4 @@ See [Vercel’s build settings documentation](https://vercel.com/docs/builds/con
 - `public/favicon.svg` is the vector icon. The alternate favicon and Apple icon are included.
 - `build.mjs` renders the page and metadata.
 
-Concept covers and representative product imagery are labeled in their case studies. The Doomsday video and thumbnail stay out of the source package. The three approved motion assets are full 30-second web encodes with playback controls. Review the copy, project artwork and contact preferences before publishing.
+Concept covers and representative product imagery are labeled in their case studies. The Motion Graphics gallery includes player controls for each video. Review the copy, project artwork and contact preferences before publishing.
