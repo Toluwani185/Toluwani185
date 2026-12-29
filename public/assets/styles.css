@@ -359,6 +359,11 @@ progress::-moz-progress-bar { background: #546300; }
 .case-media figcaption { padding-top: .55rem; color: var(--muted); font-size: .86rem; line-height: 1.45; }
 .case-media figcaption strong { display: block; color: var(--ink); font-size: 1rem; }
 .case-media figcaption strong + span { display: block; margin-top: .14rem; }
+.case-media-link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; color: var(--ink); }
+.case-media-title { display: flex; align-items: center; gap: .6rem; margin-bottom: .25rem; }
+.case-media .case-brand-mark { width: 3rem; height: 3rem; object-fit: contain; background: #fff; }
+.case-media-links { display: flex; flex-wrap: wrap; column-gap: 1rem; }
+
 .case-overview { display: block; }
 .case-overview .case-copy {
   grid-template-columns: repeat(2, minmax(0, 1fr));

@@ -1,13 +1,15 @@
 export const profile = {
   "name": "Toluwani Ogundiji",
-  "title": "Content creator",
-  "description": "Video essays, motion graphics, campaign design and Shopify storefronts by Lagos-based content creator Toluwani Ogundiji.",
+  "title": "Creative content specialist",
+  "description": "Brand videos, motion graphics, campaign design, comic storytelling and Shopify storefronts by Lagos-based content creator Toluwani Ogundiji.",
+  "intro": "Videos, motion graphics and designs that help businesses reach more people.",
   "youtube": "https://www.youtube.com/@mangaveyl",
   "tiktok": "https://www.tiktok.com/@mangaveyl",
   "about": [
-    "I’m Toluwani Ogundiji, a content creator based in Lagos, Nigeria. I run MangaVeyl, a YouTube channel about comics and manga, and create content for Llysabel Signature, a hair and makeup brand in Egbeda.",
-    "My work ranges from writing a narrated comic recap to editing a salon transformation or designing a flyer. I’ve worked freelance as a graphic designer and photo and video editor since 2018. I also design Shopify storefronts and prepare the product photography and banners they use.",
-    "I studied Banking and Finance at Adekunle Ajasin University. In my creative work, I use Photoshop and Lightroom for image work, Canva for layouts, CapCut for editing, and tools including Picsart, ChatGPT and Google Flow during production."
+    "I’m Toluwani Ogundiji, a creative content and brand promotion specialist based in Lagos, Nigeria. I’ve worked freelance in graphic design and photo and video editing since 2018. I use video production, AI video, motion graphics and visual design to help businesses show people what they do.",
+    "At Llysabel Signature, I create daily social content for its hairdressing and makeup services. Some pieces show a style or promote a booking. Others tell a story, like The Braids I Saved, an original AI video that follows a fictional client from Chicago to a braid appointment in Lagos.",
+    "I spent seven months at Speedway Global Logistics Ltd. I started in operations and moved into marketing, where I made freight service graphics and seasonal content. I’ve also worked on Shopify stores that presented supplier products to international shoppers. My work included organizing collections and product pages and creating or editing product imagery.",
+    "I run MangaVeyl on YouTube and TikTok. I write and edit narrated comic and manga videos, time the visuals and subtitles to the voiceover, and design the thumbnails. I’m developing MangaVeyl Studio, an Android editor built around that workflow, with chapter organization and planned controls for timing scenes to narration."
   ],
   "contact": []
 }
@@ -91,36 +93,34 @@ export const projects = [
     "id": "llysabel",
     "title": "Llysabel",
     "brand": "Llysabel",
-    "format": "Beauty campaigns and video",
-    "image": "llysabel-editorial.webp",
-    "alt": "Llysabel campaign artwork featuring beauty-led visual concepts",
-    "summary": "Video and campaign work for a hair and makeup brand in Egbeda, Lagos.",
-    "brief": "Give new and existing clients a way to see the salon’s work, understand its services and find the information they need to book. The content had to cover both hair and makeup under one brand.",
-    "approach": "I worked across scripted stories, social video and campaign design. The hair transformations and makeup edits use close details to show the finish. The team reel used a repeated transition to introduce each stylist.",
-    "constraints": "The videos were made for phone screens and needed to hold up with sound off. For static pieces, the branding and festive visual details had to leave enough room for prices, classes or the booking message.",
-    "result": "The work includes a captioned video edit, a salon tour, a team introduction reel, a short-film development package and campaign graphics for awareness, bookings, prices and makeup classes.",
+    "format": "Creative design and AI video",
+    "image": "braids.webp",
+    "alt": "Madison and a stylist beneath the Llysabel salon logo in the AI promotional video",
+    "summary": "Daily social content promoting Llysabel’s hairdressing and makeup services.",
+    "approach": "I use creative designs and fictional client stories to show people what the salon does. In The Braids I Saved, Madison goes from saving a braid style in Chicago to getting her hair done in Lagos. The appointment and finished look give Llysabel’s hairdressing work a place in the story.",
+    "result": "My work includes the finished captioned AI promo and ongoing graphics for the brand’s social channels.",
     "sections": [
       {
-        "title": "Salon videos and campaign stories",
-        "text": [
-          "The Braids I Saved follows Madison from Chicago to a salon appointment in Nigeria. I developed a two-minute screenplay and storyboard. The saved TikTok in the opening and the final chestnut-and-honey braids give the story a visual detail that has to stay consistent.",
-          "I cut the team introduction on the spin of a salon chair. Each turn reveals the next stylist and gives their role time to read. In the salon tour I ordered the shots so a visitor could see how the space connects. For hair and makeup edits, I put the emphasis on before-and-after comparisons, close-ups of the finish and captions that do not cover those details."
-        ],
+        "title": "AI video",
+        "text": [],
         "gallery": [
           {
             "id": "braids",
             "title": "The Braids I Saved",
             "image": "braids.webp",
-            "alt": "A cinematic study of chestnut-and-honey knotless braids beside a travel bag",
-            "note": "Original cover art based on the screenplay’s travel and salon story."
+            "alt": "Madison and a stylist beneath the Llysabel salon logo in the AI promotional video",
+            "note": "Finished two-minute AI promo. Captioned fictional client story.",
+            "clip": "llysabel-the-braids-i-saved.mp4",
+            "poster": "llysabel-promo-poster.webp",
+            "clipLabel": "The Braids I Saved, a captioned AI video for Llysabel",
+            "download": true
           }
         ]
       },
       {
-        "title": "Art direction, bookings and service graphics",
+        "title": "Creative designs",
         "text": [
-          "I studied 12 portrait ads and turned their visual decisions into a guide for future hair and makeup campaigns. One image makes a braid the rope outside an event. Another uses hair as the material inside an hourglass.",
-          "The festive flyer tells people the shop was still open and shows how to book. I also designed the salon price list, makeup class flyers and separate Christmas portrait flyers around the information people needed to find quickly."
+          "I use graphics to promote services, bookings and seasonal offers. The creative campaign studies explore hair and makeup through visual ideas such as braids, styling tools and salon details."
         ],
         "gallery": [
           {
@@ -139,20 +139,80 @@ export const projects = [
           }
         ]
       }
+    ],
+    "role": "I create daily designs and AI videos to help more people discover Llysabel and its salon services."
+  },
+  {
+    "id": "speedway",
+    "title": "Speedway Global Logistics",
+    "brand": "Speedway Global Logistics",
+    "format": "Brand promotion",
+    "image": "speedway-cover.webp",
+    "alt": "Speedway Global Logistics’ blue freight forwarding poster with the company logo and an aircraft",
+    "summary": "Freight service and seasonal promotions for a logistics company.",
+    "role": "I spent seven months with Speedway Global Logistics Ltd. I started in operations, then moved into marketing and created content to promote the company and its services.",
+    "approach": "The freight flyer pairs an aircraft and a cargo ship with the service list to make Speedway’s air and sea freight work clear at a glance. The Christmas design reuses those transport motifs in a ribbon tree to give the seasonal greeting a connection to the business.",
+    "result": "I made the freight services flyer, designed greetings for Christmas and Eid El Kabir, and created a short Christmas motion video.",
+    "sections": [
+      {
+        "title": "Campaign artwork",
+        "text": [],
+        "gallery": [
+          {
+            "id": "speedway-freight-flyer",
+            "title": "Freight services flyer",
+            "image": "speedway-freight-flyer.webp",
+            "width": 853,
+            "height": 1280,
+            "alt": "Speedway’s freight services flyer with an aircraft, cargo ship and service list"
+          },
+          {
+            "id": "speedway-christmas-flyer",
+            "title": "Christmas greeting artwork",
+            "image": "speedway-christmas-flyer.webp",
+            "width": 1199,
+            "height": 1312,
+            "alt": "Speedway’s Christmas greeting with planes, a ship and a truck arranged inside a blue ribbon tree"
+          },
+          {
+            "id": "speedway-eid-flyer",
+            "title": "Eid El Kabir greeting artwork",
+            "image": "speedway-eid-flyer.webp",
+            "width": 905,
+            "height": 1280,
+            "alt": "Speedway Global Logistics’ ivory and gold Eid Mubarak greeting"
+          }
+        ]
+      },
+      {
+        "title": "Motion video",
+        "text": [],
+        "gallery": [
+          {
+            "id": "speedway-case-greeting",
+            "title": "Speedway Christmas Greeting",
+            "image": "speedway-motion.webp",
+            "alt": "A frame from the Speedway holiday animation",
+            "note": "An excerpt from the Christmas greeting.",
+            "clip": "speedway-greeting.mp4",
+            "poster": "speedway-poster.webp",
+            "clipLabel": "Speedway’s Christmas greeting motion graphic."
+          }
+        ]
+      }
     ]
   },
   {
     "id": "motion-graphics",
     "title": "Motion Graphics",
     "brand": "Motion Graphics",
-    "format": "Seasonal video",
+    "format": "Creative video content",
     "image": "motion-graphics.webp",
     "alt": "Four stills from the MangaVeyl, Llysabel, Temi Belle Hair and Speedway holiday videos",
-    "summary": "Four holiday animations made for four different brands.",
-    "brief": "Create short seasonal greetings for four brands, each with a different audience and visual identity.",
-    "approach": "I set the pacing around the message. The opening establishes who the greeting is from, the motion leads into the type, and the longer lines get a hold so the viewer can finish reading.",
-    "constraints": "Each video needed to read on a phone and make sense on mute. The timing had to leave room for longer thank-you messages within the short format.",
-    "result": "I created and edited four seasonal greetings for MangaVeyl, Llysabel, Temi Belle Hair and Speedway.",
+    "summary": "Motion content for brand messages, visual storytelling and promotion.",
+    "brief": "Give businesses a creative way to share a message with the people who follow them.",
+    "approach": "I use type, imagery and pacing to fit each brand. In these seasonal pieces, the opening sets the tone, and the animation gives the greeting and sign-off room to read.",
+    "result": "Four original motion pieces for MangaVeyl, Llysabel, Temi Belle Hair and Speedway.",
     "sections": [
       {
         "title": "Videos",
@@ -208,17 +268,17 @@ export const projects = [
     "brand": "Shopify Store Design",
     "format": "E-commerce storefronts",
     "image": "my-clevora-bags.webp",
-    "alt": "Representative product image of an espresso shoulder bag and an ivory crossbody",
+    "alt": "My Clevora Bags’ reel stills showing compact pouches, one attached to a keyring",
     "summary": "Storefront design, product pages and imagery across three Shopify shops.",
-    "brief": "Help customers find the products they were looking for, compare available options and reach the cart. The work covered two Shopify builds and one existing shop.",
-    "approach": "I used the homepage, menus and collections to organize browsing. I grouped product photography and purchase options on the product pages. I also retouched photographs and made banners in the same visual direction.",
+    "brief": "These Shopify stores retailed supplier products under their own brands and targeted international customers. I built two stores and worked on an existing one.",
+    "approach": "I used the homepage, menus and collections to help shoppers find products. I grouped photography with options and purchase information on product pages, retouched product photos and designed banners for storefront marketing.",
     "constraints": "On a phone, product detail and purchasing information had to fit close together. Image cleanup also had to preserve the appearance of the product.",
-    "result": "I built the My Clevora Bags and Snizzer Toys storefronts and worked on Snizzer Wellness’s existing shop. These are historical projects. The gallery uses representative product imagery.",
+    "result": "I built the My Clevora Bags and Snizzer Toys storefronts and worked on Snizzer Wellness’s existing shop. These are historical projects. The Clevora gallery uses product stills from the brand’s reels. The Snizzer examples use representative imagery.",
     "sections": [
       {
         "title": "Storefront builds",
         "text": [
-          "My Clevora Bags used collections to help shoppers find a style. I placed the main images and option information near the purchase controls so a customer could compare bags in context.",
+          "I built My Clevora Bags around a supplier’s foldable bag for women who wanted extra carrying space without keeping a full-size bag on hand. It rolls down to the size of a keychain and unfolds when they need to carry something.",
           "For Snizzer Toys, I grouped related products in the menu and kept the order of images, options and purchase controls consistent across product pages. I designed the banners and product imagery around that structure."
         ],
         "gallery": [
@@ -226,7 +286,23 @@ export const projects = [
             "id": "my-clevora-bags",
             "title": "My Clevora Bags",
             "image": "my-clevora-bags.webp",
-            "alt": "Representative product image. An espresso leather shoulder bag and an ivory crossbody in directional studio light"
+            "alt": "Two stills from Clevora’s Instagram showing a pink pouch and a dark pouch with a keyring",
+            "note": "Product stills from Clevora’s Instagram.",
+            "brandMark": "clevora-profile.webp",
+            "links": [
+              {
+                "url": "https://www.instagram.com/clevorastore/",
+                "label": "Clevora on Instagram"
+              },
+              {
+                "url": "https://www.instagram.com/reel/DekKs8Ito0o/",
+                "label": "See the keychain pouch"
+              },
+              {
+                "url": "https://www.instagram.com/reel/DeS3RRUi146/",
+                "label": "Watch the bag unfold"
+              }
+            ]
           },
           {
             "id": "snizzer-toys",
@@ -239,7 +315,7 @@ export const projects = [
       {
         "title": "Design for an existing store",
         "text": [
-          "At Snizzer Wellness I worked on collection and product presentation. I removed distracting backgrounds and matched colors across photographs so adjacent listings looked like they belonged to the same catalog."
+          "Snizzer Wellness was a Shopify shop for personal health and intimate wellness products. I worked on collections and product presentation, retouching photographs and matching colors across the catalog."
         ],
         "gallery": [
           {

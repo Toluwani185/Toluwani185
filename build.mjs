@@ -20,7 +20,8 @@ const imageUrl = site ? new URL('/assets/og.png', site).href : './assets/og.png'
 
 function projectImage(project, className, loading = 'lazy') {
   return '<img class="' + className + '" src="./assets/' + escape(project.image) + '" alt="' +
-    escape(project.alt) + '" width="900" height="600" loading="' + loading + '" decoding="async">'
+    escape(project.alt) + '" width="' + (project.width ?? 900) + '" height="' + (project.height ?? 600) +
+    '" loading="' + loading + '" decoding="async">'
 }
 
 function projectMeta(project) {
@@ -50,9 +51,22 @@ function caseMedia(item, showTitle = false) {
       '" type="video/mp4">' + projectImage(item, 'case-image') + '</video>'
     : projectImage(item, 'case-image')
   const anchor = showTitle && item.id ? ' id="' + escape(item.id) + '"' : ''
-  const label = showTitle ? '<strong>' + escape(item.title) + '</strong>' : ''
+  const title = showTitle ? '<strong>' + escape(item.title) + '</strong>' : ''
+  const label = item.brandMark
+    ? '<span class="case-media-title"><img class="case-brand-mark" src="./assets/' + escape(item.brandMark) +
+      '" width="48" height="48" loading="lazy" decoding="async" alt="">' + title + '</span>'
+    : title
+  const download = item.download && item.clip
+    ? '<a class="case-media-link" href="./assets/' + escape(item.clip) + '" aria-label="Download ' +
+      escape(item.title) + ' (MP4)" download>Download MP4</a>'
+    : ''
+  const links = item.links?.length
+    ? '<span class="case-media-links">' + item.links.map(link =>
+      '<a class="case-media-link" href="' + escape(link.url) + '">' + escape(link.label) + '</a>'
+    ).join('') + '</span>'
+    : ''
   return '<figure class="case-media"' + anchor + '>' + video + '<figcaption>' +
-    label + (item.note ? '<span>' + escape(item.note) + '</span>' : '') + '</figcaption></figure>'
+    label + (item.note ? '<span>' + escape(item.note) + '</span>' : '') + download + links + '</figcaption></figure>'
 }
 
 function caseChapter(chapter) {
@@ -73,11 +87,12 @@ function caseChapter(chapter) {
 
 function caseStudy(project) {
   const entries = [
+    ['Role', project.role],
     ['Brief', project.brief],
     ['Approach', project.approach],
     ['Constraints', project.constraints],
     ['Deliverables', project.result]
-  ]
+  ].filter(([, value]) => value)
   const chapters = project.sections ?? []
   return [
     '<details class="case-study" id="' + escape(project.id) + '">',
@@ -150,7 +165,7 @@ const home = '<!doctype html>\n' + [
   '<div class="hero-title-row"><h1 id="hero-title">' + profile.name.split(' ').map(name => '<span>' + escape(name) + '</span>').join(' ') + '</h1></div>',
   '<div class="hero-bottom">',
   '<div><p class="job-title">' + escape(profile.title) + '</p>',
-  '<p class="hero-description">Video essays, motion graphics, campaigns and Shopify storefronts.</p></div>',
+  '<p class="hero-description">' + escape(profile.intro) + '</p></div>',
   '<div class="hero-portrait" aria-hidden="true"><img src="./favicon.svg" width="136" height="136" alt=""></div>',
   '</div></div></section>',
   '<section id="work" class="work" aria-labelledby="work-title">',
