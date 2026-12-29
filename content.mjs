@@ -12,7 +12,11 @@ export const profile = {
     "I currently create content for Llysabel. I previously worked in operations and then marketing at Speedway Global Logistics."
   ],
   "expertise": [
-    ["Skills", "Creative advertising, video production and editing, AI video, motion graphics, visual design, photo retouching and color correction, and Shopify store development and domain setup."],
+    ["Shopify Store Development", "Theme design, domain setup, product pages, collections, navigation, merchandising and store management."],
+    ["Brand Promotion & Creative Advertising", "Campaign concepts, social graphics and ads, content planning and creative direction."],
+    ["Video & Motion Design", "Video production and editing, motion graphics, subtitles, audio mixing and platform-specific framing."],
+    ["AI Content Production", "Scripts, storyboards, reference-based image and video generation, voiceovers and workflow automation."],
+    ["Graphic & Photo Design", "Compositing, photo retouching, image enhancement and color correction."],
     ["Tools", "Adobe Premiere Pro, Photoshop, Lightroom, Canva, CapCut, Picsart, ChatGPT and Google Flow."]
   ],
   "contact": []
