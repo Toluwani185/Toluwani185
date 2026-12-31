@@ -1,6 +1,6 @@
 # Toluwani Ogundiji’s creative portfolio
 
-A creative portfolio homepage with dedicated case studies for MangaVeyl, MangaVeyl Studio, Llysabel, Speedway Global Logistics, Motion Graphics and Shopify Store Design. The Llysabel case includes the captioned AI promo The Braids I Saved as a playable and downloadable MP4. The Speedway case includes three original campaign designs and a Christmas video excerpt. The Motion Graphics gallery contains all four approved videos. The Shopify case study covers My Clevora Bags, Snizzer Toys and Snizzer Wellness.
+A creative portfolio homepage with dedicated case studies for MangaVeyl, MangaVeyl Studio, Llysabel, Speedway Global Logistics, Motion Graphics and Shopify Store Design. The Llysabel case includes the captioned AI promo The Braids I Saved as a playable and downloadable MP4. The Speedway case includes three original campaign designs and a Christmas video excerpt. The Motion Graphics gallery contains five approved videos. The Shopify case study covers My Clevora Bags, Snizzer Toys and Snizzer Wellness.
 
 ## Preview and build
 

@@ -329,88 +329,6 @@ export const projects = [
             "clipLabel": "Llysabel’s illustrated New Year 2027 motion graphic"
           }
         ]
-      },
-      {
-        "id": "llysabel-gratitude",
-        "title": "2026 gratitude carousel",
-        "layout": "slides",
-        "text": [
-          "A nine-slide year-end thank-you to Llysabel’s clients and team. I paired salon portraits with short messages about the people and lessons behind the year’s work."
-        ],
-        "gallery": [
-          {
-            "id": "llysabel-gratitude-01",
-            "title": "Things I’m Grateful For",
-            "image": "llysabel-gratitude-01.webp",
-            "width": 960,
-            "height": 1200,
-            "alt": "Opening slide with a portrait in the Llysabel salon and a title about gratitude in 2026."
-          },
-          {
-            "id": "llysabel-gratitude-02",
-            "title": "The Clients Who Trusted Us",
-            "image": "llysabel-gratitude-02.webp",
-            "width": 960,
-            "height": 1200,
-            "alt": "A note thanking clients for trusting Llysabel with their hair and makeup."
-          },
-          {
-            "id": "llysabel-gratitude-03",
-            "title": "The People Behind Every Look",
-            "image": "llysabel-gratitude-03.webp",
-            "width": 960,
-            "height": 1200,
-            "alt": "A note thanking the salon’s stylists, makeup artists and media team."
-          },
-          {
-            "id": "llysabel-gratitude-04",
-            "title": "The Chance to Do What I Love",
-            "image": "llysabel-gratitude-04.webp",
-            "width": 960,
-            "height": 1200,
-            "alt": "A note about seeing clients leave happy and helping brides feel confident."
-          },
-          {
-            "id": "llysabel-gratitude-05",
-            "title": "At the Salon",
-            "image": "llysabel-gratitude-05.webp",
-            "width": 960,
-            "height": 1200,
-            "alt": "A full-length portrait in the Llysabel salon beside the brand’s wall sign."
-          },
-          {
-            "id": "llysabel-gratitude-06",
-            "title": "The Lessons That Made Us Better",
-            "image": "llysabel-gratitude-06.webp",
-            "width": 960,
-            "height": 1200,
-            "alt": "A note thanking clients for honest feedback that helped Llysabel refine its work."
-          },
-          {
-            "id": "llysabel-gratitude-07",
-            "title": "Every Recommendation and Return Visit",
-            "image": "llysabel-gratitude-07.webp",
-            "width": 960,
-            "height": 1200,
-            "alt": "A note thanking returning clients and people who recommended the salon."
-          },
-          {
-            "id": "llysabel-gratitude-08",
-            "title": "The Courage to Keep Showing Up",
-            "image": "llysabel-gratitude-08.webp",
-            "width": 960,
-            "height": 1200,
-            "alt": "A dark-background slide reflecting on persistence through the year."
-          },
-          {
-            "id": "llysabel-gratitude-09",
-            "title": "Thank You, 2026",
-            "image": "llysabel-gratitude-09.webp",
-            "width": 960,
-            "height": 1200,
-            "alt": "Closing portrait thanking everyone who was part of Llysabel’s year."
-          }
-        ]
       }
     ],
     "role": "I make daily social content to promote Llysabel’s hairdressing and makeup services. The work includes creative designs, captioned salon edits and original AI videos."
@@ -485,7 +403,7 @@ export const projects = [
     "summary": "Motion content for brand messages, visual storytelling and promotion.",
     "brief": "Give businesses a creative way to share a message with the people who follow them.",
     "approach": "I use type, imagery and pacing to fit each brand. In these seasonal pieces, the opening sets the tone, and the animation gives the greeting and sign-off room to read.",
-    "result": "The four videos shown here are seasonal examples for MangaVeyl, Llysabel, Temi Belle Hair and Speedway.",
+    "result": "The five videos shown here are seasonal examples for MangaVeyl, Llysabel, Temi Belle Hair and Speedway.",
     "sections": [
       {
         "title": "Videos",
@@ -510,6 +428,17 @@ export const projects = [
             "clip": "llysabel-greetings.mp4",
             "poster": "llysabel-greetings-poster.webp",
             "clipLabel": "Llysabel’s seasonal greeting motion graphic."
+          },
+          {
+            "id": "llysabel-new-year-motion",
+            "title": "Llysabel New Year 2027",
+            "image": "llysabel-new-year-2027-poster.webp",
+            "width": 540,
+            "height": 960,
+            "alt": "Illustrated salon chair and hair styling tools on a cream and gold background.",
+            "note": "The 30-second illustrated New Year greeting moves from hair and makeup imagery to the salon’s gold brand mark.",
+            "clip": "llysabel-new-year-2027-motion.mp4",
+            "clipLabel": "Llysabel’s illustrated New Year 2027 motion graphic"
           },
           {
             "id": "temi-belle",
