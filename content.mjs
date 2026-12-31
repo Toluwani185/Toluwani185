@@ -35,7 +35,7 @@ export const projects = [
     "brief": "Build a video channel around stories with a lot of context. A new viewer should be able to start with a Short or a longer essay and follow the conflict before learning the full history.",
     "approach": "I research the source material, choose which story beats the audience needs, then write a narration that gives the edit its structure. I time the cuts, camera moves and captions to the voiceover. I prepare the thumbnail, caption and release copy once the edit has a clear premise.",
     "constraints": "Vertical Shorts need to establish context quickly and leave space for subtitles. Longer videos need to explain unfamiliar ideas without holding up the story. Each format has its own pacing and framing.",
-    "result": "MangaVeyl has developed from manga chapter recaps into a multi-format comic storytelling channel, with serialized Shorts and widescreen narratives. The channel has surpassed 1 million combined views across both platforms. YouTube recorded 547.8K lifetime views, 13.3K likes and 457 subscribers as of 29 December 2026. TikTok recorded 456.3K post views, 15.6K likes, 10.8K profile views and 308 shares in the 365 days ending 27 December 2026. These figures come from the native platform analytics.",
+    "result": "MangaVeyl has developed from manga chapter recaps into a multi-format comic storytelling channel, with serialized Shorts and widescreen narratives. The channel has surpassed 1 million combined views across both platforms. YouTube recorded 547.8K lifetime views and 13.3K likes as of 29 December 2026. YouTube Studio showed 465 subscribers on 31 December 2026. TikTok recorded 456.3K post views, 15.6K likes, 10.8K profile views and 308 shares in the 365 days ending 27 December 2026. These figures come from the native platform analytics.",
     "sections": [
       {
         "title": "Video work",
@@ -79,6 +79,116 @@ export const projects = [
             "image": "mangaveyl-banner.webp",
             "alt": "MangaVeyl’s red and black channel banner with its centered wordmark",
             "note": "The safe-fit export for YouTube."
+          }
+        ]
+      },
+      {
+        "id": "mangaveyl-released-shorts",
+        "title": "Recent YouTube Shorts",
+        "text": [],
+        "links": [
+          {
+            "label": "Superior Iron Man, Part 6",
+            "url": "https://youtube.com/shorts/dXkMaGw56qw"
+          },
+          {
+            "label": "Superior Iron Man, Part 7 finale",
+            "url": "https://youtube.com/shorts/Zf9rsdyahic"
+          },
+          {
+            "label": "Black Clover, final chapter",
+            "url": "https://youtube.com/shorts/eS4bl0B9x5U"
+          },
+          {
+            "label": "Infamous Iron Man, Part 1",
+            "url": "https://youtube.com/shorts/hK4zrIzCAvY"
+          }
+        ],
+        "gallery": []
+      },
+      {
+        "id": "mangaveyl-evergreen",
+        "title": "Evergreen creative ads",
+        "layout": "campaign",
+        "text": [
+          "I made five ads around the experience of reading comics. Each uses a familiar object or detail, such as a fountain pen or an open manga, to introduce the channel’s storytelling."
+        ],
+        "gallery": [
+          {
+            "id": "mangaveyl-evergreen-01",
+            "title": "Beyond the Panels",
+            "image": "mangaveyl-evergreen-01.webp",
+            "width": 960,
+            "height": 1200,
+            "alt": "A miniature city rising from the open pages of a comic book."
+          },
+          {
+            "id": "mangaveyl-evergreen-02",
+            "title": "Every Villain Has a Story",
+            "image": "mangaveyl-evergreen-02.webp",
+            "width": 960,
+            "height": 1200,
+            "alt": "A black chess king with a villain’s silhouette in the red background."
+          },
+          {
+            "id": "mangaveyl-evergreen-03",
+            "title": "Read Between the Lines",
+            "image": "mangaveyl-evergreen-03.webp",
+            "width": 960,
+            "height": 1200,
+            "alt": "A magnifying glass framing a red illustration on a black-and-white comic page."
+          },
+          {
+            "id": "mangaveyl-evergreen-04",
+            "title": "It All Starts With Ink",
+            "image": "mangaveyl-evergreen-04.webp",
+            "width": 960,
+            "height": 1200,
+            "alt": "A fountain pen above an ink-drawn figure in motion."
+          },
+          {
+            "id": "mangaveyl-evergreen-05",
+            "title": "One More Chapter",
+            "image": "mangaveyl-evergreen-05.webp",
+            "width": 960,
+            "height": 1200,
+            "alt": "An open manga and a pair of glasses under a reading light."
+          }
+        ]
+      },
+      {
+        "id": "mangaveyl-new-years-eve",
+        "title": "New Year’s Eve carousel",
+        "layout": "slides",
+        "text": [
+          "A two-slide year-end post that closes out 2026 with a film frame and an archive stamp."
+        ],
+        "links": [
+          {
+            "label": "View the YouTube post",
+            "url": "https://www.youtube.com/post/UgkxbTgtcbP4bDL1TJWy48PUDxXoWOhgTAbS"
+          },
+          {
+            "label": "View the TikTok carousel",
+            "url": "https://www.tiktok.com/@mangaveyl/video/7725249333477592328"
+          }
+        ],
+        "gallery": [
+          {
+            "id": "mangaveyl-nye-01",
+            "title": "The Final Frame",
+            "image": "mangaveyl-nye-01.webp",
+            "width": 960,
+            "height": 1200,
+            "alt": "A film strip marked 2026 laid across warm-toned paper."
+          },
+          {
+            "id": "mangaveyl-nye-02",
+            "title": "2026 Archived",
+            "image": "mangaveyl-nye-02.webp",
+            "width": 960,
+            "height": 1200,
+            "alt": "An envelope of comic artwork stamped 2026 Archived."
           }
         ]
       }
@@ -198,6 +308,107 @@ export const projects = [
             "width": 1080,
             "height": 1350,
             "alt": "Makeup brush sweeping powder across sheer bridal tulle"
+          }
+        ]
+      },
+      {
+        "id": "llysabel-new-year-2027",
+        "title": "New Year 2027 motion graphics",
+        "text": [
+          "A 30-second illustrated New Year greeting for Llysabel. Animated hair and makeup illustrations lead into the 2027 greeting and the salon’s gold brand mark."
+        ],
+        "gallery": [
+          {
+            "id": "llysabel-new-year-2027-video",
+            "title": "Happy New Year 2027",
+            "image": "llysabel-new-year-2027-poster.webp",
+            "width": 540,
+            "height": 960,
+            "alt": "Illustrated salon chair and hair styling tools on a cream and gold background.",
+            "clip": "llysabel-new-year-2027-motion.mp4",
+            "clipLabel": "Llysabel’s illustrated New Year 2027 motion graphic"
+          }
+        ]
+      },
+      {
+        "id": "llysabel-gratitude",
+        "title": "2026 gratitude carousel",
+        "layout": "slides",
+        "text": [
+          "A nine-slide year-end thank-you to Llysabel’s clients and team. I paired salon portraits with short messages about the people and lessons behind the year’s work."
+        ],
+        "gallery": [
+          {
+            "id": "llysabel-gratitude-01",
+            "title": "Things I’m Grateful For",
+            "image": "llysabel-gratitude-01.webp",
+            "width": 960,
+            "height": 1200,
+            "alt": "Opening slide with a portrait in the Llysabel salon and a title about gratitude in 2026."
+          },
+          {
+            "id": "llysabel-gratitude-02",
+            "title": "The Clients Who Trusted Us",
+            "image": "llysabel-gratitude-02.webp",
+            "width": 960,
+            "height": 1200,
+            "alt": "A note thanking clients for trusting Llysabel with their hair and makeup."
+          },
+          {
+            "id": "llysabel-gratitude-03",
+            "title": "The People Behind Every Look",
+            "image": "llysabel-gratitude-03.webp",
+            "width": 960,
+            "height": 1200,
+            "alt": "A note thanking the salon’s stylists, makeup artists and media team."
+          },
+          {
+            "id": "llysabel-gratitude-04",
+            "title": "The Chance to Do What I Love",
+            "image": "llysabel-gratitude-04.webp",
+            "width": 960,
+            "height": 1200,
+            "alt": "A note about seeing clients leave happy and helping brides feel confident."
+          },
+          {
+            "id": "llysabel-gratitude-05",
+            "title": "At the Salon",
+            "image": "llysabel-gratitude-05.webp",
+            "width": 960,
+            "height": 1200,
+            "alt": "A full-length portrait in the Llysabel salon beside the brand’s wall sign."
+          },
+          {
+            "id": "llysabel-gratitude-06",
+            "title": "The Lessons That Made Us Better",
+            "image": "llysabel-gratitude-06.webp",
+            "width": 960,
+            "height": 1200,
+            "alt": "A note thanking clients for honest feedback that helped Llysabel refine its work."
+          },
+          {
+            "id": "llysabel-gratitude-07",
+            "title": "Every Recommendation and Return Visit",
+            "image": "llysabel-gratitude-07.webp",
+            "width": 960,
+            "height": 1200,
+            "alt": "A note thanking returning clients and people who recommended the salon."
+          },
+          {
+            "id": "llysabel-gratitude-08",
+            "title": "The Courage to Keep Showing Up",
+            "image": "llysabel-gratitude-08.webp",
+            "width": 960,
+            "height": 1200,
+            "alt": "A dark-background slide reflecting on persistence through the year."
+          },
+          {
+            "id": "llysabel-gratitude-09",
+            "title": "Thank You, 2026",
+            "image": "llysabel-gratitude-09.webp",
+            "width": 960,
+            "height": 1200,
+            "alt": "Closing portrait thanking everyone who was part of Llysabel’s year."
           }
         ]
       }

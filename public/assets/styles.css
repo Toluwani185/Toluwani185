@@ -399,3 +399,25 @@ progress::-moz-progress-bar { background: #546300; }
 @media (max-width: 560px) {
   .case-copy, .case-gallery { grid-template-columns: minmax(0, 1fr); }
 }
+
+.case-chapter-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .2rem 1.35rem;
+  margin: .65rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.case-chapter-links a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+.case-gallery-slides {
+  grid-template-columns: none;
+  grid-auto-flow: column;
+  grid-auto-columns: min(78%, 22rem);
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  padding: .2rem .2rem .8rem;
+  scrollbar-width: thin;
+}
+.case-gallery-slides:focus-visible { outline-offset: .15rem; }
+.case-gallery-slides .case-media { scroll-snap-align: start; }

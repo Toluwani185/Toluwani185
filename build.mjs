@@ -74,7 +74,9 @@ function caseMedia(item) {
 
 function caseChapter(chapter) {
   const anchor = chapter.id ? ' id="' + escape(chapter.id) + '"' : ''
-  const galleryLayout = chapter.layout === 'campaign' ? ' case-gallery-campaign' : ''
+  const slides = chapter.layout === 'slides'
+  const galleryLayout = slides ? ' case-gallery-slides' : chapter.layout === 'campaign' ? ' case-gallery-campaign' : ''
+  const slideRegion = slides ? ' tabindex="0" role="region" aria-label="' + escape(chapter.title + ' slides') + '"' : ''
   return [
     '<section class="case-chapter"' + anchor + '>',
     '<h2>' + escape(chapter.title) + '</h2>',
@@ -83,9 +85,16 @@ function caseChapter(chapter) {
       ...chapter.text.map(paragraph => '<p>' + escape(paragraph) + '</p>'),
       '</div>'
     ] : []),
-    '<div class="case-gallery' + galleryLayout + '">',
-    ...chapter.gallery.map(caseMedia),
-    '</div>',
+    ...(chapter.links?.length ? [
+      '<ul class="case-chapter-links">',
+      ...chapter.links.map(link => '<li><a href="' + escape(link.url) + '">' + escape(link.label) + '</a></li>'),
+      '</ul>'
+    ] : []),
+    ...(chapter.gallery.length ? [
+      '<div class="case-gallery' + galleryLayout + '"' + slideRegion + '>',
+      ...chapter.gallery.map(caseMedia),
+      '</div>'
+    ] : []),
     '</section>'
   ].join('\n')
 }
