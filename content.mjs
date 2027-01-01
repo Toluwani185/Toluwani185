@@ -1,8 +1,8 @@
 export const profile = {
   "name": "Toluwani Ogundiji",
   "title": "Creative content and Shopify specialist",
-  "description": "Brand videos, motion graphics, campaign design, comic storytelling and Shopify storefronts by Lagos-based content creator Toluwani Ogundiji.",
-  "intro": "I create ads, videos and visual content for brands.",
+  "description": "Blender 3D animation, brand videos, motion graphics, campaign design, comic storytelling and Shopify storefronts by Lagos-based content creator Toluwani Ogundiji.",
+  "intro": "I create 3D animations, videos, ads and visual content for brands.",
   "youtube": "https://www.youtube.com/@mangaveyl",
   "tiktok": "https://www.tiktok.com/@mangaveyl",
   "resume": "assets/Toluwani-Ogundiji-CV.pdf",
@@ -16,14 +16,143 @@ export const profile = {
     ["Shopify Store Development", "Theme design, domain setup, product pages, collections, navigation, merchandising and store management."],
     ["Brand Promotion & Creative Advertising", "Campaign concepts, social graphics and ads, content planning and creative direction."],
     ["Video & Motion Design", "Video production and editing, motion graphics, subtitles, audio mixing and platform-specific framing."],
+    ["Blender 3D Animation", "Character rig workflows, scene composition, lighting, camera choreography, animation, effects and rendering."],
     ["AI Content Production", "Scripts, storyboards, reference-based image and video generation, voiceovers and workflow automation."],
     ["Graphic & Photo Design", "Compositing, photo retouching, image enhancement and color correction."],
-    ["Tools", "Adobe Premiere Pro, Photoshop, Lightroom, Canva, CapCut, Picsart, ChatGPT and Google Flow."]
+    ["Tools", "Blender, Adobe Premiere Pro, Photoshop, Lightroom, Canva, CapCut, Picsart, ChatGPT and Google Flow."]
   ],
   "contact": []
 }
 
 export const projects = [
+  {
+    "id": "blender-animation",
+    "title": "3D Animation",
+    "brand": "MangaVeyl",
+    "format": "3D character animation & cinematic storytelling",
+    "image": "blender-animation-cover.webp",
+    "width": 1350,
+    "height": 900,
+    "alt": "Cinematic concept artwork of an original armored character transitioning from a blue wireframe to finished 3D material",
+    "note": "Concept cover artwork illustrating the 3D animation workflow; actual Blender production footage and renders are shown below.",
+    "summary": "Cinematic character stories built with Blender, combining rigged 3D models, environments, scene animation and narration-led editing.",
+    "caseDetails": [
+      [
+        "Role",
+        "Creative direction, story development, 3D scene production, animation, editing and publishing for MangaVeyl."
+      ],
+      [
+        "Brief",
+        "Move beyond flat comic panels and build a recurring What If? series around recognizable fictional characters. Each vertical short needs an immediate visual hook, a coherent story and continuous purposeful movement."
+      ],
+      [
+        "Production approach",
+        "I plan each shot around the narration. The Blender workflow combines sourced and adapted character rigs, textured environments, lights, cameras and effects. I stage characters, adjust materials, animate actors and cameras, then render sequences into a clean master before adding captions, narration and sound."
+      ],
+      [
+        "Technical decisions",
+        "Reusable models and scene assets keep character appearances consistent and reduce repeated setup. The opening roulette uses distinct character cards and an animated reveal. Character poses, camera glides, background activity, surface details and render quality are checked before export."
+      ],
+      [
+        "Outcome",
+        "Four What If? episodes are published on MangaVeyl: Reverse Flash, The Batman Who Laughs, The Darkest Knight and Doctor Manhattan. The series has evolved from mixed comic and 3D storytelling toward more complete character-driven Blender scenes."
+      ]
+    ],
+    "sections": [
+      {
+        "id": "blender-selected-films",
+        "title": "Selected 3D animation work",
+        "text": [
+          "The examples below pair actual production visuals with the released films. Silent motion excerpts are provided for quick review; the complete narrated episodes are available on YouTube."
+        ],
+        "gallery": [
+          {
+            "id": "blender-doctor-manhattan",
+            "title": "Doctor Manhattan",
+            "image": "blender-manhattan.webp",
+            "poster": "blender-manhattan.webp",
+            "width": 540,
+            "height": 960,
+            "alt": "Rendered Doctor Manhattan holding Earth within a cosmic environment",
+            "clip": "blender-manhattan-excerpt.mp4",
+            "clipLabel": "Doctor Manhattan actual silent production excerpt",
+            "note": "A science-fiction origin story, laboratory environments, cosmic matter and the Earth sequence. Silent excerpt from the finished video.",
+            "links": [
+              {
+                "label": "Watch full episode on YouTube",
+                "url": "https://youtube.com/shorts/J32p-HsKc5E"
+              },
+              {
+                "label": "TikTok",
+                "url": "https://www.tiktok.com/@mangaveyl/video/7725785128869432594"
+              }
+            ]
+          },
+          {
+            "id": "blender-reverse-flash",
+            "title": "Reverse Flash",
+            "image": "blender-reverse-flash.webp",
+            "poster": "blender-reverse-flash.webp",
+            "width": 720,
+            "height": 1280,
+            "alt": "Actual rendered speedster motion scene with crimson lightning",
+            "clip": "blender-reverse-flash-excerpt.mp4",
+            "clipLabel": "Reverse Flash actual silent production excerpt",
+            "note": "A 3D speedster scene with character motion, red lightning and a futuristic city. Silent excerpt from the finished episode.",
+            "links": [
+              {
+                "label": "Watch full episode on YouTube",
+                "url": "https://youtube.com/shorts/PGg9nhhFy24"
+              }
+            ]
+          },
+          {
+            "id": "blender-batman-who-laughs",
+            "title": "The Batman Who Laughs",
+            "image": "blender-bwl.webp",
+            "width": 540,
+            "height": 960,
+            "alt": "Actual Blender look-development render of the textured Batman Who Laughs game character rig",
+            "note": "Character look development and lighting for a dark Gotham story. The preview shows the sourced game rig; completed video linked below.",
+            "links": [
+              {
+                "label": "Watch full episode on YouTube",
+                "url": "https://youtube.com/shorts/WIcyKZBiC_E"
+              },
+              {
+                "label": "TikTok",
+                "url": "https://www.tiktok.com/@mangaveyl/video/7725487584922717448"
+              }
+            ]
+          },
+          {
+            "id": "blender-darkest-knight",
+            "title": "The Darkest Knight",
+            "image": "blender-darkest-knight.webp",
+            "width": 720,
+            "height": 1280,
+            "alt": "Actual Blender character proof of the cosmic Darkest Knight",
+            "note": "Character look-development render for a multiverse storyline with cosmic effects, transformations and a dramatic roulette hijack.",
+            "links": [
+              {
+                "label": "Watch full episode on YouTube",
+                "url": "https://youtube.com/shorts/rqAHYpvY7-Y"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "blender-process",
+        "title": "Production workflow",
+        "text": [
+          "Story beats and narrated timing map → sourced 3D assets and material preparation → environment and character staging → animation and camera choreography → render review → separate captions and audio mix → platform-ready 9:16 export.",
+          "The work includes original scene assembly, animation direction, visual effects and editing. Franchise characters, game models and third-party source assets are credited to their respective creators; not every mesh is modeled from scratch."
+        ],
+        "gallery": []
+      }
+    ]
+  },
   {
     "id": "mangaveyl",
     "title": "MangaVeyl",
@@ -35,7 +164,7 @@ export const projects = [
     "brief": "Build a video channel around stories with a lot of context. A new viewer should be able to start with a Short or a longer essay and follow the conflict before learning the full history.",
     "approach": "I research the source material, choose which story beats the audience needs, then write a narration that gives the edit its structure. I time the cuts, camera moves and captions to the voiceover. I prepare the thumbnail, caption and release copy once the edit has a clear premise.",
     "constraints": "Vertical Shorts need to establish context quickly and leave space for subtitles. Longer videos need to explain unfamiliar ideas without holding up the story. Each format has its own pacing and framing.",
-    "result": "MangaVeyl has developed from manga chapter recaps into a multi-format comic storytelling channel, with serialized Shorts and widescreen narratives. The channel has surpassed 1 million combined views across both platforms. YouTube recorded 547.8K lifetime views and 13.3K likes as of 29 December 2026. YouTube Studio showed 465 subscribers on 31 December 2026. TikTok recorded 456.3K post views, 15.6K likes, 10.8K profile views and 308 shares in the 365 days ending 27 December 2026. These figures come from the native platform analytics.",
+    "result": "MangaVeyl has developed from manga chapter recaps into a multi-format storytelling channel, with serialized Shorts, widescreen narratives and a new series of Blender-animated character stories. The channel has surpassed 1 million combined views across both platforms. YouTube recorded 547.8K lifetime views and 13.3K likes as of 29 December 2026. YouTube Studio showed 465 subscribers on 31 December 2026. TikTok recorded 456.3K post views, 15.6K likes, 10.8K profile views and 308 shares in the 365 days ending 27 December 2026. These figures come from the native platform analytics.",
     "sections": [
       {
         "title": "Video work",
@@ -102,6 +231,14 @@ export const projects = [
           {
             "label": "Infamous Iron Man, Part 1",
             "url": "https://youtube.com/shorts/hK4zrIzCAvY"
+          },
+          {
+            "label": "Infamous Iron Man, Part 2",
+            "url": "https://youtube.com/shorts/EQMDbs4nnVY"
+          },
+          {
+            "label": "Doomsday, Part 1 (full episode)",
+            "url": "https://youtu.be/Scfx8TfgqZI"
           }
         ],
         "gallery": []
@@ -171,6 +308,10 @@ export const projects = [
           {
             "label": "View the TikTok carousel",
             "url": "https://www.tiktok.com/@mangaveyl/video/7725249333477592328"
+          },
+          {
+            "label": "View the Happy New Year 2027 community post",
+            "url": "https://www.youtube.com/post/UgkxzSsCD0brs6ZJYqz1x60nfpNQ5lU-G9Rg"
           }
         ],
         "gallery": [

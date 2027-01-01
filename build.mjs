@@ -234,7 +234,7 @@ const home = page([
   '<section id="youtube" class="youtube" aria-labelledby="youtube-title">',
   '<div class="wrap youtube-layout">',
   '<div><h2 id="youtube-title">Watch MangaVeyl</h2>',
-  '<p>Comics and manga, told through narrated chapters, Shorts and longer video essays.</p>',
+  '<p>Comics, manga and animated character stories, told through narrated chapters, Shorts and longer video essays.</p>',
   '<div class="channel-links">',
   '<a class="channel-link" href="' + escape(profile.youtube) + '" aria-label="MangaVeyl on YouTube">YouTube</a>',
   '<a class="channel-link" href="' + escape(profile.tiktok) + '" aria-label="MangaVeyl on TikTok">TikTok</a>',
