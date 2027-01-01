@@ -30,10 +30,10 @@ export const projects = [
     "title": "3D Animation",
     "brand": "MangaVeyl",
     "format": "3D character animation & cinematic storytelling",
-    "image": "blender-animation-cover.webp",
+    "image": "blender-animation-cover-3d.webp",
     "width": 1350,
     "height": 900,
-    "alt": "Cinematic concept artwork of an original armored character transitioning from a blue wireframe to finished 3D material",
+    "alt": "Cinematic concept artwork of an armored character transitioning from blue wireframe to finished 3D material, with metallic 3D Animation lettering",
     "note": "Concept cover artwork illustrating the 3D animation workflow; actual Blender production footage and renders are shown below.",
     "summary": "Cinematic character stories built with Blender, combining rigged 3D models, environments, scene animation and narration-led editing.",
     "caseDetails": [
