@@ -213,7 +213,7 @@ export const projects = [
       },
       {
         "id": "mangaveyl-released-shorts",
-        "title": "Recent YouTube Shorts",
+        "title": "Recent YouTube releases",
         "text": [],
         "links": [
           {
