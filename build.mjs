@@ -316,12 +316,12 @@ for (const [route, anchor] of [['llysabel', 'llysabel'], ['speedway', 'speedway'
   await writeFile(path + 'index.html', [
     '<!doctype html><html lang="en"><head><meta charset="utf-8">',
     '<meta name="viewport" content="width=device-width, initial-scale=1">',
-    '<title>Professional Work | ' + escape(profile.name) + '</title>',
+    '<title>Professional Career | ' + escape(profile.name) + '</title>',
     '<meta name="robots" content="noindex">',
     '<link rel="canonical" href="' + escape(site ? new URL('projects/professional-experience/', site).href : target) + '">',
     '<script>location.replace(' + JSON.stringify(target) + ' + (location.hash || ' + JSON.stringify('#' + anchor) + '))</script>',
     '<meta http-equiv="refresh" content="0; URL=' + target + '#' + anchor + '">',
-    '</head><body><a href="' + target + '#' + anchor + '">View Professional Work</a></body></html>'
+    '</head><body><a href="' + target + '#' + anchor + '">View Professional Career</a></body></html>'
   ].join('\n'))
 }
 await writeFile('dist/robots.txt', privatePreview ? 'User-agent: *\nDisallow: /\n' :

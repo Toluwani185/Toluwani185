@@ -232,13 +232,13 @@ export const projects = [
   },
   {
     "id": "professional-experience",
-    "title": "Professional Work",
-    "brand": "Professional Work",
+    "title": "Professional Career",
+    "brand": "Professional Career",
     "format": "Operations, marketing and content creation",
-    "image": "portfolio-brands-cover.webp",
+    "image": "portfolio-career-cover.webp",
     "width": 1350,
     "height": 900,
-    "alt": "Professional work cover representing brand promotion, operations and creative production.",
+    "alt": "Editorial concept cover representing a professional career in operations, marketing and creative production.",
     "summary": "Operations management, brand promotion and creative work for Speedway Global Logistics, Llysabel Signature and Temi Belle Hair.",
     "cardSummary": "Work with Speedway Global Logistics, Llysabel Signature and Temi Belle Hair.",
     "caseDetails": [
@@ -717,7 +717,7 @@ export const projects = [
       ],
       [
         "Selected work",
-        "My MangaVeyl seasonal animation is below. Llysabel, Temi Belle Hair and Speedway motion projects are shown together in Professional Work."
+        "My MangaVeyl seasonal animation is below. Llysabel, Temi Belle Hair and Speedway motion projects are shown together in Professional Career."
       ]
     ],
     "cardSummary": "Animated storytelling and brand messages."
