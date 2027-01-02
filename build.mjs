@@ -21,8 +21,8 @@ const projectBase = '../../'
 const projectPath = project => 'projects/' + (project.slug ?? project.id) + '/'
 const stylesheet = await readFile('public/assets/styles.css')
 const stylesheetName = 'styles-' + createHash('sha256').update(stylesheet).digest('hex').slice(0, 12) + '.css'
-const projectScript = await readFile('public/assets/project.js')
-const projectScriptName = 'project-' + createHash('sha256').update(projectScript).digest('hex').slice(0, 12) + '.js'
+const portfolioScript = await readFile('public/assets/portfolio.js')
+const portfolioScriptName = 'portfolio-' + createHash('sha256').update(portfolioScript).digest('hex').slice(0, 12) + '.js'
 
 function projectImage(project, className, loading = 'lazy', base = homeBase) {
   return '<img class="' + className + '" src="' + base + 'assets/' + escape(project.image) + '" alt="' +
@@ -159,7 +159,7 @@ function metadata(project, base) {
     '<link rel="icon" href="' + base + 'favicon.svg" type="image/svg+xml">',
     '<link rel="apple-touch-icon" href="' + base + 'assets/apple-touch-icon.png">',
     '<link rel="stylesheet" href="' + base + 'assets/' + stylesheetName + '">',
-    '<script src="' + base + 'assets/' + (project ? projectScriptName : 'carousel.js') + '" defer></script>'
+    '<script src="' + base + 'assets/' + portfolioScriptName + '" defer></script>'
   ].filter(Boolean).join('\n  ')
 }
 
@@ -178,7 +178,7 @@ function page(body, project) {
       'favicon.svg" width="28" height="28" alt="">' + escape(profile.name) + '</a>',
     '<nav aria-label="Primary"><a href="' + home + '#work">Work</a><a href="' + home +
       '#about">About</a><a href="' + home + '#youtube">Socials</a></nav>',
-    '</div></header>',
+    '</div><div class="reading-progress" aria-hidden="true"></div></header>',
     ...body,
     '<footer class="site-footer"><div class="wrap footer-inner"><span>' +
       escape(profile.name) + '</span><a href="#top">Back to top</a></div></footer>',
@@ -222,17 +222,10 @@ const home = page([
   '<div class="wrap">',
   '<div class="work-heading">',
   '<h2 id="work-title">Selected work</h2>',
-  '<div class="work-controls carousel-controls" role="group" aria-label="Project carousel controls" hidden>',
-  '<span class="carousel-count" aria-hidden="true"></span>',
-  '<button class="carousel-prev" type="button" aria-controls="projects" aria-label="Previous project">Prev</button>',
-  '<button class="carousel-next" type="button" aria-controls="projects" aria-label="Next project">Next</button>',
-  '</div></div>',
-  '<ol class="carousel" id="projects" tabindex="0" aria-label="Projects" aria-describedby="carousel-help">',
+  '</div>',
+  '<ol class="projects-grid" id="projects" aria-label="Projects">',
   ...projects.map(card),
   '</ol>',
-  '<p id="carousel-help" class="visually-hidden">Scroll to browse. With the project list focused, use the left and right arrow keys or Home and End.</p>',
-  '<div class="carousel-status" hidden><progress max="100" value="0" aria-label="Carousel progress"></progress></div>',
-  '<p class="visually-hidden" id="project-status" role="status"></p>',
   '</div></section>',
   '<section id="about" class="about" aria-labelledby="about-title">',
   '<div class="wrap about-layout"><h2 id="about-title">About me</h2><div class="about-copy">',
@@ -301,7 +294,7 @@ await rm('dist', { recursive: true, force: true })
 await mkdir('dist')
 await cp('public', 'dist', { recursive: true })
 await writeFile('dist/assets/' + stylesheetName, stylesheet)
-await writeFile('dist/assets/' + projectScriptName, projectScript)
+await writeFile('dist/assets/' + portfolioScriptName, portfolioScript)
 await writeFile('dist/index.html', home + '\n')
 await Promise.all(projects.map(async project => {
   const path = 'dist/' + projectPath(project)
