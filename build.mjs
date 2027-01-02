@@ -1,4 +1,5 @@
-import { access, cp, mkdir, rm, writeFile } from 'node:fs/promises'
+import { access, cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises'
+import { createHash } from 'node:crypto'
 import { profile, projects } from './content.mjs'
 
 const privatePreview = process.env.PORTFOLIO_PRIVATE === '1'
@@ -18,16 +19,15 @@ const escape = value => String(value).replace(/[&<>"']/g, character => ({
 const homeBase = './'
 const projectBase = '../../'
 const projectPath = project => 'projects/' + (project.slug ?? project.id) + '/'
+const stylesheet = await readFile('public/assets/styles.css')
+const stylesheetName = 'styles-' + createHash('sha256').update(stylesheet).digest('hex').slice(0, 12) + '.css'
+const projectScript = await readFile('public/assets/project.js')
+const projectScriptName = 'project-' + createHash('sha256').update(projectScript).digest('hex').slice(0, 12) + '.js'
 
 function projectImage(project, className, loading = 'lazy', base = homeBase) {
   return '<img class="' + className + '" src="' + base + 'assets/' + escape(project.image) + '" alt="' +
     escape(project.alt) + '" width="' + (project.width ?? 900) + '" height="' + (project.height ?? 600) +
     '" loading="' + loading + '" decoding="async">'
-}
-
-function projectMeta(project) {
-  const brand = project.brand === project.title ? '' : escape(project.brand) + ' <span aria-hidden="true">/</span> '
-  return brand + escape(project.format)
 }
 
 function card(project, index) {
@@ -36,31 +36,11 @@ function card(project, index) {
     '<a href="' + homeBase + escape(projectPath(project)) + '" class="card-link">',
     '<div class="card-art">' + projectImage(project, 'card-image', index < 3 ? 'eager' : 'lazy') + '</div>',
     '<div class="card-text">',
-    '<span class="card-index">CASE STUDY ' + String(index + 1).padStart(2, '0') + '</span>',
-    '<p class="card-brand">' + projectMeta(project) + '</p>',
     '<h3>' + escape(project.title) + '</h3>',
-    '<p class="card-summary">' + escape(project.summary) + '</p>',
+    '<p class="card-summary">' + escape(project.cardSummary ?? project.summary) + '</p>',
     '</div>',
     '</a>',
     '</li>'
-  ].join('\n')
-}
-
-function brandGroup(group) {
-  return [
-    '<div class="brand-group">',
-    '<h3>' + escape(group.title) + '</h3>',
-    '<p>' + escape(group.intro) + '</p>',
-    '<ul class="brand-list">',
-    ...group.brands.map(brand => {
-      const project = projects.find(item => item.id === brand.project)
-      if (!project) throw new Error('Missing brand project: ' + brand.project)
-      return '<li><a href="' + homeBase + escape(projectPath(project)) +
-        (brand.anchor ? '#' + escape(brand.anchor) : '') + '"><span><strong>' + escape(brand.name) +
-        '</strong><small>' + escape(brand.role) + '</small></span><span class="brand-arrow" aria-hidden="true">↗</span></a></li>'
-    }),
-    '</ul>',
-    '</div>'
   ].join('\n')
 }
 
@@ -178,8 +158,8 @@ function metadata(project, base) {
     '<link rel="icon" href="' + base + 'favicon.ico" sizes="32x32">',
     '<link rel="icon" href="' + base + 'favicon.svg" type="image/svg+xml">',
     '<link rel="apple-touch-icon" href="' + base + 'assets/apple-touch-icon.png">',
-    '<link rel="stylesheet" href="' + base + 'assets/styles.css">',
-    '<script src="' + base + 'assets/' + (project ? 'project.js' : 'carousel.js') + '" defer></script>'
+    '<link rel="stylesheet" href="' + base + 'assets/' + stylesheetName + '">',
+    '<script src="' + base + 'assets/' + (project ? projectScriptName : 'carousel.js') + '" defer></script>'
   ].filter(Boolean).join('\n  ')
 }
 
@@ -209,6 +189,10 @@ function page(body, project) {
 
 const legacyProjectLinks = [
   ['case-studies', '#work'],
+  ['llysabel', './projects/professional-experience/#llysabel'],
+  ['speedway', './projects/professional-experience/#speedway'],
+  ['llysabel-new-year-motion', './projects/professional-experience/#llysabel-new-year-2027-video'],
+  ['speedway-greeting', './projects/professional-experience/#speedway-case-greeting'],
   ...projects.flatMap(project => {
     const destination = homeBase + projectPath(project)
     const gallery = (project.sections ?? []).flatMap(chapter => chapter.gallery)
@@ -228,17 +212,16 @@ const home = page([
   '<div class="hero-bottom">',
   '<div><p class="job-title">' + escape(profile.title) + '</p>',
   '<p class="hero-description">' + escape(profile.intro) + '</p>',
-  '<div class="hero-actions"><a class="cv-link" href="' + homeBase + escape(profile.resume) + '" download>Download CV (PDF)</a>',
-  '<a class="work-link" href="#work">Explore selected work <span aria-hidden="true">↓</span></a></div></div>',
+  '<a class="cv-link" href="' + homeBase + escape(profile.resume) + '" download>Download CV (PDF)</a></div>',
   '<div class="hero-portrait" aria-hidden="true"><img src="./favicon.svg" width="136" height="136" alt=""></div>',
   '</div>',
   '<dl class="hero-proof" aria-label="Selected achievements">',
-  ...profile.proof.map(({value, label, detail}) => '<div><dt>' + escape(value) + '</dt><dd><strong>' + escape(label) + '</strong><small>' + escape(detail) + '</small></dd></div>'),
+  ...profile.proof.map(({value, label}) => '<div><dt>' + escape(value) + '</dt><dd>' + escape(label) + '</dd></div>'),
   '</dl></div></section>',
   '<section id="work" class="work" aria-labelledby="work-title">',
   '<div class="wrap">',
   '<div class="work-heading">',
-  '<div><p class="eyebrow">Portfolio / 01</p><h2 id="work-title">Selected work</h2><p class="section-lead">Seven case studies across creative production, brand promotion, storytelling and e-commerce.</p></div>',
+  '<h2 id="work-title">Selected work</h2>',
   '<div class="work-controls carousel-controls" role="group" aria-label="Project carousel controls" hidden>',
   '<span class="carousel-count" aria-hidden="true"></span>',
   '<button class="carousel-prev" type="button" aria-controls="projects" aria-label="Previous project">Prev</button>',
@@ -251,15 +234,8 @@ const home = page([
   '<div class="carousel-status" hidden><progress max="100" value="0" aria-label="Carousel progress"></progress></div>',
   '<p class="visually-hidden" id="project-status" role="status"></p>',
   '</div></section>',
-  '<section id="brands" class="brands" aria-labelledby="brands-title">',
-  '<div class="wrap"><p class="eyebrow">Experience / 02</p>',
-  '<h2 id="brands-title">Companies &amp; brands</h2>',
-  '<p class="section-lead">Work across client brands, professional roles and projects I have developed independently.</p>',
-  '<div class="brand-groups">',
-  ...profile.brandGroups.map(brandGroup),
-  '</div></div></section>',
   '<section id="about" class="about" aria-labelledby="about-title">',
-  '<div class="wrap about-layout"><div><p class="eyebrow">Profile / 03</p><h2 id="about-title">About me</h2></div><div class="about-copy">',
+  '<div class="wrap about-layout"><h2 id="about-title">About me</h2><div class="about-copy">',
   ...profile.about.map(paragraph => '<p>' + escape(paragraph) + '</p>'),
   '<dl class="about-expertise">',
   ...profile.expertise.map(([label, text]) => '<div><dt>' + escape(label) + '</dt><dd>' + escape(text) + '</dd></div>'),
@@ -293,9 +269,7 @@ function projectPage(project) {
     '<a class="project-back" href="' + projectBase + '#work"><span aria-hidden="true">←</span> Back to work</a>',
     '<div class="project-intro">',
     '<div class="project-intro-copy">',
-    '<p class="project-number">CASE STUDY ' + String(index + 1).padStart(2, '0') + ' / ' + String(projects.length).padStart(2, '0') + '</p>',
     '<h1 id="project-title">' + escape(project.title) + '</h1>',
-    '<p class="project-format">' + projectMeta(project) + '</p>',
     '<p class="project-summary">' + escape(project.summary) + '</p>',
     '</div>',
     '<figure class="project-cover">',
@@ -303,11 +277,17 @@ function projectPage(project) {
     ...(project.note ? ['<figcaption>' + escape(project.note) + '</figcaption>'] : []),
     '</figure>',
     '</div></div></section>',
-    '<article class="wrap project-story" aria-label="' + escape(project.title) + ' case study">',
+    '<article class="wrap project-story" aria-label="' + escape(project.title) + ' project">',
     caseStudy(project),
-    '<nav class="project-end-nav" aria-label="More case studies"><a href="' + projectBase + '#work">← All selected work</a><a class="next-case" href="' + projectBase + escape(projectPath(next)) + '"><small>Next case study</small><strong>' + escape(next.title) + ' ↗</strong></a></nav>',
+    '<nav class="project-end-nav" aria-label="More projects"><a href="' + projectBase + '#work">← All projects</a><a class="next-case" href="' + projectBase + escape(projectPath(next)) + '"><small>Next project</small><strong>' + escape(next.title) + ' ↗</strong></a></nav>',
     '</article>',
-    '</main>'
+    '</main>',
+    ...(project.id === 'motion-graphics' ? ['<script id="project-moved-sections" type="application/json">' + JSON.stringify({
+      'temi-belle': '../professional-experience/#temi-belle',
+      'llysabel-greetings': '../professional-experience/#llysabel-greetings',
+      'llysabel-new-year-motion': '../professional-experience/#llysabel-new-year-2027-video',
+      'speedway-greeting': '../professional-experience/#speedway-case-greeting'
+    }) + '</script>'] : [])
   ], project)
 }
 
@@ -320,12 +300,30 @@ await Promise.all([...media, profile.resume.replace('assets/', ''), 'og.png', 'a
 await rm('dist', { recursive: true, force: true })
 await mkdir('dist')
 await cp('public', 'dist', { recursive: true })
+await writeFile('dist/assets/' + stylesheetName, stylesheet)
+await writeFile('dist/assets/' + projectScriptName, projectScript)
 await writeFile('dist/index.html', home + '\n')
 await Promise.all(projects.map(async project => {
   const path = 'dist/' + projectPath(project)
   await mkdir(path, { recursive: true })
   await writeFile(path + 'index.html', projectPage(project) + '\n')
 }))
+// Retain the previously published company URLs without duplicating their content.
+for (const [route, anchor] of [['llysabel', 'llysabel'], ['speedway', 'speedway']]) {
+  const path = 'dist/projects/' + route + '/'
+  const target = '../professional-experience/'
+  await mkdir(path, { recursive: true })
+  await writeFile(path + 'index.html', [
+    '<!doctype html><html lang="en"><head><meta charset="utf-8">',
+    '<meta name="viewport" content="width=device-width, initial-scale=1">',
+    '<title>Professional Work | ' + escape(profile.name) + '</title>',
+    '<meta name="robots" content="noindex">',
+    '<link rel="canonical" href="' + escape(site ? new URL('projects/professional-experience/', site).href : target) + '">',
+    '<script>location.replace(' + JSON.stringify(target) + ' + (location.hash || ' + JSON.stringify('#' + anchor) + '))</script>',
+    '<meta http-equiv="refresh" content="0; URL=' + target + '#' + anchor + '">',
+    '</head><body><a href="' + target + '#' + anchor + '">View Professional Work</a></body></html>'
+  ].join('\n'))
+}
 await writeFile('dist/robots.txt', privatePreview ? 'User-agent: *\nDisallow: /\n' :
   'User-agent: *\nAllow: /\n' + (site ? 'Sitemap: ' + new URL('/sitemap.xml', site).href + '\n' : ''))
 if (site && !privatePreview) {
@@ -335,4 +333,4 @@ if (site && !privatePreview) {
     urls.map(path => '<url><loc>' + escape(new URL(path, site).href) + '</loc></url>').join('') +
     '</urlset>\n')
 }
-console.log('Built the portfolio homepage and ' + projects.length + ' case study pages.')
+console.log('Built the portfolio homepage, ' + projects.length + ' project pages and compatibility routes.')

@@ -2,15 +2,14 @@ export const profile = {
   "name": "Toluwani Ogundiji",
   "title": "Content creator & Shopify specialist",
   "description": "Portfolio of Toluwani Ogundiji, a Lagos-based content creator and Shopify specialist. Explore brand campaigns, video production, 3D animation, motion graphics, e-commerce and content strategy.",
-  "intro": "I turn brand ideas into engaging videos, creative campaigns and Shopify storefronts. From story and design to production and publishing, I build work that connects with an audience.",
+  "intro": "I create content, campaigns, 3D animation and Shopify storefronts for brands and audiences.",
   "youtube": "https://www.youtube.com/@mangaveyl",
   "tiktok": "https://www.tiktok.com/@mangaveyl",
   "resume": "assets/Toluwani-Ogundiji-CV.pdf",
   "about": [
     "I’m Toluwani Ogundiji, a 24-year-old content creator and Shopify specialist based in Lagos, Nigeria. I’ve worked in design, photo and video editing since 2018.",
-    "My work brings together creative advertising, content strategy, motion graphics, 3D animation and e-commerce. I develop concepts, produce the visuals, refine the finished edit and adapt it for the platform where it will be seen.",
-    "I run my own content channels and have built and managed five Shopify stores. I’ve also created content for local businesses and collaborated remotely with clients abroad.",
-    "I enjoy projects where the creative work has a clear business purpose, whether that means making a service easier to understand, building a compelling storefront or giving viewers a reason to watch the next story."
+    "I create content for brands, develop original campaigns and run my own media channels. My work includes graphic design, video editing, motion graphics and 3D animation.",
+    "I’ve built and managed five Shopify stores and worked with businesses in Lagos and remotely with clients abroad."
   ],
   "expertise": [
     [
@@ -46,76 +45,15 @@ export const profile = {
   "proof": [
     {
       "value": "1M+",
-      "label": "Combined MangaVeyl views",
-      "detail": "Across YouTube and TikTok, December 2026"
+      "label": "MangaVeyl views"
     },
     {
       "value": "5",
-      "label": "Shopify stores built and managed",
-      "detail": "Three selected stores featured"
+      "label": "Shopify stores"
     },
     {
       "value": "2018",
-      "label": "Creative work since",
-      "detail": "Design, photo and video editing"
-    }
-  ],
-  "brandGroups": [
-    {
-      "title": "Companies & client brands",
-      "intro": "Selected professional and client assignments.",
-      "brands": [
-        {
-          "name": "Llysabel Signature",
-          "role": "Current · Content creation & brand promotion",
-          "project": "llysabel"
-        },
-        {
-          "name": "Speedway Global Logistics Ltd",
-          "role": "Former role · Operations & marketing · 7 months",
-          "project": "speedway"
-        },
-        {
-          "name": "Temi Belle Hair",
-          "role": "Selected creative project · Motion graphics",
-          "project": "motion-graphics",
-          "anchor": "temi-belle"
-        }
-      ]
-    },
-    {
-      "title": "Independent brands & projects",
-      "intro": "Creator-led media, product development and e-commerce.",
-      "brands": [
-        {
-          "name": "MangaVeyl",
-          "role": "Own media brand · YouTube & TikTok",
-          "project": "mangaveyl"
-        },
-        {
-          "name": "MangaVeyl Studio",
-          "role": "Independent creator-tool concept · In development",
-          "project": "mangaveyl-app"
-        },
-        {
-          "name": "My Clevora Bags",
-          "role": "Own Shopify storefront · Product & brand promotion",
-          "project": "shopify-store-design",
-          "anchor": "my-clevora-bags"
-        },
-        {
-          "name": "Snizzer Toys",
-          "role": "Shopify storefront build · E-commerce design",
-          "project": "shopify-store-design",
-          "anchor": "snizzer-toys"
-        },
-        {
-          "name": "Snizzer Wellness",
-          "role": "Existing Shopify store · Product presentation",
-          "project": "shopify-store-design",
-          "anchor": "snizzer-wellness"
-        }
-      ]
+      "label": "Creative work since"
     }
   ],
   "tools": [
@@ -162,32 +100,20 @@ export const projects = [
     "width": 1350,
     "height": 900,
     "alt": "Cinematic 3D animation concept cover, featuring polished metallic title typography.",
-    "note": "Concept cover artwork for the 3D animation case study. Actual Blender production visuals and released episodes appear below.",
-    "summary": "From comic panels to cinematic character animation, with rigged models, built environments, acting, camera direction and narration-led storytelling.",
+    "note": "Concept cover artwork for this project. Actual Blender production visuals and released episodes appear below.",
+    "summary": "Cinematic character animation for MangaVeyl, combining rigged models, world-building, camera direction and narration.",
     "caseDetails": [
       [
-        "Role & scope",
-        "Creative direction, story development, 3D scene assembly, animation, edit and publishing for MangaVeyl. I use sourced and adapted character assets, rather than claiming every model was sculpted from scratch."
+        "My role",
+        "Creative direction, story development, 3D scene assembly, animation, editing and publishing for MangaVeyl. I use sourced and adapted character models alongside my own scene and production work."
       ],
       [
-        "Challenge",
-        "Turn a panel-led comic format into a recurring What If? series where fictional characters move through their own recognizable worlds. Each vertical short must introduce a premise fast, make the narrative easy to follow and sustain visual movement."
+        "How I work",
+        "I map the narration to timed scenes, stage characters and environments, and direct the camera, lighting and effects. I check poses, movement, render clarity and caption timing before release."
       ],
       [
-        "Creative response",
-        "I split the narration into timed story beats and translate them into scenes, then stage rigged characters, textured environments, lighting, camera movement and effects. The opening character roulette establishes the episode’s visual identity before the story begins."
-      ],
-      [
-        "Production decisions",
-        "I retain reusable characters and environments for continuity, check motion and contact with the ground, and review framing, lighting, render clarity and scene-to-narration alignment. Captions and audio remain separate from the clean render so corrections do not require a complete re-render."
-      ],
-      [
-        "Delivered work",
-        "Five released What If? episodes: Reverse Flash, The Batman Who Laughs, The Darkest Knight, Doctor Manhattan and Ben 10. Each episode uses the same core format but different world-building, characters and scene direction."
-      ],
-      [
-        "Evidence & iteration",
-        "The finished films, selected silent motion excerpts and actual model and scene renders below show the production workflow. The series continues to evolve based on render review and audience feedback, with particular attention to character anatomy, realistic movement and scene detail."
+        "Selected work",
+        "Five published What If? episodes: Reverse Flash, The Batman Who Laughs, The Darkest Knight, Doctor Manhattan and Ben 10. The actual renders, motion excerpts and films are shown below."
       ]
     ],
     "sections": [
@@ -301,6 +227,208 @@ export const projects = [
         ],
         "gallery": []
       }
+    ],
+    "cardSummary": "Character animation, cinematic environments and narration-led storytelling."
+  },
+  {
+    "id": "professional-experience",
+    "title": "Professional Work",
+    "brand": "Professional Work",
+    "format": "Operations, marketing and content creation",
+    "image": "portfolio-brands-cover.webp",
+    "width": 1350,
+    "height": 900,
+    "alt": "Professional work cover representing brand promotion, operations and creative production.",
+    "summary": "Operations management, brand promotion and creative work for Speedway Global Logistics, Llysabel Signature and Temi Belle Hair.",
+    "cardSummary": "Work with Speedway Global Logistics, Llysabel Signature and Temi Belle Hair.",
+    "caseDetails": [
+      [
+        "Experience",
+        "My professional work spans operations management, project coordination, business outreach, brand promotion and creative content production."
+      ],
+      [
+        "Companies & brands",
+        "Speedway Global Logistics Ltd, Llysabel Signature and Temi Belle Hair. Selected work is organized by company below."
+      ]
+    ],
+    "sections": [
+      {
+        "id": "speedway",
+        "title": "Speedway Global Logistics Ltd",
+        "text": [
+          "I began as Operations Manager, managing projects and reaching out to companies. I then moved into marketing, where I promoted Speedway and created ads for the brand. I worked with the company for seven months.",
+          "My creative work included a freight services flyer, seasonal campaign designs and a Christmas motion video. The artwork connects the company’s transport services with its marketing message."
+        ],
+        "gallery": [
+          {
+            "id": "speedway-freight-flyer",
+            "title": "Freight services flyer",
+            "image": "speedway-freight-flyer.webp",
+            "width": 853,
+            "height": 1280,
+            "alt": "Speedway’s freight services flyer with an aircraft, cargo ship and service list"
+          },
+          {
+            "id": "speedway-christmas-flyer",
+            "title": "Christmas greeting artwork",
+            "image": "speedway-christmas-flyer.webp",
+            "width": 1199,
+            "height": 1312,
+            "alt": "Speedway’s Christmas greeting with planes, a ship and a truck arranged inside a blue ribbon tree"
+          },
+          {
+            "id": "speedway-eid-flyer",
+            "title": "Eid El Kabir greeting artwork",
+            "image": "speedway-eid-flyer.webp",
+            "width": 905,
+            "height": 1280,
+            "alt": "Speedway Global Logistics’ ivory and gold Eid Mubarak greeting"
+          },
+          {
+            "id": "speedway-case-greeting",
+            "title": "Speedway Christmas Greeting",
+            "image": "speedway-motion.webp",
+            "alt": "A frame from the Speedway holiday animation",
+            "note": "An excerpt from the Christmas greeting.",
+            "clip": "speedway-greeting.mp4",
+            "poster": "speedway-poster.webp",
+            "clipLabel": "Speedway’s Christmas greeting motion graphic."
+          }
+        ]
+      },
+      {
+        "id": "llysabel",
+        "title": "Llysabel Signature",
+        "text": [
+          "I currently create content for Llysabel, a Lagos hair and makeup business. I work on salon videos, hair transformations, makeup campaigns, booking graphics and brand promotions.",
+          "In The Braids I Saved, I developed a fictional client story around a salon appointment and finished hairstyle. The video uses AI-assisted visuals and editing."
+        ],
+        "gallery": [
+          {
+            "id": "braids",
+            "title": "The Braids I Saved",
+            "image": "braids.webp",
+            "alt": "Madison showing her finished braids in a salon scene from the Llysabel AI video",
+            "note": "Finished two-minute AI promo. Captioned fictional client story.",
+            "clip": "llysabel-the-braids-i-saved.mp4",
+            "poster": "llysabel-promo-poster.webp",
+            "clipLabel": "The Braids I Saved, a captioned AI video for Llysabel",
+            "download": true
+          },
+          {
+            "id": "llysabel-editorial",
+            "title": "Beauty campaign artwork",
+            "image": "llysabel-editorial.webp",
+            "alt": "Llysabel campaign artwork featuring beauty-led visual concepts",
+            "note": "Campaign artwork from the Llysabel creative ad reference set."
+          },
+          {
+            "id": "llysabel-booking",
+            "title": "Festive bookings",
+            "image": "llysabel-bookings.webp",
+            "alt": "Llysabel’s festive flyer announcing that the shop is open and taking bookings",
+            "note": "The finished Llysabel shop and booking flyer."
+          }
+        ]
+      },
+      {
+        "id": "llysabel-bridal",
+        "title": "Llysabel bridal makeup campaign",
+        "layout": "campaign",
+        "text": [
+          "Five concept ads for bridal makeup. Each combines cosmetics with a wedding detail."
+        ],
+        "gallery": [
+          {
+            "id": "llysabel-bridal-say-yes",
+            "title": "Say Yes to the Shade",
+            "image": "llysabel-bridal-say-yes.webp",
+            "width": 1080,
+            "height": 1350,
+            "alt": "Red lipstick in an open burgundy ring box"
+          },
+          {
+            "id": "llysabel-bridal-first-look",
+            "title": "The First Look",
+            "image": "llysabel-bridal-first-look.webp",
+            "width": 1080,
+            "height": 1350,
+            "alt": "Bridal portrait in a gold headwrap framed in a compact mirror"
+          },
+          {
+            "id": "llysabel-bridal-something-blue",
+            "title": "Something Blue",
+            "image": "llysabel-bridal-something-blue.webp",
+            "width": 1080,
+            "height": 1350,
+            "alt": "Close-up of a bridal eye look with blue eyeliner, a pearl and a sheer veil"
+          },
+          {
+            "id": "llysabel-bridal-sealed-with-a-kiss",
+            "title": "Sealed With a Kiss",
+            "image": "llysabel-bridal-sealed-with-a-kiss.webp",
+            "width": 1080,
+            "height": 1350,
+            "alt": "Lipstick kiss on a cream envelope beside a red lipstick and burgundy satin"
+          },
+          {
+            "id": "llysabel-bridal-the-aisle",
+            "title": "The Aisle Starts Here",
+            "image": "llysabel-bridal-the-aisle.webp",
+            "width": 1080,
+            "height": 1350,
+            "alt": "Makeup brush sweeping powder across sheer bridal tulle"
+          }
+        ]
+      },
+      {
+        "id": "llysabel-new-year-2027",
+        "title": "Llysabel seasonal motion graphics",
+        "text": [
+          "Illustrated greeting videos for the salon, using gold brand elements and hair and makeup imagery."
+        ],
+        "gallery": [
+          {
+            "id": "llysabel-greetings",
+            "title": "Llysabel Season’s Greetings",
+            "image": "llysabel-motion.webp",
+            "alt": "The Christmas tree and thank-you message from Llysabel’s holiday animation",
+            "note": "Gold light traces a tree, then a lighter card holds the thank-you message.",
+            "clip": "llysabel-greetings.mp4",
+            "poster": "llysabel-greetings-poster.webp",
+            "clipLabel": "Llysabel’s seasonal greeting motion graphic."
+          },
+          {
+            "id": "llysabel-new-year-2027-video",
+            "title": "Happy New Year 2027",
+            "image": "llysabel-new-year-2027-poster.webp",
+            "width": 540,
+            "height": 960,
+            "alt": "Illustrated salon chair and hair styling tools on a cream and gold background.",
+            "clip": "llysabel-new-year-2027-motion.mp4",
+            "clipLabel": "Llysabel’s illustrated New Year 2027 motion graphic"
+          }
+        ]
+      },
+      {
+        "id": "temi-belle-hair",
+        "title": "Temi Belle Hair",
+        "text": [
+          "I created a seasonal motion graphic for the brand, using a pink snow-globe opening and a customer thank-you message."
+        ],
+        "gallery": [
+          {
+            "id": "temi-belle",
+            "title": "Temi Belle Hair Christmas",
+            "image": "temi-belle.webp",
+            "alt": "The pink Christmas scene and thank-you card from Temi Belle Hair’s animation",
+            "note": "A pink snow-globe opening gives way to a cream card thanking customers.",
+            "clip": "temi-belle.mp4",
+            "poster": "temi-belle-poster.webp",
+            "clipLabel": "Temi Belle Hair’s Christmas greeting motion graphic."
+          }
+        ]
+      }
     ]
   },
   {
@@ -310,7 +438,7 @@ export const projects = [
     "format": "Creator-owned media · Channel strategy & video production",
     "image": "portfolio-mangaveyl-cover.webp",
     "alt": "Editorial concept cover representing the MangaVeyl comic and video storytelling channel.",
-    "summary": "An independent comic, manga and fictional storytelling channel built across YouTube and TikTok, with more than one million combined views.",
+    "summary": "My independent YouTube and TikTok storytelling channel for comics, manga and fictional characters. Over one million combined views by December 2026.",
     "brief": "Build a video channel around stories with a lot of context. A new viewer should be able to start with a Short or a longer essay and follow the conflict before learning the full history.",
     "approach": "I research the source material, choose which story beats the audience needs, then write a narration that gives the edit its structure. I time the cuts, camera moves and captions to the voiceover. I prepare the thumbnail, caption and release copy once the edit has a clear premise.",
     "constraints": "Vertical Shorts need to establish context quickly and leave space for subtitles. Longer videos need to explain unfamiliar ideas without holding up the story. Each format has its own pacing and framing.",
@@ -486,33 +614,22 @@ export const projects = [
     ],
     "width": 1350,
     "height": 900,
-    "note": "Concept cover artwork for this case study. The selected project examples below show the actual work unless explicitly labeled representative or concept.",
+    "note": "Concept cover artwork for this project. The selected project examples below show the actual work unless explicitly labeled representative or concept.",
     "caseDetails": [
       [
-        "Role & scope",
-        "Founder and content creator. I manage research, story development, narration, editing, visual identity, title and thumbnail packaging, publishing and audience development."
+        "My role",
+        "I run MangaVeyl, covering research, scripts, editing, thumbnails, titles, publishing and audience development."
       ],
       [
-        "Challenge",
-        "Make dense comic and manga stories approachable to new viewers while retaining the details that existing fans care about. Build content that is recognizable as MangaVeyl and works as both serialized Shorts and longer explanations."
-      ],
-      [
-        "Creative response",
-        "I structure each video around a character decision, mystery or conflict, then introduce the background only when the audience needs it. Narration guides the edit, camera movement and captions; thumbnails and titles establish a distinct promise for each episode."
-      ],
-      [
-        "Content system",
-        "I built repeatable workflows for chapter recaps, longer comic explainers, and the 3D What If? series. I adapt layouts for vertical and widescreen formats, connect related episodes, monitor audience feedback and use performance data to refine future packaging."
+        "How I work",
+        "I structure each story around a conflict or character decision, use narration to guide the visuals and captions, then adapt the edit for Shorts and long-form videos. I connect related episodes and use audience feedback to refine future work."
       ],
       [
         "Results",
-        "MangaVeyl reached over 1 million combined views across both platforms by December 2026. The recorded baseline includes 547.8K YouTube lifetime views and 456.3K TikTok views in the 365 days ending 27 December 2026. The figures are from native platform analytics and cover different reporting periods; they are not a single-month total."
-      ],
-      [
-        "Evidence & ongoing work",
-        "Published Shorts and long-form explainers, original promotional artwork and the public channel links below show how the brand evolved. New packaging tests and viewer feedback inform future decisions; I do not claim improved performance until the data supports it."
+        "By December 2026, MangaVeyl reached over 1 million combined views: 547.8K YouTube lifetime views and 456.3K TikTok views in the 365 days ending 27 December 2026, as reported by native platform analytics. These figures cover different reporting periods."
       ]
-    ]
+    ],
+    "cardSummary": "A creator-owned storytelling channel with over one million combined views."
   },
   {
     "id": "mangaveyl-app",
@@ -523,263 +640,24 @@ export const projects = [
     "image": "portfolio-studio-cover.webp",
     "alt": "Concept artwork visualizing MangaVeyl Studio’s planned mobile editing workflow.",
     "note": "Concept cover of the proposed creator workflow, not a screenshot of a released application. The project is in development.",
-    "summary": "An offline Android editing workflow in development, designed to help comic, manga and anime storytellers turn source artwork and narration into recurring video content.",
+    "summary": "A planned Android editing tool that turns artwork and narration into video.",
     "caseDetails": [
       [
-        "Role & status",
-        "Independent product concept and workflow design. MangaVeyl Studio is an Android editing tool in development, inspired by repeatable tasks in my own content production."
+        "Status",
+        "Independent Android editing-tool concept in development. The app is not yet released."
       ],
       [
-        "Creator problem",
-        "A narration-led comic video involves many repeated tasks: importing pages, positioning the artwork, directing the viewer’s eye, matching captions to speech, and mixing audio. Repeating the same steps for dozens of videos slows down production."
-      ],
-      [
-        "Product direction",
-        "Creators would import source pages or images they have the right to use and their recorded narration, then organize the assets into a project on their device. A saved music track could be reused across episodes."
+        "The idea",
+        "Creators import artwork they are authorized to use, along with narration and a saved background track."
       ],
       [
         "Planned workflow",
-        "The proposed editor assembles images around the narration, moves the camera to relevant details, creates subtitles and mixes the selected background audio. The goal is to let creators review and export the finished video offline from Android."
-      ],
-      [
-        "Constraints & next steps",
-        "Offline rendering, device performance, storage, source-image quality and subtitle timing are key constraints. Planned features are not presented as shipped capabilities; product development and testing are ongoing."
+        "The editor is designed to assemble the artwork around narration, direct camera movement, generate subtitles, mix audio and export video offline. Device performance, storage and timing are important considerations."
       ]
-    ],
-    "width": 1350,
-    "height": 900
-  },
-  {
-    "id": "llysabel",
-    "title": "Llysabel",
-    "brand": "Llysabel Signature",
-    "format": "Ongoing brand promotion & content creation",
-    "image": "portfolio-llysabel-cover.webp",
-    "alt": "Luxury beauty brand creative concept cover for Llysabel Signature.",
-    "summary": "Beauty storytelling, hair and makeup campaigns, salon videos and social creative for Llysabel Signature.",
-    "approach": "I use creative designs and fictional client stories to show people what the salon does. In The Braids I Saved, Madison goes from saving a braid style in Chicago to getting her hair done in Lagos. The appointment and finished look give Llysabel’s hairdressing work a place in the story.",
-    "result": "The video and graphics below are selected examples from my ongoing work. I’ve also edited hair transformations and salon team introductions.",
-    "sections": [
-      {
-        "title": "AI video",
-        "text": [],
-        "gallery": [
-          {
-            "id": "braids",
-            "title": "The Braids I Saved",
-            "image": "braids.webp",
-            "alt": "Madison showing her finished braids in a salon scene from the Llysabel AI video",
-            "note": "Finished two-minute AI promo. Captioned fictional client story.",
-            "clip": "llysabel-the-braids-i-saved.mp4",
-            "poster": "llysabel-promo-poster.webp",
-            "clipLabel": "The Braids I Saved, a captioned AI video for Llysabel",
-            "download": true
-          }
-        ]
-      },
-      {
-        "title": "Creative designs",
-        "text": [
-          "I use graphics to promote services, bookings and seasonal offers. The creative campaign studies explore hair and makeup through visual ideas such as braids, styling tools and salon details."
-        ],
-        "gallery": [
-          {
-            "id": "llysabel-editorial",
-            "title": "Beauty campaign artwork",
-            "image": "llysabel-editorial.webp",
-            "alt": "Llysabel campaign artwork featuring beauty-led visual concepts",
-            "note": "Campaign artwork from the Llysabel creative ad reference set."
-          },
-          {
-            "id": "llysabel-booking",
-            "title": "Festive bookings",
-            "image": "llysabel-bookings.webp",
-            "alt": "Llysabel’s festive flyer announcing that the shop is open and taking bookings",
-            "note": "The finished Llysabel shop and booking flyer."
-          }
-        ]
-      },
-      {
-        "id": "llysabel-bridal",
-        "title": "Bridal makeup campaign",
-        "layout": "campaign",
-        "text": [
-          "Five concept ads for Llysabel’s bridal makeup services. Each piece pairs a wedding detail with makeup, from lipstick in a ring box to a brush sweeping powder across a veil."
-        ],
-        "gallery": [
-          {
-            "id": "llysabel-bridal-say-yes",
-            "title": "Say Yes to the Shade",
-            "image": "llysabel-bridal-say-yes.webp",
-            "width": 1080,
-            "height": 1350,
-            "alt": "Red lipstick in an open burgundy ring box"
-          },
-          {
-            "id": "llysabel-bridal-first-look",
-            "title": "The First Look",
-            "image": "llysabel-bridal-first-look.webp",
-            "width": 1080,
-            "height": 1350,
-            "alt": "Bridal portrait in a gold headwrap framed in a compact mirror"
-          },
-          {
-            "id": "llysabel-bridal-something-blue",
-            "title": "Something Blue",
-            "image": "llysabel-bridal-something-blue.webp",
-            "width": 1080,
-            "height": 1350,
-            "alt": "Close-up of a bridal eye look with blue eyeliner, a pearl and a sheer veil"
-          },
-          {
-            "id": "llysabel-bridal-sealed-with-a-kiss",
-            "title": "Sealed With a Kiss",
-            "image": "llysabel-bridal-sealed-with-a-kiss.webp",
-            "width": 1080,
-            "height": 1350,
-            "alt": "Lipstick kiss on a cream envelope beside a red lipstick and burgundy satin"
-          },
-          {
-            "id": "llysabel-bridal-the-aisle",
-            "title": "The Aisle Starts Here",
-            "image": "llysabel-bridal-the-aisle.webp",
-            "width": 1080,
-            "height": 1350,
-            "alt": "Makeup brush sweeping powder across sheer bridal tulle"
-          }
-        ]
-      },
-      {
-        "id": "llysabel-new-year-2027",
-        "title": "New Year 2027 motion graphics",
-        "text": [
-          "A 30-second illustrated New Year greeting for Llysabel. Animated hair and makeup illustrations lead into the 2027 greeting and the salon’s gold brand mark."
-        ],
-        "gallery": [
-          {
-            "id": "llysabel-new-year-2027-video",
-            "title": "Happy New Year 2027",
-            "image": "llysabel-new-year-2027-poster.webp",
-            "width": 540,
-            "height": 960,
-            "alt": "Illustrated salon chair and hair styling tools on a cream and gold background.",
-            "clip": "llysabel-new-year-2027-motion.mp4",
-            "clipLabel": "Llysabel’s illustrated New Year 2027 motion graphic"
-          }
-        ]
-      }
-    ],
-    "role": "I make daily social content to promote Llysabel’s hairdressing and makeup services. The work includes creative designs, captioned salon edits and original AI videos.",
-    "width": 1350,
-    "height": 900,
-    "note": "Concept cover artwork for this case study. The selected project examples below show the actual work unless explicitly labeled representative or concept.",
-    "caseDetails": [
-      [
-        "Role & scope",
-        "Current content creator for Llysabel Signature, a Lagos hairdressing and makeup business. I develop daily social content, creative campaigns, salon edits and AI-assisted promotional stories."
-      ],
-      [
-        "Challenge",
-        "Show the salon’s skills and services in a way that feels closer to the client experience than a simple booking flyer. Keep the visuals recognizable as Llysabel across hair transformations, makeup campaigns and seasonal promotions."
-      ],
-      [
-        "Creative response",
-        "In the fictional promo The Braids I Saved, Madison begins by saving a braid style in Chicago and finishes with her salon appointment in Lagos. That story gives viewers a clear reason to follow the transformation while making the service central to the film."
-      ],
-      [
-        "Design approach",
-        "I pair the established gold-led brand identity with service-specific images, careful retouching and selected typography. Bridal concepts introduce makeup through wedding-related details instead of repeating the same portrait treatment."
-      ],
-      [
-        "Delivered work",
-        "A captioned two-minute AI promotional film, booking and campaign graphics, five bridal makeup concept ads, seasonal motion greetings, hair transformations and team-introduction edits. The examples below are a selection of the ongoing work."
-      ]
-    ]
-  },
-  {
-    "id": "speedway",
-    "title": "Speedway Global Logistics",
-    "brand": "Speedway Global Logistics",
-    "format": "Former role · Operations, marketing & brand promotion",
-    "image": "portfolio-speedway-cover.webp",
-    "alt": "Editorial concept cover representing air and sea freight and logistics brand promotion for Speedway Global Logistics.",
-    "summary": "Service-led creative advertising and seasonal motion work for a freight and logistics company.",
-    "role": "I spent seven months at Speedway Global Logistics Ltd, starting in operations and moving into marketing. I created content to promote its freight services and build awareness of the company.",
-    "approach": "The freight flyer pairs an aircraft and a cargo ship with the service list to make Speedway’s air and sea freight work clear at a glance. The Christmas design reuses those transport motifs in a ribbon tree to give the seasonal greeting a connection to the business.",
-    "result": "The pieces shown here are a selection of my marketing work at Speedway. They include a freight services design, brand greetings for Christmas and Eid El Kabir, and a seasonal motion video.",
-    "sections": [
-      {
-        "title": "Campaign artwork",
-        "text": [],
-        "gallery": [
-          {
-            "id": "speedway-freight-flyer",
-            "title": "Freight services flyer",
-            "image": "speedway-freight-flyer.webp",
-            "width": 853,
-            "height": 1280,
-            "alt": "Speedway’s freight services flyer with an aircraft, cargo ship and service list"
-          },
-          {
-            "id": "speedway-christmas-flyer",
-            "title": "Christmas greeting artwork",
-            "image": "speedway-christmas-flyer.webp",
-            "width": 1199,
-            "height": 1312,
-            "alt": "Speedway’s Christmas greeting with planes, a ship and a truck arranged inside a blue ribbon tree"
-          },
-          {
-            "id": "speedway-eid-flyer",
-            "title": "Eid El Kabir greeting artwork",
-            "image": "speedway-eid-flyer.webp",
-            "width": 905,
-            "height": 1280,
-            "alt": "Speedway Global Logistics’ ivory and gold Eid Mubarak greeting"
-          }
-        ]
-      },
-      {
-        "title": "Motion video",
-        "text": [],
-        "gallery": [
-          {
-            "id": "speedway-case-greeting",
-            "title": "Speedway Christmas Greeting",
-            "image": "speedway-motion.webp",
-            "alt": "A frame from the Speedway holiday animation",
-            "note": "An excerpt from the Christmas greeting.",
-            "clip": "speedway-greeting.mp4",
-            "poster": "speedway-poster.webp",
-            "clipLabel": "Speedway’s Christmas greeting motion graphic."
-          }
-        ]
-      }
     ],
     "width": 1350,
     "height": 900,
-    "note": "Concept cover artwork for this case study. The selected project examples below show the actual work unless explicitly labeled representative or concept.",
-    "caseDetails": [
-      [
-        "Role & scope",
-        "Former employee at Speedway Global Logistics Ltd for seven months, initially in operations and later in marketing and brand promotion. The creative pieces below are selected marketing work from that period."
-      ],
-      [
-        "Challenge",
-        "Make the company’s freight services easy to recognize, even when someone sees a flyer for only a few seconds, and retain the brand’s logistics identity in seasonal messaging."
-      ],
-      [
-        "Creative response",
-        "The freight flyer places aircraft, shipping and service information together to communicate the company’s air and sea freight offer. For Christmas, the same transport motifs form a ribbon tree, creating a seasonal greeting that belongs specifically to a logistics brand."
-      ],
-      [
-        "Production approach",
-        "I developed the graphic compositions, chose imagery related to the services, structured the information and created seasonal visual content suited to the company’s brand."
-      ],
-      [
-        "Delivered work",
-        "Freight services artwork, Christmas and Eid El Kabir campaign graphics and a seasonal motion video. The original campaign pieces and video excerpt are shown below."
-      ]
-    ]
+    "cardSummary": "An offline Android editing workflow for comic and manga creators, in development."
   },
   {
     "id": "motion-graphics",
@@ -788,13 +666,13 @@ export const projects = [
     "format": "Brand-led visual storytelling & animated campaigns",
     "image": "portfolio-motion-cover.webp",
     "alt": "Abstract motion-design concept cover representing animated brand stories, typography and visual transitions.",
-    "summary": "Five selected motion projects for MangaVeyl, Llysabel, Temi Belle Hair and Speedway Global Logistics.",
+    "summary": "Motion design using typography, imagery, pacing and audio.",
     "brief": "Give businesses a creative way to share a message with the people who follow them.",
     "approach": "I use type, imagery and pacing to fit each brand. In these seasonal pieces, the opening sets the tone, and the animation gives the greeting and sign-off room to read.",
     "result": "The five videos shown here are seasonal examples for MangaVeyl, Llysabel, Temi Belle Hair and Speedway.",
     "sections": [
       {
-        "title": "Videos",
+        "title": "MangaVeyl animation",
         "text": [],
         "gallery": [
           {
@@ -806,76 +684,43 @@ export const projects = [
             "clip": "mangaveyl-holiday.mp4",
             "poster": "mangaveyl-holiday-poster.webp",
             "clipLabel": "MangaVeyl’s Christmas and New Year greeting motion graphic."
-          },
-          {
-            "id": "llysabel-greetings",
-            "title": "Llysabel Season’s Greetings",
-            "image": "llysabel-motion.webp",
-            "alt": "The Christmas tree and thank-you message from Llysabel’s holiday animation",
-            "note": "Gold light traces a tree, then a lighter card holds the thank-you message.",
-            "clip": "llysabel-greetings.mp4",
-            "poster": "llysabel-greetings-poster.webp",
-            "clipLabel": "Llysabel’s seasonal greeting motion graphic."
-          },
-          {
-            "id": "llysabel-new-year-motion",
-            "title": "Llysabel New Year 2027",
-            "image": "llysabel-new-year-2027-poster.webp",
-            "width": 540,
-            "height": 960,
-            "alt": "Illustrated salon chair and hair styling tools on a cream and gold background.",
-            "note": "The 30-second illustrated New Year greeting moves from hair and makeup imagery to the salon’s gold brand mark.",
-            "clip": "llysabel-new-year-2027-motion.mp4",
-            "clipLabel": "Llysabel’s illustrated New Year 2027 motion graphic"
-          },
-          {
-            "id": "temi-belle",
-            "title": "Temi Belle Hair Christmas",
-            "image": "temi-belle.webp",
-            "alt": "The pink Christmas scene and thank-you card from Temi Belle Hair’s animation",
-            "note": "A pink snow-globe opening gives way to a cream card thanking customers.",
-            "clip": "temi-belle.mp4",
-            "poster": "temi-belle-poster.webp",
-            "clipLabel": "Temi Belle Hair’s Christmas greeting motion graphic."
-          },
-          {
-            "id": "speedway-greeting",
-            "title": "Speedway Christmas Greeting",
-            "image": "speedway-motion.webp",
-            "alt": "A frame from the Speedway holiday animation",
-            "note": "An excerpt from the Christmas greeting.",
-            "clip": "speedway-greeting.mp4",
-            "poster": "speedway-poster.webp",
-            "clipLabel": "Speedway’s Christmas greeting motion graphic."
           }
         ]
+      },
+      {
+        "title": "Professional motion projects",
+        "text": [],
+        "links": [
+          {
+            "label": "Llysabel seasonal greetings",
+            "url": "../professional-experience/#llysabel-new-year-2027"
+          },
+          {
+            "label": "Temi Belle Hair Christmas",
+            "url": "../professional-experience/#temi-belle"
+          },
+          {
+            "label": "Speedway Christmas greeting",
+            "url": "../professional-experience/#speedway-case-greeting"
+          }
+        ],
+        "gallery": []
       }
     ],
     "width": 1350,
     "height": 900,
-    "note": "Concept cover artwork for this case study. The selected project examples below show the actual work unless explicitly labeled representative or concept.",
+    "note": "Concept cover artwork for this project. The selected project examples below show the actual work unless explicitly labeled representative or concept.",
     "caseDetails": [
       [
-        "Role & scope",
-        "Motion graphics and creative video production across entertainment, beauty and logistics brands, from visual concepts and scene layouts to typography, pacing and final edits."
+        "My role",
+        "Motion graphics and creative video production, including scene layouts, animated type, pacing and edits."
       ],
       [
-        "Challenge",
-        "Make a short brand message feel intentional and recognisable while preserving time for the viewer to read it, understand the service and see the sign-off. A seasonal greeting should belong to the brand rather than feel like a generic template."
-      ],
-      [
-        "Creative response",
-        "I design the animation around a brand-specific visual premise. MangaVeyl opens with its channel identity, Llysabel combines its gold aesthetic with beauty imagery, Temi Belle Hair introduces a pink snow-globe scene, and Speedway ties seasonal graphics to the company’s transport motifs."
-      ],
-      [
-        "Production choices",
-        "I use timing, visual hierarchy, animated type and consistent brand elements to connect the scenes, and adapt the finished pieces for the intended viewing format."
-      ],
-      [
-        "Delivered work",
-        "Five selected videos, with the actual playable project examples below. The collection demonstrates how a different visual language can support each brand while keeping the message clear."
+        "Selected work",
+        "My MangaVeyl seasonal animation is below. Llysabel, Temi Belle Hair and Speedway motion projects are shown together in Professional Work."
       ]
-    ]
+    ],
+    "cardSummary": "Animated storytelling and brand messages."
   },
   {
     "id": "shopify-store-design",
@@ -884,7 +729,7 @@ export const projects = [
     "format": "E-commerce storefronts",
     "image": "portfolio-shopify-cover.webp",
     "alt": "E-commerce creative concept cover representing mobile storefront design and product merchandising.",
-    "summary": "Shopify storefront creation, product presentation and merchandising across a portfolio of five stores, featuring three selected brands.",
+    "summary": "Storefront creation, product merchandising and marketing across five Shopify stores.",
     "brief": "These Shopify stores retailed supplier products under their own brands and targeted international customers. I built two stores and worked on an existing one.",
     "approach": "I used the homepage, menus and collections to help shoppers find products. I grouped photography with options and purchase information on product pages, retouched product photos and designed banners for storefront marketing.",
     "constraints": "On a phone, product detail and purchasing information had to fit close together. Image cleanup also had to preserve the appearance of the product.",
@@ -944,32 +789,21 @@ export const projects = [
     ],
     "width": 1350,
     "height": 900,
-    "note": "Concept cover for the e-commerce case study. Actual Clevora product imagery is identified below; Snizzer product examples are representative rather than live storefront screenshots.",
+    "note": "Concept cover for this project. Actual Clevora product imagery is identified below; Snizzer product examples are representative rather than live storefront screenshots.",
     "caseDetails": [
       [
-        "Role & scope",
-        "Shopify store creation and management, creative merchandising and product advertising. Across five stores I have handled storefront setup, product presentation and brand promotion, with three selected historical examples shown here."
+        "My role",
+        "Shopify store creation and management, creative merchandising, product advertising, domain setup, collections and product pages. I have built and managed five stores."
       ],
       [
-        "Challenge",
-        "Present supplier products to international customers under distinct store identities. Product options and purchase information need to remain easy to find on a phone, while the imagery should accurately represent the product."
+        "Store examples",
+        "My Clevora Bags featured a supplier-made bag that unfolds from a keychain pouch. For Snizzer Toys I organized product collections and layouts. I improved product presentation and collections for the existing Snizzer Wellness store."
       ],
       [
-        "Creative response",
-        "I organize storefronts around the way shoppers browse: homepage hierarchy, collections and navigation lead to product pages where images, options, pricing and purchase controls sit together. I also retouch product imagery and create banners for promotion."
-      ],
-      [
-        "Selected store builds",
-        "My Clevora Bags focused on a compact supplier-made bag that rolls into a keychain pouch and unfolds when needed. Snizzer Toys involved systematic product grouping and consistent product-page layouts."
-      ],
-      [
-        "Existing-store work",
-        "For Snizzer Wellness, I worked on presentation and collections for an existing supplier-product storefront, including photo retouching and consistent catalog colors."
-      ],
-      [
-        "Deliverables & evidence",
-        "Storefront design, collection and menu organization, product pages, domain setup, marketing banners and product imagery. Clevora’s actual product reel stills are linked below; Snizzer’s images are representative illustrations. This collection documents historical work rather than implying the stores are currently active."
+        "What I delivered",
+        "Mobile-friendly storefront layouts, product pages, navigation, image retouching and marketing banners. Clevora’s actual product reel stills are shown below; Snizzer imagery is representative. These are historical projects, not active store listings."
       ]
-    ]
+    ],
+    "cardSummary": "Five Shopify stores, with three selected examples."
   }
 ]

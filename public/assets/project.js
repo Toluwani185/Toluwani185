@@ -1,4 +1,14 @@
 const videos = document.querySelectorAll('.project-story video')
+const relocated = document.querySelector('#project-moved-sections')
+if (relocated) {
+  const moved = JSON.parse(relocated.textContent)
+  const followMoved = () => {
+    const target = moved[location.hash.slice(1)]
+    if (typeof target === 'string') location.replace(target)
+  }
+  followMoved()
+  window.addEventListener('hashchange', followMoved)
+}
 for (const video of videos) {
   video.addEventListener('play', () => {
     for (const other of videos) if (other !== video) other.pause()
