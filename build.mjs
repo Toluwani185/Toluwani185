@@ -36,6 +36,7 @@ function card(project, index) {
     '<a href="' + homeBase + escape(projectPath(project)) + '" class="card-link">',
     '<div class="card-art">' + projectImage(project, 'card-image', index < 3 ? 'eager' : 'lazy') + '</div>',
     '<div class="card-text">',
+    '<span class="card-index">CASE STUDY ' + String(index + 1).padStart(2, '0') + '</span>',
     '<p class="card-brand">' + projectMeta(project) + '</p>',
     '<h3>' + escape(project.title) + '</h3>',
     '<p class="card-summary">' + escape(project.summary) + '</p>',
@@ -43,6 +44,29 @@ function card(project, index) {
     '</a>',
     '</li>'
   ].join('\n')
+}
+
+function brandGroup(group) {
+  return [
+    '<div class="brand-group">',
+    '<h3>' + escape(group.title) + '</h3>',
+    '<p>' + escape(group.intro) + '</p>',
+    '<ul class="brand-list">',
+    ...group.brands.map(brand => {
+      const project = projects.find(item => item.id === brand.project)
+      if (!project) throw new Error('Missing brand project: ' + brand.project)
+      return '<li><a href="' + homeBase + escape(projectPath(project)) +
+        (brand.anchor ? '#' + escape(brand.anchor) : '') + '"><span><strong>' + escape(brand.name) +
+        '</strong><small>' + escape(brand.role) + '</small></span><span class="brand-arrow" aria-hidden="true">↗</span></a></li>'
+    }),
+    '</ul>',
+    '</div>'
+  ].join('\n')
+}
+
+function toolGroup([name, tools]) {
+  return '<div class="tool-group"><h4>' + escape(name) + '</h4><ul>' +
+    tools.map(tool => '<li>' + escape(tool) + '</li>').join('') + '</ul></div>'
 }
 
 function caseMedia(item) {
@@ -204,13 +228,17 @@ const home = page([
   '<div class="hero-bottom">',
   '<div><p class="job-title">' + escape(profile.title) + '</p>',
   '<p class="hero-description">' + escape(profile.intro) + '</p>',
-  '<a class="cv-link" href="' + homeBase + escape(profile.resume) + '" download>Download CV (PDF)</a></div>',
+  '<div class="hero-actions"><a class="cv-link" href="' + homeBase + escape(profile.resume) + '" download>Download CV (PDF)</a>',
+  '<a class="work-link" href="#work">Explore selected work <span aria-hidden="true">↓</span></a></div></div>',
   '<div class="hero-portrait" aria-hidden="true"><img src="./favicon.svg" width="136" height="136" alt=""></div>',
-  '</div></div></section>',
+  '</div>',
+  '<dl class="hero-proof" aria-label="Selected achievements">',
+  ...profile.proof.map(({value, label, detail}) => '<div><dt>' + escape(value) + '</dt><dd><strong>' + escape(label) + '</strong><small>' + escape(detail) + '</small></dd></div>'),
+  '</dl></div></section>',
   '<section id="work" class="work" aria-labelledby="work-title">',
   '<div class="wrap">',
   '<div class="work-heading">',
-  '<h2 id="work-title">Work</h2>',
+  '<div><p class="eyebrow">Portfolio / 01</p><h2 id="work-title">Selected work</h2><p class="section-lead">Seven case studies across creative production, brand promotion, storytelling and e-commerce.</p></div>',
   '<div class="work-controls carousel-controls" role="group" aria-label="Project carousel controls" hidden>',
   '<span class="carousel-count" aria-hidden="true"></span>',
   '<button class="carousel-prev" type="button" aria-controls="projects" aria-label="Previous project">Prev</button>',
@@ -223,12 +251,22 @@ const home = page([
   '<div class="carousel-status" hidden><progress max="100" value="0" aria-label="Carousel progress"></progress></div>',
   '<p class="visually-hidden" id="project-status" role="status"></p>',
   '</div></section>',
+  '<section id="brands" class="brands" aria-labelledby="brands-title">',
+  '<div class="wrap"><p class="eyebrow">Experience / 02</p>',
+  '<h2 id="brands-title">Companies &amp; brands</h2>',
+  '<p class="section-lead">Work across client brands, professional roles and projects I have developed independently.</p>',
+  '<div class="brand-groups">',
+  ...profile.brandGroups.map(brandGroup),
+  '</div></div></section>',
   '<section id="about" class="about" aria-labelledby="about-title">',
-  '<div class="wrap about-layout"><h2 id="about-title">About me</h2><div class="about-copy">',
+  '<div class="wrap about-layout"><div><p class="eyebrow">Profile / 03</p><h2 id="about-title">About me</h2></div><div class="about-copy">',
   ...profile.about.map(paragraph => '<p>' + escape(paragraph) + '</p>'),
   '<dl class="about-expertise">',
   ...profile.expertise.map(([label, text]) => '<div><dt>' + escape(label) + '</dt><dd>' + escape(text) + '</dd></div>'),
   '</dl>',
+  '<section class="toolkit" aria-labelledby="toolkit-title"><h3 id="toolkit-title">Tools I work with</h3>',
+  ...profile.tools.map(toolGroup),
+  '</section>',
   contact,
   '</div></div></section>',
   '<section id="youtube" class="youtube" aria-labelledby="youtube-title">',
@@ -246,6 +284,8 @@ const home = page([
 ])
 
 function projectPage(project) {
+  const index = projects.indexOf(project)
+  const next = projects[(index + 1) % projects.length]
   return page([
     '<main id="main" class="project-page">',
     '<section id="top" class="project-hero" aria-labelledby="project-title">',
@@ -253,6 +293,7 @@ function projectPage(project) {
     '<a class="project-back" href="' + projectBase + '#work"><span aria-hidden="true">←</span> Back to work</a>',
     '<div class="project-intro">',
     '<div class="project-intro-copy">',
+    '<p class="project-number">CASE STUDY ' + String(index + 1).padStart(2, '0') + ' / ' + String(projects.length).padStart(2, '0') + '</p>',
     '<h1 id="project-title">' + escape(project.title) + '</h1>',
     '<p class="project-format">' + projectMeta(project) + '</p>',
     '<p class="project-summary">' + escape(project.summary) + '</p>',
@@ -264,6 +305,7 @@ function projectPage(project) {
     '</div></div></section>',
     '<article class="wrap project-story" aria-label="' + escape(project.title) + ' case study">',
     caseStudy(project),
+    '<nav class="project-end-nav" aria-label="More case studies"><a href="' + projectBase + '#work">← All selected work</a><a class="next-case" href="' + projectBase + escape(projectPath(next)) + '"><small>Next case study</small><strong>' + escape(next.title) + ' ↗</strong></a></nav>',
     '</article>',
     '</main>'
   ], project)

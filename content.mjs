@@ -1,27 +1,155 @@
 export const profile = {
   "name": "Toluwani Ogundiji",
-  "title": "Creative content and Shopify specialist",
-  "description": "Blender 3D animation, brand videos, motion graphics, campaign design, comic storytelling and Shopify storefronts by Lagos-based content creator Toluwani Ogundiji.",
-  "intro": "I create 3D animations, videos, ads and visual content for brands.",
+  "title": "Content creator & Shopify specialist",
+  "description": "Portfolio of Toluwani Ogundiji, a Lagos-based content creator and Shopify specialist. Explore brand campaigns, video production, 3D animation, motion graphics, e-commerce and content strategy.",
+  "intro": "I turn brand ideas into engaging videos, creative campaigns and Shopify storefronts. From story and design to production and publishing, I build work that connects with an audience.",
   "youtube": "https://www.youtube.com/@mangaveyl",
   "tiktok": "https://www.tiktok.com/@mangaveyl",
   "resume": "assets/Toluwani-Ogundiji-CV.pdf",
   "about": [
-    "I’m Toluwani Ogundiji, a 24-year-old content creator and Shopify developer based in Lagos, Nigeria. I’ve worked in design and editing since 2018.",
-    "I create ads and original content for brands and run my own content channels. I’ve built brands, created content for businesses in Lagos and collaborated remotely with clients abroad.",
-    "I’ve built and run five Shopify stores of my own. Three are featured here.",
-    "I currently create content for Llysabel. I previously worked in operations and then marketing at Speedway Global Logistics."
+    "I’m Toluwani Ogundiji, a 24-year-old content creator and Shopify specialist based in Lagos, Nigeria. I’ve worked in design, photo and video editing since 2018.",
+    "My work brings together creative advertising, content strategy, motion graphics, 3D animation and e-commerce. I develop concepts, produce the visuals, refine the finished edit and adapt it for the platform where it will be seen.",
+    "I run my own content channels and have built and managed five Shopify stores. I’ve also created content for local businesses and collaborated remotely with clients abroad.",
+    "I enjoy projects where the creative work has a clear business purpose, whether that means making a service easier to understand, building a compelling storefront or giving viewers a reason to watch the next story."
   ],
   "expertise": [
-    ["Shopify Store Development", "Theme design, domain setup, product pages, collections, navigation, merchandising and store management."],
-    ["Brand Promotion & Creative Advertising", "Campaign concepts, social graphics and ads, content planning and creative direction."],
-    ["Video & Motion Design", "Video production and editing, motion graphics, subtitles, audio mixing and platform-specific framing."],
-    ["Blender 3D Animation", "Character rig workflows, scene composition, lighting, camera choreography, animation, effects and rendering."],
-    ["AI Content Production", "Scripts, storyboards, reference-based image and video generation, voiceovers and workflow automation."],
-    ["Graphic & Photo Design", "Compositing, photo retouching, image enhancement and color correction."],
-    ["Tools", "Blender, Adobe Premiere Pro, Photoshop, Lightroom, Canva, CapCut, Picsart, ChatGPT and Google Flow."]
+    [
+      "E-commerce & Shopify",
+      "Theme and domain setup, navigation, collections, product pages, merchandising and store management."
+    ],
+    [
+      "Brand Promotion & Creative Advertising",
+      "Campaign concepts, social graphics, creative direction, messaging and organic content planning."
+    ],
+    [
+      "Content Strategy & Publishing",
+      "Research, script development, titles and thumbnails, platform-specific delivery, audience engagement and performance review."
+    ],
+    [
+      "Video & Motion Graphics",
+      "Narration-led editing, animated typography, visual storytelling, caption timing, sound and platform-specific framing."
+    ],
+    [
+      "Blender 3D Animation",
+      "Character rig workflows, scene composition, environments, lighting, camera choreography, animation and rendering."
+    ],
+    [
+      "AI-Assisted Content Production",
+      "Brief development, prompt writing, reference-based image and video generation, storyboards, voiceovers and reusable workflows."
+    ],
+    [
+      "Graphic & Photo Design",
+      "Compositing, photo retouching, image enhancement, color correction and brand campaign assets."
+    ]
   ],
-  "contact": []
+  "contact": [],
+  "proof": [
+    {
+      "value": "1M+",
+      "label": "Combined MangaVeyl views",
+      "detail": "Across YouTube and TikTok, December 2026"
+    },
+    {
+      "value": "5",
+      "label": "Shopify stores built and managed",
+      "detail": "Three selected stores featured"
+    },
+    {
+      "value": "2018",
+      "label": "Creative work since",
+      "detail": "Design, photo and video editing"
+    }
+  ],
+  "brandGroups": [
+    {
+      "title": "Companies & client brands",
+      "intro": "Selected professional and client assignments.",
+      "brands": [
+        {
+          "name": "Llysabel Signature",
+          "role": "Current · Content creation & brand promotion",
+          "project": "llysabel"
+        },
+        {
+          "name": "Speedway Global Logistics Ltd",
+          "role": "Former role · Operations & marketing · 7 months",
+          "project": "speedway"
+        },
+        {
+          "name": "Temi Belle Hair",
+          "role": "Selected creative project · Motion graphics",
+          "project": "motion-graphics",
+          "anchor": "temi-belle"
+        }
+      ]
+    },
+    {
+      "title": "Independent brands & projects",
+      "intro": "Creator-led media, product development and e-commerce.",
+      "brands": [
+        {
+          "name": "MangaVeyl",
+          "role": "Own media brand · YouTube & TikTok",
+          "project": "mangaveyl"
+        },
+        {
+          "name": "MangaVeyl Studio",
+          "role": "Independent creator-tool concept · In development",
+          "project": "mangaveyl-app"
+        },
+        {
+          "name": "My Clevora Bags",
+          "role": "Own Shopify storefront · Product & brand promotion",
+          "project": "shopify-store-design",
+          "anchor": "my-clevora-bags"
+        },
+        {
+          "name": "Snizzer Toys",
+          "role": "Shopify storefront build · E-commerce design",
+          "project": "shopify-store-design",
+          "anchor": "snizzer-toys"
+        },
+        {
+          "name": "Snizzer Wellness",
+          "role": "Existing Shopify store · Product presentation",
+          "project": "shopify-store-design",
+          "anchor": "snizzer-wellness"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    [
+      "Production & design",
+      [
+        "Blender",
+        "Adobe Premiere Pro",
+        "Photoshop",
+        "Lightroom",
+        "Canva",
+        "CapCut",
+        "Picsart"
+      ]
+    ],
+    [
+      "AI & development",
+      [
+        "ChatGPT",
+        "Claude",
+        "Google Flow",
+        "ElevenLabs"
+      ]
+    ],
+    [
+      "Publishing & commerce",
+      [
+        "vidIQ",
+        "Metricool",
+        "Shopify",
+        "WordPress"
+      ]
+    ]
+  ]
 }
 
 export const projects = [
@@ -33,29 +161,33 @@ export const projects = [
     "image": "blender-animation-cover-3d.webp",
     "width": 1350,
     "height": 900,
-    "alt": "Cinematic concept artwork of an armored character transitioning from blue wireframe to finished 3D material, with metallic 3D Animation lettering",
-    "note": "Concept cover artwork illustrating the 3D animation workflow; actual Blender production footage and renders are shown below.",
-    "summary": "Cinematic character stories built with Blender, combining rigged 3D models, environments, scene animation and narration-led editing.",
+    "alt": "Cinematic 3D animation concept cover, featuring polished metallic title typography.",
+    "note": "Concept cover artwork for the 3D animation case study. Actual Blender production visuals and released episodes appear below.",
+    "summary": "From comic panels to cinematic character animation, with rigged models, built environments, acting, camera direction and narration-led storytelling.",
     "caseDetails": [
       [
-        "Role",
-        "Creative direction, story development, 3D scene production, animation, editing and publishing for MangaVeyl."
+        "Role & scope",
+        "Creative direction, story development, 3D scene assembly, animation, edit and publishing for MangaVeyl. I use sourced and adapted character assets, rather than claiming every model was sculpted from scratch."
       ],
       [
-        "Brief",
-        "Move beyond flat comic panels and build a recurring What If? series around recognizable fictional characters. Each vertical short needs an immediate visual hook, a coherent story and continuous purposeful movement."
+        "Challenge",
+        "Turn a panel-led comic format into a recurring What If? series where fictional characters move through their own recognizable worlds. Each vertical short must introduce a premise fast, make the narrative easy to follow and sustain visual movement."
       ],
       [
-        "Production approach",
-        "I plan each shot around the narration. The Blender workflow combines sourced and adapted character rigs, textured environments, lights, cameras and effects. I stage characters, adjust materials, animate actors and cameras, then render sequences into a clean master before adding captions, narration and sound."
+        "Creative response",
+        "I split the narration into timed story beats and translate them into scenes, then stage rigged characters, textured environments, lighting, camera movement and effects. The opening character roulette establishes the episode’s visual identity before the story begins."
       ],
       [
-        "Technical decisions",
-        "Reusable models and scene assets keep character appearances consistent and reduce repeated setup. The opening roulette uses distinct character cards and an animated reveal. Character poses, camera glides, background activity, surface details and render quality are checked before export."
+        "Production decisions",
+        "I retain reusable characters and environments for continuity, check motion and contact with the ground, and review framing, lighting, render clarity and scene-to-narration alignment. Captions and audio remain separate from the clean render so corrections do not require a complete re-render."
       ],
       [
-        "Outcome",
-        "Four What If? episodes are published on MangaVeyl: Reverse Flash, The Batman Who Laughs, The Darkest Knight and Doctor Manhattan. The series has evolved from mixed comic and 3D storytelling toward more complete character-driven Blender scenes."
+        "Delivered work",
+        "Five released What If? episodes: Reverse Flash, The Batman Who Laughs, The Darkest Knight, Doctor Manhattan and Ben 10. Each episode uses the same core format but different world-building, characters and scene direction."
+      ],
+      [
+        "Evidence & iteration",
+        "The finished films, selected silent motion excerpts and actual model and scene renders below show the production workflow. The series continues to evolve based on render review and audience feedback, with particular attention to character anatomy, realistic movement and scene detail."
       ]
     ],
     "sections": [
@@ -150,6 +282,24 @@ export const projects = [
           "The work includes original scene assembly, animation direction, visual effects and editing. Franchise characters, game models and third-party source assets are credited to their respective creators; not every mesh is modeled from scratch."
         ],
         "gallery": []
+      },
+      {
+        "id": "blender-ben10-release",
+        "title": "Latest release: Ben 10",
+        "text": [
+          "Ben 10 extends the character-led format into the Omnitrix story, moving through forest and wider environments. The published version is part of an ongoing quality-review process that helps refine character proportions, grounded foot placement and walk cycles for future films."
+        ],
+        "links": [
+          {
+            "label": "Watch Ben 10 on YouTube",
+            "url": "https://youtube.com/shorts/uX3BOKguYOE"
+          },
+          {
+            "label": "Watch Ben 10 on TikTok",
+            "url": "https://www.tiktok.com/@mangaveyl/video/7726017583001963783"
+          }
+        ],
+        "gallery": []
       }
     ]
   },
@@ -157,10 +307,10 @@ export const projects = [
     "id": "mangaveyl",
     "title": "MangaVeyl",
     "brand": "MangaVeyl",
-    "format": "Channel and video production",
-    "image": "superior-iron-man.webp",
-    "alt": "Detail from MangaVeyl’s thumbnail for the first Superior Iron Man episode",
-    "summary": "I develop and edit narrated comic and manga stories for YouTube and TikTok.",
+    "format": "Creator-owned media · Channel strategy & video production",
+    "image": "portfolio-mangaveyl-cover.webp",
+    "alt": "Editorial concept cover representing the MangaVeyl comic and video storytelling channel.",
+    "summary": "An independent comic, manga and fictional storytelling channel built across YouTube and TikTok, with more than one million combined views.",
     "brief": "Build a video channel around stories with a lot of context. A new viewer should be able to start with a Short or a longer essay and follow the conflict before learning the full history.",
     "approach": "I research the source material, choose which story beats the audience needs, then write a narration that gives the edit its structure. I time the cuts, camera moves and captions to the voiceover. I prepare the thumbnail, caption and release copy once the edit has a clear premise.",
     "constraints": "Vertical Shorts need to establish context quickly and leave space for subtitles. Longer videos need to explain unfamiliar ideas without holding up the story. Each format has its own pacing and framing.",
@@ -213,7 +363,7 @@ export const projects = [
       },
       {
         "id": "mangaveyl-released-shorts",
-        "title": "Recent YouTube releases",
+        "title": "Recent YouTube Shorts",
         "text": [],
         "links": [
           {
@@ -333,6 +483,35 @@ export const projects = [
           }
         ]
       }
+    ],
+    "width": 1350,
+    "height": 900,
+    "note": "Concept cover artwork for this case study. The selected project examples below show the actual work unless explicitly labeled representative or concept.",
+    "caseDetails": [
+      [
+        "Role & scope",
+        "Founder and content creator. I manage research, story development, narration, editing, visual identity, title and thumbnail packaging, publishing and audience development."
+      ],
+      [
+        "Challenge",
+        "Make dense comic and manga stories approachable to new viewers while retaining the details that existing fans care about. Build content that is recognizable as MangaVeyl and works as both serialized Shorts and longer explanations."
+      ],
+      [
+        "Creative response",
+        "I structure each video around a character decision, mystery or conflict, then introduce the background only when the audience needs it. Narration guides the edit, camera movement and captions; thumbnails and titles establish a distinct promise for each episode."
+      ],
+      [
+        "Content system",
+        "I built repeatable workflows for chapter recaps, longer comic explainers, and the 3D What If? series. I adapt layouts for vertical and widescreen formats, connect related episodes, monitor audience feedback and use performance data to refine future packaging."
+      ],
+      [
+        "Results",
+        "MangaVeyl reached over 1 million combined views across both platforms by December 2026. The recorded baseline includes 547.8K YouTube lifetime views and 456.3K TikTok views in the 365 days ending 27 December 2026. The figures are from native platform analytics and cover different reporting periods; they are not a single-month total."
+      ],
+      [
+        "Evidence & ongoing work",
+        "Published Shorts and long-form explainers, original promotional artwork and the public channel links below show how the brand evolved. New packaging tests and viewer feedback inform future decisions; I do not claim improved performance until the data supports it."
+      ]
     ]
   },
   {
@@ -341,25 +520,43 @@ export const projects = [
     "title": "MangaVeyl Studio",
     "brand": "MangaVeyl Studio",
     "format": "Offline Android app in development",
-    "image": "mangaveyl-app.webp",
-    "alt": "An Android phone mockup showing a concept for MangaVeyl Studio’s scene editor",
-    "note": "Concept mockup of the planned editor.",
-    "summary": "A planned offline workflow for turning artwork and narration into comic, manga and anime story videos.",
+    "image": "portfolio-studio-cover.webp",
+    "alt": "Concept artwork visualizing MangaVeyl Studio’s planned mobile editing workflow.",
+    "note": "Concept cover of the proposed creator workflow, not a screenshot of a released application. The project is in development.",
+    "summary": "An offline Android editing workflow in development, designed to help comic, manga and anime storytellers turn source artwork and narration into recurring video content.",
     "caseDetails": [
-      ["Design goal", "I’m designing MangaVeyl Studio to bring my MangaVeyl production workflow into an offline Android app. Creators can focus on telling the story while the app handles the repeatable parts of the edit."],
-      ["What creators bring", "Creators import their own source pages or images and recorded narration. They can set up a background music track once and reuse it across videos."],
-      ["Planned workflow", "The app is designed to assemble the sequence around the narration, use camera movement to direct attention to details in the artwork, generate subtitles and mix in the saved background track."],
-      ["Intended output", "The goal is a finished video exported directly from the device. Creators can repeat the workflow for new videos without a per-video service limit. Capacity depends on the device and available storage."]
-    ]
+      [
+        "Role & status",
+        "Independent product concept and workflow design. MangaVeyl Studio is an Android editing tool in development, inspired by repeatable tasks in my own content production."
+      ],
+      [
+        "Creator problem",
+        "A narration-led comic video involves many repeated tasks: importing pages, positioning the artwork, directing the viewer’s eye, matching captions to speech, and mixing audio. Repeating the same steps for dozens of videos slows down production."
+      ],
+      [
+        "Product direction",
+        "Creators would import source pages or images they have the right to use and their recorded narration, then organize the assets into a project on their device. A saved music track could be reused across episodes."
+      ],
+      [
+        "Planned workflow",
+        "The proposed editor assembles images around the narration, moves the camera to relevant details, creates subtitles and mixes the selected background audio. The goal is to let creators review and export the finished video offline from Android."
+      ],
+      [
+        "Constraints & next steps",
+        "Offline rendering, device performance, storage, source-image quality and subtitle timing are key constraints. Planned features are not presented as shipped capabilities; product development and testing are ongoing."
+      ]
+    ],
+    "width": 1350,
+    "height": 900
   },
   {
     "id": "llysabel",
     "title": "Llysabel",
-    "brand": "Llysabel",
-    "format": "Brand Promotion & Content Creation",
-    "image": "llysabel-cover.webp",
-    "alt": "Llysabel’s gold LB monogram and wordmark on black",
-    "summary": "Daily social content promoting Llysabel’s hairdressing and makeup services.",
+    "brand": "Llysabel Signature",
+    "format": "Ongoing brand promotion & content creation",
+    "image": "portfolio-llysabel-cover.webp",
+    "alt": "Luxury beauty brand creative concept cover for Llysabel Signature.",
+    "summary": "Beauty storytelling, hair and makeup campaigns, salon videos and social creative for Llysabel Signature.",
     "approach": "I use creative designs and fictional client stories to show people what the salon does. In The Braids I Saved, Madison goes from saving a braid style in Chicago to getting her hair done in Lagos. The appointment and finished look give Llysabel’s hairdressing work a place in the story.",
     "result": "The video and graphics below are selected examples from my ongoing work. I’ve also edited hair transformations and salon team introductions.",
     "sections": [
@@ -472,16 +669,41 @@ export const projects = [
         ]
       }
     ],
-    "role": "I make daily social content to promote Llysabel’s hairdressing and makeup services. The work includes creative designs, captioned salon edits and original AI videos."
+    "role": "I make daily social content to promote Llysabel’s hairdressing and makeup services. The work includes creative designs, captioned salon edits and original AI videos.",
+    "width": 1350,
+    "height": 900,
+    "note": "Concept cover artwork for this case study. The selected project examples below show the actual work unless explicitly labeled representative or concept.",
+    "caseDetails": [
+      [
+        "Role & scope",
+        "Current content creator for Llysabel Signature, a Lagos hairdressing and makeup business. I develop daily social content, creative campaigns, salon edits and AI-assisted promotional stories."
+      ],
+      [
+        "Challenge",
+        "Show the salon’s skills and services in a way that feels closer to the client experience than a simple booking flyer. Keep the visuals recognizable as Llysabel across hair transformations, makeup campaigns and seasonal promotions."
+      ],
+      [
+        "Creative response",
+        "In the fictional promo The Braids I Saved, Madison begins by saving a braid style in Chicago and finishes with her salon appointment in Lagos. That story gives viewers a clear reason to follow the transformation while making the service central to the film."
+      ],
+      [
+        "Design approach",
+        "I pair the established gold-led brand identity with service-specific images, careful retouching and selected typography. Bridal concepts introduce makeup through wedding-related details instead of repeating the same portrait treatment."
+      ],
+      [
+        "Delivered work",
+        "A captioned two-minute AI promotional film, booking and campaign graphics, five bridal makeup concept ads, seasonal motion greetings, hair transformations and team-introduction edits. The examples below are a selection of the ongoing work."
+      ]
+    ]
   },
   {
     "id": "speedway",
     "title": "Speedway Global Logistics",
     "brand": "Speedway Global Logistics",
-    "format": "Brand promotion",
-    "image": "speedway-cover.webp",
-    "alt": "A container ship from Speedway Global Logistics’ freight services artwork",
-    "summary": "Freight service and seasonal promotions for a logistics company.",
+    "format": "Former role · Operations, marketing & brand promotion",
+    "image": "portfolio-speedway-cover.webp",
+    "alt": "Editorial concept cover representing air and sea freight and logistics brand promotion for Speedway Global Logistics.",
+    "summary": "Service-led creative advertising and seasonal motion work for a freight and logistics company.",
     "role": "I spent seven months at Speedway Global Logistics Ltd, starting in operations and moving into marketing. I created content to promote its freight services and build awareness of the company.",
     "approach": "The freight flyer pairs an aircraft and a cargo ship with the service list to make Speedway’s air and sea freight work clear at a glance. The Christmas design reuses those transport motifs in a ribbon tree to give the seasonal greeting a connection to the business.",
     "result": "The pieces shown here are a selection of my marketing work at Speedway. They include a freight services design, brand greetings for Christmas and Eid El Kabir, and a seasonal motion video.",
@@ -532,16 +754,41 @@ export const projects = [
           }
         ]
       }
+    ],
+    "width": 1350,
+    "height": 900,
+    "note": "Concept cover artwork for this case study. The selected project examples below show the actual work unless explicitly labeled representative or concept.",
+    "caseDetails": [
+      [
+        "Role & scope",
+        "Former employee at Speedway Global Logistics Ltd for seven months, initially in operations and later in marketing and brand promotion. The creative pieces below are selected marketing work from that period."
+      ],
+      [
+        "Challenge",
+        "Make the company’s freight services easy to recognize, even when someone sees a flyer for only a few seconds, and retain the brand’s logistics identity in seasonal messaging."
+      ],
+      [
+        "Creative response",
+        "The freight flyer places aircraft, shipping and service information together to communicate the company’s air and sea freight offer. For Christmas, the same transport motifs form a ribbon tree, creating a seasonal greeting that belongs specifically to a logistics brand."
+      ],
+      [
+        "Production approach",
+        "I developed the graphic compositions, chose imagery related to the services, structured the information and created seasonal visual content suited to the company’s brand."
+      ],
+      [
+        "Delivered work",
+        "Freight services artwork, Christmas and Eid El Kabir campaign graphics and a seasonal motion video. The original campaign pieces and video excerpt are shown below."
+      ]
     ]
   },
   {
     "id": "motion-graphics",
     "title": "Motion Graphics",
     "brand": "Motion Graphics",
-    "format": "Creative video content",
-    "image": "motion-graphics-cover.webp",
-    "alt": "Original abstract cover art of a chartreuse and brushed-chrome ribbon looping through suspended forms",
-    "summary": "Motion content for brand messages, visual storytelling and promotion.",
+    "format": "Brand-led visual storytelling & animated campaigns",
+    "image": "portfolio-motion-cover.webp",
+    "alt": "Abstract motion-design concept cover representing animated brand stories, typography and visual transitions.",
+    "summary": "Five selected motion projects for MangaVeyl, Llysabel, Temi Belle Hair and Speedway Global Logistics.",
     "brief": "Give businesses a creative way to share a message with the people who follow them.",
     "approach": "I use type, imagery and pacing to fit each brand. In these seasonal pieces, the opening sets the tone, and the animation gives the greeting and sign-off room to read.",
     "result": "The five videos shown here are seasonal examples for MangaVeyl, Llysabel, Temi Belle Hair and Speedway.",
@@ -603,6 +850,31 @@ export const projects = [
           }
         ]
       }
+    ],
+    "width": 1350,
+    "height": 900,
+    "note": "Concept cover artwork for this case study. The selected project examples below show the actual work unless explicitly labeled representative or concept.",
+    "caseDetails": [
+      [
+        "Role & scope",
+        "Motion graphics and creative video production across entertainment, beauty and logistics brands, from visual concepts and scene layouts to typography, pacing and final edits."
+      ],
+      [
+        "Challenge",
+        "Make a short brand message feel intentional and recognisable while preserving time for the viewer to read it, understand the service and see the sign-off. A seasonal greeting should belong to the brand rather than feel like a generic template."
+      ],
+      [
+        "Creative response",
+        "I design the animation around a brand-specific visual premise. MangaVeyl opens with its channel identity, Llysabel combines its gold aesthetic with beauty imagery, Temi Belle Hair introduces a pink snow-globe scene, and Speedway ties seasonal graphics to the company’s transport motifs."
+      ],
+      [
+        "Production choices",
+        "I use timing, visual hierarchy, animated type and consistent brand elements to connect the scenes, and adapt the finished pieces for the intended viewing format."
+      ],
+      [
+        "Delivered work",
+        "Five selected videos, with the actual playable project examples below. The collection demonstrates how a different visual language can support each brand while keeping the message clear."
+      ]
     ]
   },
   {
@@ -610,9 +882,9 @@ export const projects = [
     "title": "Shopify Store Design",
     "brand": "Shopify Store Design",
     "format": "E-commerce storefronts",
-    "image": "shopify-cover.webp",
-    "alt": "Representative Clevora storefront concept with the brand’s wordmark and a product still from its Instagram reel.",
-    "summary": "Storefront design, product pages and imagery across three Shopify shops.",
+    "image": "portfolio-shopify-cover.webp",
+    "alt": "E-commerce creative concept cover representing mobile storefront design and product merchandising.",
+    "summary": "Shopify storefront creation, product presentation and merchandising across a portfolio of five stores, featuring three selected brands.",
     "brief": "These Shopify stores retailed supplier products under their own brands and targeted international customers. I built two stores and worked on an existing one.",
     "approach": "I used the homepage, menus and collections to help shoppers find products. I grouped photography with options and purchase information on product pages, retouched product photos and designed banners for storefront marketing.",
     "constraints": "On a phone, product detail and purchasing information had to fit close together. Image cleanup also had to preserve the appearance of the product.",
@@ -669,6 +941,35 @@ export const projects = [
           }
         ]
       }
+    ],
+    "width": 1350,
+    "height": 900,
+    "note": "Concept cover for the e-commerce case study. Actual Clevora product imagery is identified below; Snizzer product examples are representative rather than live storefront screenshots.",
+    "caseDetails": [
+      [
+        "Role & scope",
+        "Shopify store creation and management, creative merchandising and product advertising. Across five stores I have handled storefront setup, product presentation and brand promotion, with three selected historical examples shown here."
+      ],
+      [
+        "Challenge",
+        "Present supplier products to international customers under distinct store identities. Product options and purchase information need to remain easy to find on a phone, while the imagery should accurately represent the product."
+      ],
+      [
+        "Creative response",
+        "I organize storefronts around the way shoppers browse: homepage hierarchy, collections and navigation lead to product pages where images, options, pricing and purchase controls sit together. I also retouch product imagery and create banners for promotion."
+      ],
+      [
+        "Selected store builds",
+        "My Clevora Bags focused on a compact supplier-made bag that rolls into a keychain pouch and unfolds when needed. Snizzer Toys involved systematic product grouping and consistent product-page layouts."
+      ],
+      [
+        "Existing-store work",
+        "For Snizzer Wellness, I worked on presentation and collections for an existing supplier-product storefront, including photo retouching and consistent catalog colors."
+      ],
+      [
+        "Deliverables & evidence",
+        "Storefront design, collection and menu organization, product pages, domain setup, marketing banners and product imagery. Clevora’s actual product reel stills are linked below; Snizzer’s images are representative illustrations. This collection documents historical work rather than implying the stores are currently active."
+      ]
     ]
   }
 ]

@@ -421,3 +421,65 @@ progress::-moz-progress-bar { background: #546300; }
 }
 .case-gallery-slides:focus-visible { outline-offset: .15rem; }
 .case-gallery-slides .case-media { scroll-snap-align: start; }
+
+/* Portfolio refresh: concrete proof, brand index and case-study navigation. */
+.hero-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .65rem 1.25rem; margin-top: 1rem; }
+.hero-actions .cv-link { margin-top: 0; }
+.work-link { display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; font-weight: 700; font-size: .92rem; }
+.work-link span { color: var(--lime); }
+.hero-proof {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: 72rem;
+  gap: 1.1rem clamp(1rem, 3vw, 2.75rem);
+  margin: clamp(1.85rem, 4vw, 3.4rem) 0 0;
+  padding: 1.1rem 0 0;
+  border-top: 1px solid #4a4e3f;
+}
+.hero-proof > div { min-width: 0; display: grid; align-content: start; gap: .35rem; }
+.hero-proof dt { color: var(--lime); font-size: clamp(1.9rem, 4.4vw, 3.65rem); font-weight: 900; letter-spacing: -.075em; line-height: .95; }
+.hero-proof dd { margin: 0; line-height: 1.32; font-size: clamp(.75rem, 1.2vw, 1rem); }
+.hero-proof dd small { display: block; color: #bdc0b4; margin-top: .25rem; line-height: 1.35; font-size: .8em; }
+.eyebrow, .project-number, .card-index {
+  font: 700 .76rem/1.45 Inter, Arial, sans-serif;
+  letter-spacing: .11em;
+  text-transform: uppercase;
+}
+.eyebrow { color: var(--muted); margin-bottom: .65rem; }
+.section-lead { max-width: 42rem; font-size: clamp(.98rem, 1.45vw, 1.2rem); line-height: 1.55; color: var(--muted); margin-top: .8rem; }
+.card-index { display: block; color: #69705c; margin-bottom: .3rem; }
+.brands { background: #e5e7db; padding: clamp(2.85rem, 5.8vw, 5.65rem) 0; border-top: 1px solid #c5c9bc; }
+.brands h2 { font-size: clamp(2.5rem, 6.5vw, 6.35rem); }
+.brand-groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem clamp(1.6rem, 5vw, 4.8rem); margin-top: clamp(1.8rem, 3.6vw, 3.2rem); }
+.brand-group h3 { font-size: clamp(1.25rem, 2.3vw, 1.8rem); letter-spacing: -.05em; line-height: 1.15; }
+.brand-group > p { color: var(--muted); margin-top: .45rem; font-size: .92rem; line-height: 1.5; }
+.brand-list { list-style: none; margin: 1.1rem 0 0; padding: 0; border-top: 1px solid #bdc2b3; }
+.brand-list li { border-bottom: 1px solid #bdc2b3; }
+.brand-list a { display: flex; align-items: center; justify-content: space-between; gap: .7rem; text-decoration: none; padding: 1rem .1rem; min-height: 3.7rem; }
+.brand-list a strong { display: block; font-size: clamp(1rem, 1.55vw, 1.17rem); font-weight: 800; letter-spacing: -.025em; }
+.brand-list a small { display: block; color: var(--muted); margin-top: .27rem; font-size: .87rem; line-height: 1.45; }
+.brand-arrow { font-size: 1.22rem; color: #526144; }
+.brand-list a:hover strong { text-decoration: underline; text-underline-offset: .2em; }
+.toolkit { margin-top: 1.75rem; border-top: 1px solid #454c28; padding-top: 1rem; }
+.toolkit h3 { margin: 0 0 .9rem; font-size: clamp(1.3rem, 2.3vw, 1.65rem); letter-spacing: -.045em; }
+.tool-group + .tool-group { margin-top: .9rem; }
+.tool-group h4 { font-size: .84rem; margin: 0 0 .38rem; font-weight: 750; }
+.tool-group ul { display: flex; flex-wrap: wrap; gap: .36rem; padding: 0; margin: 0; list-style: none; }
+.tool-group li { border: 1px solid #798447; padding: .3rem .58rem; font-size: .82rem; line-height: 1.25; border-radius: .2rem; }
+.project-number { color: #bfc3b0; margin-bottom: .75rem; }
+.project-end-nav { margin-top: 1rem; border-top: 1px solid #bfc4b3; padding-top: 1.2rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.project-end-nav a { min-height: 44px; display: flex; justify-content: center; flex-direction: column; font-weight: 750; line-height: 1.45; }
+.project-end-nav .next-case { text-align: right; text-decoration: none; }
+.next-case small { color: var(--muted); font-size: .82rem; }
+.next-case strong { font-size: 1.1rem; }
+.next-case:hover strong { text-decoration: underline; }
+@media (max-width: 780px) {
+  .brand-groups { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 560px) {
+  .hero-proof { gap: .75rem; }
+  .hero-proof dd { font-size: .76rem; }
+  .hero-proof dd small { font-size: .68rem; }
+  .project-end-nav { flex-direction: column; align-items: stretch; }
+  .project-end-nav .next-case { border: 1px solid #bfc4b3; padding: .85rem 1rem; text-align: left; }
+}
